@@ -1,26 +1,117 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Brand */
+  --color-ink: #0d262c;
+  --color-ink-2: #11313a;
+  --color-teal: #12514f;
+  --color-green: #2e8661;
+  --color-sage: #8fbc94;
+  --color-cream: #f4efe1;
+  --color-cream-2: #e9e3d2;
+  --color-sun: #ffc93c;
+  --color-sun-deep: #f2b21b;
+
+  --font-display: var(--font-fredoka);
+  --font-sans: var(--font-nunito);
+  --font-hand: var(--font-caveat);
+
+  --ease-hop: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-cream);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Chalkboard texture: soft cloudy patches + fine grain */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(60rem 40rem at 15% 10%, rgb(46 134 97 / 0.14), transparent 60%),
+      radial-gradient(50rem 35rem at 85% 30%, rgb(143 188 148 / 0.08), transparent 60%),
+      radial-gradient(55rem 40rem at 30% 80%, rgb(18 81 79 / 0.35), transparent 60%),
+      radial-gradient(45rem 30rem at 90% 90%, rgb(46 134 97 / 0.1), transparent 60%);
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.09;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 0.98;
+  }
+
+  ::selection {
+    background: var(--color-sun);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-sun);
+    outline-offset: 3px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .section {
+    padding-block: clamp(5rem, 10vw, 8.5rem);
+  }
+  .container-bc {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+  }
+  /* Chalk-line box, the core motif from the reference */
+  .chalk {
+    border: 3px solid var(--color-cream);
+  }
+  .display-xl {
+    font-size: clamp(3rem, 7.6vw, 6.4rem);
+    font-weight: 700;
+  }
+  .display-lg {
+    font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+    font-weight: 700;
+  }
+  .lead {
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    line-height: 1.6;
+    color: rgb(244 239 225 / 0.78);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
