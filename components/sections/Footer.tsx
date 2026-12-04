@@ -1,45 +1,104 @@
 import { camp, nav } from "@/lib/content";
 import { Logo } from "@/components/ui/Logo";
+import { BackToTop } from "@/components/ui/BackToTop";
+
+const campLinks = [
+  { label: "Join the waitlist", href: "#waitlist" },
+  { label: "The 5 days", href: "#how-it-works" },
+  { label: "Questions", href: "#faq" },
+];
+
+const linkClass = "font-semibold text-cream/80 transition-colors hover:text-sun";
 
 export function Footer() {
   return (
     <footer className="border-t-[3px] border-cream/15">
-      <div className="container-bc flex flex-col gap-10 py-14 md:flex-row md:items-start md:justify-between">
-        <div className="max-w-xs">
-          <Logo />
-          <p className="mt-4 text-cream/65">
-            A 5-day business camp for kids aged 10–14. Real money, real customers, real profit.
+      {/* Top row: tagline left, two link columns right */}
+      <div className="container-bc flex flex-col gap-12 pt-16 md:flex-row md:items-start md:justify-between">
+        <div className="max-w-md">
+          <p className="font-display text-2xl font-semibold leading-snug">
+            Five days. One real business.
+          </p>
+          <p className="mt-3 leading-relaxed text-cream/60">
+            A day camp for kids aged 10–14 where skills are earned, not just taught.
+          </p>
+          <p className="mt-5 text-sm font-semibold text-cream/50">
+            {camp.city} · {camp.datesNote}
+            {camp.email && (
+              <>
+                {" · "}
+                <a href={`mailto:${camp.email}`} className="hover:text-sun">
+                  {camp.email}
+                </a>
+              </>
+            )}
           </p>
         </div>
-        <nav aria-label="Footer">
-          <ul className="grid grid-cols-2 gap-x-10 gap-y-3 font-semibold text-cream/80">
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-4 sm:gap-x-24">
+          <ul className="grid gap-4">
             {nav.map((n) => (
               <li key={n.href}>
-                <a href={n.href} className="hover:text-sun">
+                <a href={n.href} className={linkClass}>
                   {n.label}
                 </a>
               </li>
             ))}
-            <li>
-              <a href="#waitlist" className="text-sun hover:underline">
-                Join the waitlist
-              </a>
-            </li>
+          </ul>
+          <ul className="grid content-start gap-4">
+            {campLinks.map((n) => (
+              <li key={n.label}>
+                <a href={n.href} className={n.href === "#waitlist" ? "font-semibold text-sun hover:underline" : linkClass}>
+                  {n.label}
+                </a>
+              </li>
+            ))}
+            {camp.whatsappUrl && (
+              <li>
+                <a href={camp.whatsappUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                  WhatsApp
+                </a>
+              </li>
+            )}
           </ul>
         </nav>
-        <div className="text-cream/70">
-          <p className="font-bold text-cream">{camp.city}</p>
-          <p className="mt-1">{camp.datesNote}</p>
-          {camp.email && (
-            <a href={`mailto:${camp.email}`} className="mt-1 block hover:text-sun">
-              {camp.email}
-            </a>
-          )}
+      </div>
+
+      {/* Giant wordmark, stretched to the container width */}
+      <div className="container-bc py-14 md:py-20" aria-hidden>
+        <svg viewBox="0 0 1000 120" className="block w-full" preserveAspectRatio="xMidYMid meet">
+          <text
+            x="0"
+            y="104"
+            textLength="1000"
+            lengthAdjust="spacingAndGlyphs"
+            style={{ fontFamily: "var(--font-fredoka)", fontWeight: 700, fontSize: 132 }}
+            fill="#f4efe1"
+          >
+            BEYOND<tspan fill="#8fbc94"> CLASSROOM</tspan>
+          </text>
+        </svg>
+      </div>
+
+      {/* Bottom bar */}
+      <div className="container-bc">
+        <div className="flex flex-col gap-5 border-t border-cream/15 py-7 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+            <Logo />
+            <span className="hidden h-6 w-px bg-cream/20 sm:block" aria-hidden />
+            <p className="basis-full text-sm text-cream/50 sm:basis-auto">© Beyond Classroom. All rights reserved.</p>
+          </div>
+          <ul className="flex flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase tracking-[0.18em] text-cream/55">
+            {nav.map((n) => (
+              <li key={n.href}>
+                <a href={n.href} className="transition-colors hover:text-sun">
+                  {n.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
-      <div className="container-bc border-t border-cream/10 py-6 text-sm text-cream/50">
-        © Beyond Classroom
-      </div>
+      <BackToTop />
     </footer>
   );
 }
