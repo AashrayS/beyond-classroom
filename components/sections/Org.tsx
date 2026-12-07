@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { org } from "@/lib/content";
 import { Framed } from "@/components/ui/Framed";
 import { Reveal } from "@/components/ui/Reveal";
@@ -29,7 +30,8 @@ export function Org() {
           ))}
         </div>
         <Reveal>
-          <p className="mx-auto mt-16 max-w-3xl text-center font-display text-[clamp(1.5rem,3vw,2.3rem)] font-semibold leading-tight">
+          <Image src="/images/polygnan-logo.png" alt="Polygnan" width={600} height={215} className="mx-auto mt-20 h-16 w-auto sm:h-20" />
+          <p className="mx-auto mt-8 max-w-3xl text-center font-display text-[clamp(1.5rem,3vw,2.3rem)] font-semibold leading-tight">
             “{org.tagline.replace(/\.$/, "")}<span className="text-green">.</span>”
           </p>
           <p className="mt-3 text-center text-sm font-bold uppercase tracking-[0.18em] text-ink/55">Polygnan’s mission</p>
