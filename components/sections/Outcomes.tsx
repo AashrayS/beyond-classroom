@@ -1,6 +1,5 @@
 import { Hammer, Lightbulb, Megaphone, PiggyBank } from "lucide-react";
 import { outcomes } from "@/lib/content";
-import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
@@ -13,7 +12,7 @@ const look = {
 
 export function Outcomes() {
   return (
-    <section id="outcomes" aria-labelledby="outcomes-title" className="section overflow-x-clip">
+    <section id="outcomes" aria-labelledby="outcomes-title" className="section">
       <div className="container-bc">
         <SectionTitle id="outcomes-title" title={outcomes.title} accent={outcomes.titleAccent} sub={outcomes.sub} />
         <ul className="grid gap-16 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
@@ -22,22 +21,13 @@ export function Outcomes() {
             return (
               <li key={o.word}>
                 <Reveal delay={i * 0.1} className="flex flex-col items-center text-center">
-                  <div className="group relative mt-24 aspect-square w-[78%] max-w-64">
+                  <div className="group relative aspect-square w-[62%] max-w-48">
                     <div className={`absolute inset-0 rounded-full border-[3px] border-ink ${l.fill} transition-transform duration-500 ease-[var(--ease-hop)] group-hover:scale-105`} />
-                    <Photo
-                      src={o.image}
-                      alt={`A child showing what “${o.word.toLowerCase()}” looks like at camp`}
-                      sizes="(min-width: 1024px) 16rem, 60vw"
-                      fade
-                      className="absolute inset-x-[-25%] bottom-[3px] h-[150%] transition-transform duration-500 ease-[var(--ease-hop)] group-hover:-translate-y-2"
-                      fallback={
-                        <span className="absolute inset-0 grid place-items-center">
-                          <l.Icon aria-hidden strokeWidth={1.6} className={`size-[42%] ${l.icon} transition-transform duration-500 ease-[var(--ease-hop)] group-hover:-rotate-12`} />
-                        </span>
-                      }
-                    />
+                    <span className="absolute inset-0 grid place-items-center">
+                      <l.Icon aria-hidden strokeWidth={1.6} className={`size-[44%] ${l.icon} transition-transform duration-500 ease-[var(--ease-hop)] group-hover:-rotate-12`} />
+                    </span>
                   </div>
-                  <h3 className="mt-8 text-[2.6rem] font-bold">{o.word}</h3>
+                  <h3 className="mt-7 text-[2.6rem] font-bold">{o.word}</h3>
                   <p className="mt-2 max-w-[16rem] text-[1.02rem] text-ink/75">{o.line}</p>
                   <ul className="mt-5 grid gap-2 text-left">
                     {o.skills.map((s) => (

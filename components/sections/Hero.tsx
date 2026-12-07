@@ -2,9 +2,9 @@ import { CalendarDays, MapPin } from "lucide-react";
 import { camp, hero, legend, waitlist } from "@/lib/content";
 import { AgePicker } from "@/components/ui/AgePicker";
 import { Hopscotch } from "@/components/ui/Hopscotch";
-import { Photo } from "@/components/ui/Photo";
+import { Framed } from "@/components/ui/Framed";
 import { Reveal } from "@/components/ui/Reveal";
-import { Sparkle, Squiggle, Stall } from "@/components/ui/Doodles";
+import { Sparkle, Squiggle } from "@/components/ui/Doodles";
 
 export function Hero() {
   return (
@@ -34,18 +34,20 @@ export function Hero() {
             </ul>
           </Reveal>
 
-          {/* Kid photo (or chalk stall until the photo is added) */}
-          <Reveal delay={0.2} className="relative mx-auto w-full max-w-md lg:mx-0 lg:-mr-6 lg:max-w-none lg:justify-self-end">
-            <Sparkle className="absolute -left-4 top-6 size-8 text-sun" />
-            <Sparkle className="absolute -right-2 top-1/3 size-6 text-green" />
-            <Photo
+          {/* Real photo from the last Kids Business Fair */}
+          <Reveal delay={0.2} className="relative mx-auto w-full max-w-sm lg:mx-0 lg:max-w-[25rem] lg:justify-self-end">
+            <Sparkle className="absolute -left-7 -top-5 z-10 size-9 text-sun" />
+            <Sparkle className="absolute -right-6 top-1/3 z-10 size-7 text-green" />
+            <Framed
               src={hero.image}
               alt={hero.imageAlt}
+              caption={hero.imageCaption}
               priority
-              sizes="(min-width: 1024px) 34rem, 90vw"
-              fade
-              className="aspect-[9/7] w-full"
-              fallback={<Stall className="w-full drop-shadow-[0_20px_30px_rgb(0_0_0/0.4)]" />}
+              tone="sun"
+              aspect="aspect-[4/4.3]"
+              objectPosition="50% 45%"
+              sizes="(min-width: 1024px) 25rem, 90vw"
+              className="rotate-[2.5deg]"
             />
           </Reveal>
         </div>
@@ -53,9 +55,9 @@ export function Hero() {
         <p className="mt-10 max-w-xl text-[1.02rem] leading-relaxed text-ink/75 lg:hidden">{hero.promise}</p>
 
         {/* Path + action row */}
-        <div className="mt-14 grid gap-12 lg:-mt-6 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mt-14 grid gap-12 lg:-mt-2 lg:grid-cols-[1fr_auto] lg:items-end">
           <div className="overflow-x-auto pb-2 pt-16 lg:overflow-visible lg:pb-0 lg:pt-0">
-            <div className="lg:pl-2 lg:pt-36">
+            <div className="lg:pl-2 lg:pt-24">
               <Hopscotch />
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-ink/80 lg:mt-14">

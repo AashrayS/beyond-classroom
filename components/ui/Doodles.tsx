@@ -37,32 +37,32 @@ export function CurlyArrow({ className = "" }: { className?: string }) {
   );
 }
 
-/** Chalk market stall: stands in for the hero photo until it is added. */
+/** Chalk-style market stall doodle. */
 export function Stall({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 320 300" className={className} aria-hidden fill="none" strokeLinecap="round" strokeLinejoin="round">
       {/* awning */}
-      <path d="M30 70h260l-10-40H40z" stroke="#f4efe1" strokeWidth="4" />
+      <path d="M30 70h260l-10-40H40z" stroke="#0d262c" strokeWidth="4" />
       {[0, 1, 2, 3, 4, 5].map((i) => (
         <path
           key={i}
           d={`M${30 + i * 43.3} 70q21.6 34 43.3 0`}
-          stroke="#f4efe1"
+          stroke="#0d262c"
           strokeWidth="4"
-          fill={i % 2 ? "#12514f" : "#2e8661"}
+          fill={i % 2 ? "#ffc93c" : "#2e8661"}
         />
       ))}
       {/* posts + counter */}
-      <path d="M44 104v170M276 104v170" stroke="#f4efe1" strokeWidth="4" />
-      <rect x="34" y="190" width="252" height="34" rx="6" stroke="#f4efe1" strokeWidth="4" fill="#11313a" />
-      <path d="M50 224v50M270 224v50" stroke="#f4efe1" strokeWidth="4" />
+      <path d="M44 104v170M276 104v170" stroke="#0d262c" strokeWidth="4" />
+      <rect x="34" y="190" width="252" height="34" rx="6" stroke="#0d262c" strokeWidth="4" fill="#e9e3d2" />
+      <path d="M50 224v50M270 224v50" stroke="#0d262c" strokeWidth="4" />
       {/* products */}
       <rect x="78" y="156" width="34" height="34" rx="6" fill="#ffc93c" />
       <rect x="122" y="146" width="30" height="44" rx="6" fill="#8fbc94" />
       <circle cx="182" cy="172" r="18" fill="#2e8661" />
-      <rect x="212" y="160" width="36" height="30" rx="6" fill="#f4efe1" />
+      <rect x="212" y="160" width="36" height="30" rx="6" fill="#0d262c" />
       {/* sign */}
-      <path d="M118 104l42-14 42 14" stroke="#f4efe1" strokeWidth="3" />
+      <path d="M118 104l42-14 42 14" stroke="#0d262c" strokeWidth="3" />
       <rect x="112" y="104" width="96" height="34" rx="8" fill="#ffc93c" />
       <text x="160" y="128" textAnchor="middle" fontFamily="var(--font-fredoka)" fontWeight="700" fontSize="20" fill="#0d262c">
         OPEN!

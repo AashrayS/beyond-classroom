@@ -1,6 +1,5 @@
 import { Check } from "lucide-react";
 import { camp, waitlist } from "@/lib/content";
-import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { WaitlistForm } from "@/components/ui/WaitlistForm";
 import { Stall } from "@/components/ui/Doodles";
@@ -17,13 +16,7 @@ export function Waitlist() {
                 <h3 className="text-4xl font-bold">For your child</h3>
                 <p className="mt-3 text-ink/75">Five days that feel like a game, and end with profit they earned.</p>
               </div>
-              <Photo
-                src="/images/waitlist-kid.png"
-                alt="A proud child holding a cash box at market day"
-                sizes="(min-width: 768px) 18rem, 50vw"
-                className="absolute bottom-0 right-2 h-[92%] w-1/2"
-                fallback={<Stall className="absolute -bottom-6 right-0 w-1/2 max-w-60 opacity-90" />}
-              />
+              <Stall className="pointer-events-none absolute -bottom-5 right-2 w-[46%] max-w-56" />
             </div>
             <div className="border-t-[3px] border-ink p-8 md:border-l-[3px] md:border-t-0 md:p-10">
               <h3 className="text-4xl font-bold">For you</h3>

@@ -20,7 +20,7 @@ export function Footer() {
             Five days. One real business.
           </p>
           <p className="mt-3 leading-relaxed text-ink/60">
-            A day camp for kids aged 10–14 where skills are earned, not just taught.
+            A day camp for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
           </p>
           <p className="mt-5 text-sm font-semibold text-ink/50">
             {camp.city} · {camp.datesNote}
@@ -85,7 +85,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Logo />
             <span className="hidden h-6 w-px bg-ink/20 sm:block" aria-hidden />
-            <p className="basis-full text-sm text-ink/50 sm:basis-auto">© Beyond Classroom. All rights reserved.</p>
+            <p className="basis-full text-sm text-ink/50 sm:basis-auto">© Polygnan. All rights reserved.</p>
           </div>
           <ul className="flex flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase tracking-[0.18em] text-ink/55">
             {nav.map((n) => (

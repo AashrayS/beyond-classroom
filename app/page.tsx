@@ -7,7 +7,8 @@ import { Hero } from "@/components/sections/Hero";
 import { Nav } from "@/components/sections/Nav";
 import { Outcomes } from "@/components/sections/Outcomes";
 import { Problems } from "@/components/sections/Problems";
-import { Report } from "@/components/sections/Report";
+import { MarketDay } from "@/components/sections/MarketDay";
+import { Org } from "@/components/sections/Org";
 import { Waitlist } from "@/components/sections/Waitlist";
 
 export default function Home() {
@@ -23,8 +24,9 @@ export default function Home() {
         <About />
         <Problems />
         <Days />
+        <MarketDay />
         <Outcomes />
-        <Report />
+        <Org />
         <Faq />
         <Waitlist />
       </main>
