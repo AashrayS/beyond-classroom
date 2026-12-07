@@ -18,14 +18,14 @@ export function SectionTitle({
     <Reveal className="mb-12 grid gap-6 md:mb-16 lg:grid-cols-[1.4fr_1fr] lg:items-end">
       <div>
         {eyebrow && (
-          <p className="mb-4 font-hand text-2xl text-sun">{eyebrow}</p>
+          <p className="mb-4 font-hand text-2xl text-green">{eyebrow}</p>
         )}
         <h2 id={id} className="display-lg">
           {title}
           {accent && (
             <>
               <br />
-              <span className="text-sage">{accent}</span>
+              <span className="text-green">{accent}</span>
             </>
           )}
         </h2>

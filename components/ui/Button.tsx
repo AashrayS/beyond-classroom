@@ -6,7 +6,7 @@ type Variant = "sun" | "outline" | "ink";
 const styles: Record<Variant, string> = {
   sun: "bg-sun text-ink hover:bg-sun-deep shadow-[0_4px_0_0_#c98e00] active:translate-y-[2px] active:shadow-[0_2px_0_0_#c98e00]",
   ink: "bg-ink text-cream hover:bg-ink-2 shadow-[0_4px_0_0_#000] active:translate-y-[2px] active:shadow-[0_2px_0_0_#000]",
-  outline: "border-2 border-cream text-cream hover:bg-cream hover:text-ink",
+  outline: "border-2 border-ink text-ink hover:bg-ink hover:text-cream",
 };
 
 export function buttonClass(variant: Variant = "sun", size: "md" | "lg" = "md") {

@@ -18,7 +18,7 @@ export function Report() {
         <div className="grid gap-6 lg:grid-cols-[1.35fr_1fr]">
           {/* Skills report */}
           <Reveal>
-            <article className="h-full rounded-3xl bg-cream p-6 text-ink shadow-[0_30px_60px_rgb(0_0_0/0.35)] sm:p-8">
+            <article className="h-full card-pop rounded-3xl bg-cream p-6 text-ink sm:p-8">
               <header className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
                   <span className="grid size-12 place-items-center rounded-full bg-sage font-display text-xl font-bold">
@@ -74,7 +74,7 @@ export function Report() {
 
           {/* Team ledger */}
           <Reveal delay={0.12}>
-            <article className="flex h-full flex-col rounded-3xl bg-cream p-6 text-ink shadow-[0_30px_60px_rgb(0_0_0/0.35)] sm:p-8">
+            <article className="flex h-full flex-col card-pop rounded-3xl bg-cream p-6 text-ink sm:p-8">
               <header className="flex items-start justify-between gap-4">
                 <div>
                   <h3 className="text-xl font-semibold">Team ledger</h3>

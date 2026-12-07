@@ -13,23 +13,23 @@ export function Problems() {
             {problems.items.map((p, i) => (
               <li
                 key={p.problem}
-                className={`group flex flex-col gap-8 p-7 md:p-10 ${i > 0 ? "border-t-[3px] border-cream" : ""} ${
+                className={`group flex flex-col gap-8 p-7 md:p-10 ${i > 0 ? "border-t-[3px] border-ink" : ""} ${
                   i === 1 ? "md:border-t-0" : ""
                 } ${i % 2 === 1 ? "md:border-l-[3px]" : ""}`}
               >
                 <div className="flex items-start justify-between gap-6">
                   <span className="font-display text-6xl font-bold leading-none">{i + 1}</span>
-                  <span className="rounded-full border-2 border-cream/40 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cream/70">
+                  <span className="rounded-full border-2 border-ink/40 px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink/70">
                     The problem
                   </span>
                 </div>
-                <p className="font-display text-2xl font-semibold leading-snug text-cream">
+                <p className="font-display text-2xl font-semibold leading-snug text-ink">
                   {p.problem}
                 </p>
                 <p className="mt-auto flex items-start gap-3 text-lg leading-relaxed">
-                  <ArrowDownRight aria-hidden className="mt-1 size-6 shrink-0 text-sun transition-transform duration-300 group-hover:rotate-[-45deg]" />
+                  <ArrowDownRight aria-hidden className="mt-1 size-6 shrink-0 text-green transition-transform duration-300 group-hover:rotate-[-45deg]" />
                   <span>
-                    <span className="font-bold text-sun">At camp: </span>
+                    <span className="font-bold text-green">At camp: </span>
                     {p.fix}
                   </span>
                 </p>

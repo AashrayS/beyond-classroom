@@ -18,7 +18,7 @@ export function AgePicker({ ages, compact = false }: { ages: number[]; compact?:
   return (
     <div className={compact ? "flex flex-col items-center" : ""}>
       <p id="age-picker-label" className="mb-3 text-[0.95rem] font-bold">
-        Who’s joining? <span className="font-normal text-cream/70">Pick an age</span>
+        Who’s joining? <span className="font-normal text-ink/70">Pick an age</span>
       </p>
       <div className="flex flex-wrap items-center gap-3">
         <div role="radiogroup" aria-labelledby="age-picker-label" className="flex gap-2">
@@ -32,7 +32,7 @@ export function AgePicker({ ages, compact = false }: { ages: number[]; compact?:
                 aria-checked={on}
                 onClick={() => setAge(a)}
                 className={`grid size-12 place-items-center rounded-full border-[3px] font-display text-lg font-bold transition-all duration-200 ease-[var(--ease-hop)] hover:-translate-y-1 ${
-                  on ? "border-sun bg-sun text-ink" : "border-cream text-cream"
+                  on ? "border-sun bg-sun text-ink" : "border-ink text-ink hover:bg-cream"
                 }`}
               >
                 {a}

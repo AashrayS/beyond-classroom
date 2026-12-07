@@ -20,7 +20,7 @@ export function Nav() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled || open ? "bg-ink/90 shadow-[0_1px_0_rgb(244_239_225/0.12)] backdrop-blur-md" : ""
+        scrolled || open ? "bg-white/90 shadow-[0_1px_0_rgb(13_38_44/0.1)] backdrop-blur-md" : ""
       }`}
     >
       <nav aria-label="Main" className="container-bc flex h-20 items-center justify-between gap-6">
@@ -28,7 +28,7 @@ export function Nav() {
         <ul className="hidden items-center gap-8 md:flex">
           {nav.map((n) => (
             <li key={n.href}>
-              <a href={n.href} className="text-[0.95rem] font-semibold text-cream/80 transition-colors hover:text-sun">
+              <a href={n.href} className="text-[0.95rem] font-semibold text-ink/80 transition-colors hover:text-green">
                 {n.label}
               </a>
             </li>
@@ -42,7 +42,7 @@ export function Nav() {
           </span>
           <button
             type="button"
-            className="grid size-11 place-items-center rounded-xl border-2 border-cream/40 md:hidden"
+            className="grid size-11 place-items-center rounded-xl border-2 border-ink/40 md:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -54,7 +54,7 @@ export function Nav() {
       </nav>
       {open && (
         <div id="mobile-menu" className="container-bc pb-6 md:hidden">
-          <ul className="grid gap-1 border-t border-cream/15 pt-4">
+          <ul className="grid gap-1 border-t border-ink/15 pt-4">
             {nav.map((n) => (
               <li key={n.href}>
                 <a href={n.href} onClick={() => setOpen(false)} className="block rounded-lg px-2 py-3 font-display text-xl font-semibold">

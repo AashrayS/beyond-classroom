@@ -5,10 +5,10 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const look = {
-  sage: { chip: "bg-sage text-ink", fill: "bg-sage/15", icon: "text-sage", Icon: Lightbulb },
+  sage: { chip: "bg-sage text-ink", fill: "bg-sage/15", icon: "text-green", Icon: Lightbulb },
   green: { chip: "bg-green text-cream", fill: "bg-green/20", icon: "text-green", Icon: Hammer },
-  sun: { chip: "bg-sun text-ink", fill: "bg-sun/15", icon: "text-sun", Icon: Megaphone },
-  cream: { chip: "bg-cream text-ink", fill: "bg-cream/10", icon: "text-cream", Icon: PiggyBank },
+  sun: { chip: "bg-sun text-ink", fill: "bg-sun/15", icon: "text-sun-deep", Icon: Megaphone },
+  cream: { chip: "bg-cream-2 text-ink border border-ink/30", fill: "bg-cream", icon: "text-ink", Icon: PiggyBank },
 } as const;
 
 export function Outcomes() {
@@ -23,7 +23,7 @@ export function Outcomes() {
               <li key={o.word}>
                 <Reveal delay={i * 0.1} className="flex flex-col items-center text-center">
                   <div className="group relative mt-24 aspect-square w-[78%] max-w-64">
-                    <div className={`absolute inset-0 rounded-full border-[3px] border-cream ${l.fill} transition-transform duration-500 ease-[var(--ease-hop)] group-hover:scale-105`} />
+                    <div className={`absolute inset-0 rounded-full border-[3px] border-ink ${l.fill} transition-transform duration-500 ease-[var(--ease-hop)] group-hover:scale-105`} />
                     <Photo
                       src={o.image}
                       alt={`A child showing what “${o.word.toLowerCase()}” looks like at camp`}
@@ -38,7 +38,7 @@ export function Outcomes() {
                     />
                   </div>
                   <h3 className="mt-8 text-[2.6rem] font-bold">{o.word}</h3>
-                  <p className="mt-2 max-w-[16rem] text-[1.02rem] text-cream/75">{o.line}</p>
+                  <p className="mt-2 max-w-[16rem] text-[1.02rem] text-ink/75">{o.line}</p>
                   <ul className="mt-5 grid gap-2 text-left">
                     {o.skills.map((s) => (
                       <li key={s} className="flex items-center gap-2.5 text-sm font-bold">
@@ -47,8 +47,8 @@ export function Outcomes() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-6 max-w-[17rem] border-t border-cream/20 pt-4 text-sm leading-relaxed text-cream/80">
-                    <span className="font-bold text-sun">Key takeaway: </span>
+                  <p className="mt-6 max-w-[17rem] border-t border-ink/20 pt-4 text-sm leading-relaxed text-ink/80">
+                    <span className="font-bold text-green">Key takeaway: </span>
                     {o.takeaway}
                   </p>
                 </Reveal>

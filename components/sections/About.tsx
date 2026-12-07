@@ -11,7 +11,7 @@ export function About() {
       <div className="container-bc grid items-center gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
         {/* Team board mock-up */}
         <Reveal className="order-2 lg:order-1">
-          <div className="rounded-3xl bg-cream p-3 text-ink shadow-[0_30px_60px_rgb(0_0_0/0.35)] sm:p-4">
+          <div className="card-pop rounded-3xl bg-cream p-3 text-ink sm:p-4">
             <div className="grid grid-cols-3 gap-3">
               {[lead, ...rest].map((m, i) => (
                 <figure
@@ -60,21 +60,21 @@ export function About() {
         </Reveal>
 
         <Reveal delay={0.1} className="order-1 lg:order-2">
-          <p className="mb-4 font-hand text-2xl text-sun">{about.eyebrow}</p>
+          <p className="mb-4 font-hand text-2xl text-green">{about.eyebrow}</p>
           <h2 id="about-title" className="display-lg">
             {about.title}
             <br />
-            <span className="text-sage">{about.titleAccent}</span>
+            <span className="text-green">{about.titleAccent}</span>
           </h2>
           {about.body.map((p) => (
             <p key={p} className="lead mt-6">
               {p}
             </p>
           ))}
-          <dl className="mt-10 border-t border-cream/20">
+          <dl className="mt-10 border-t border-ink/20">
             {about.facts.map((f) => (
-              <div key={f.k} className="grid grid-cols-[7rem_1fr] border-b border-cream/20 py-4">
-                <dt className="text-sm font-semibold text-cream/60">{f.k}</dt>
+              <div key={f.k} className="grid grid-cols-[7rem_1fr] border-b border-ink/20 py-4">
+                <dt className="text-sm font-semibold text-ink/60">{f.k}</dt>
                 <dd className="font-display text-lg font-semibold">{f.v}</dd>
               </div>
             ))}

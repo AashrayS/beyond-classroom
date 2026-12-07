@@ -12,7 +12,7 @@ const fill: Record<Step["kind"], string> = {
   team: "bg-sage text-ink",
   money: "bg-sun text-ink",
   build: "bg-green text-cream",
-  sell: "bg-cream text-ink",
+  sell: "bg-cream-2 text-ink",
 };
 
 /** Grid placement: 1, 2, [3 over 4], 5, then the PROFIT half-circle. */
@@ -52,8 +52,8 @@ export function Hopscotch() {
             key={s.day}
             role="listitem"
             {...hop(i)}
-            className={`relative -m-[1.5px] flex h-[var(--b)] w-[var(--b)] flex-col justify-between border-[3px] border-cream p-[calc(var(--b)*0.09)] ${place[s.day]} ${
-              s.done ? fill[s.kind] : "text-cream"
+            className={`relative -m-[1.5px] flex h-[var(--b)] w-[var(--b)] flex-col justify-between border-[3px] border-ink p-[calc(var(--b)*0.09)] ${place[s.day]} ${
+              s.done ? fill[s.kind] : "bg-white text-ink"
             }`}
           >
             <div className="flex items-start justify-between">
@@ -74,15 +74,15 @@ export function Hopscotch() {
                 >
                   <Coin className="size-[calc(var(--b)*0.3)] text-[calc(var(--b)*0.12)]" />
                 </motion.span>
-                <span className="absolute bottom-[calc(100%+12px)] left-1/2 hidden w-max -translate-x-1/2 rounded-xl bg-cream px-3 py-2 text-ink shadow-xl sm:block">
+                <span className="absolute bottom-[calc(100%+12px)] left-1/2 hidden w-max -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-cream shadow-xl sm:block">
                   <span className="flex items-center gap-2 font-display text-sm font-semibold">
                     {s.title}
                     <span className="rounded-full bg-sun px-2 py-0.5 text-xs">Today</span>
                   </span>
-                  <span className="mt-0.5 flex items-center gap-1.5 text-xs font-semibold text-ink/70">
+                  <span className="mt-0.5 flex items-center gap-1.5 text-xs font-semibold text-cream/70">
                     <span className="size-2 rounded-full bg-green" /> Pick the winner, set the price
                   </span>
-                  <span className="absolute left-1/2 top-full size-3 -translate-x-1/2 -translate-y-1.5 rotate-45 bg-cream" />
+                  <span className="absolute left-1/2 top-full size-3 -translate-x-1/2 -translate-y-1.5 rotate-45 bg-ink" />
                 </span>
               </>
             )}
@@ -93,10 +93,10 @@ export function Hopscotch() {
       <motion.div
         role="listitem"
         {...hop(5)}
-        className="col-start-5 row-span-2 -ml-[3px] flex h-[calc(var(--b)*1.75)] flex-col justify-center self-center rounded-r-full border-[3px] border-cream pl-[calc(var(--b)*0.14)]"
+        className="col-start-5 row-span-2 -ml-[3px] flex h-[calc(var(--b)*1.75)] flex-col justify-center self-center rounded-r-full border-[3px] border-ink pl-[calc(var(--b)*0.14)]"
       >
         <span className="font-display text-[calc(var(--b)*0.24)] font-bold leading-none">PROFIT</span>
-        <span className="text-[calc(var(--b)*0.1)] font-semibold text-cream/75">yours to keep</span>
+        <span className="text-[calc(var(--b)*0.1)] font-semibold text-ink/75">yours to keep</span>
       </motion.div>
     </div>
   );

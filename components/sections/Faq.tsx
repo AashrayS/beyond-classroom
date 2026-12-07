@@ -11,10 +11,10 @@ export function Faq() {
         <Reveal>
           <div className="chalk">
             {faq.items.map((f, i) => (
-              <details key={f.q} className={`group ${i > 0 ? "border-t-[3px] border-cream" : ""}`}>
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-6 font-display text-xl font-semibold transition-colors hover:text-sun sm:px-8 sm:text-2xl [&::-webkit-details-marker]:hidden">
+              <details key={f.q} className={`group ${i > 0 ? "border-t-[3px] border-ink" : ""}`}>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-6 font-display text-xl font-semibold transition-colors hover:text-green sm:px-8 sm:text-2xl [&::-webkit-details-marker]:hidden">
                   {f.q}
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-cream transition-transform duration-300 group-open:rotate-45 group-open:border-sun group-open:bg-sun group-open:text-ink">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-ink transition-transform duration-300 group-open:rotate-45 group-open:border-sun group-open:bg-sun group-open:text-ink">
                     <Plus aria-hidden className="size-5" />
                   </span>
                 </summary>

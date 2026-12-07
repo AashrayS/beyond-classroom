@@ -11,11 +11,11 @@ export function Waitlist() {
       <div className="container-bc">
         <Reveal>
           {/* Two boxes on top, then the half-circle "home" of the hopscotch */}
-          <div className="grid border-[3px] border-cream md:grid-cols-2">
+          <div className="grid border-[3px] border-ink md:grid-cols-2">
             <div className="relative flex min-h-72 flex-col justify-between overflow-hidden p-8 md:p-10">
               <div className="relative z-10 max-w-[15rem]">
                 <h3 className="text-4xl font-bold">For your child</h3>
-                <p className="mt-3 text-cream/75">Five days that feel like a game, and end with profit they earned.</p>
+                <p className="mt-3 text-ink/75">Five days that feel like a game, and end with profit they earned.</p>
               </div>
               <Photo
                 src="/images/waitlist-kid.png"
@@ -25,7 +25,7 @@ export function Waitlist() {
                 fallback={<Stall className="absolute -bottom-6 right-0 w-1/2 max-w-60 opacity-90" />}
               />
             </div>
-            <div className="border-t-[3px] border-cream p-8 md:border-l-[3px] md:border-t-0 md:p-10">
+            <div className="border-t-[3px] border-ink p-8 md:border-l-[3px] md:border-t-0 md:p-10">
               <h3 className="text-4xl font-bold">For you</h3>
               <ul className="mt-5 grid gap-3">
                 {waitlist.perks.map((p) => (
@@ -39,10 +39,10 @@ export function Waitlist() {
               </ul>
             </div>
           </div>
-          <div className="-mt-[3px] rounded-b-[2.5rem] border-[3px] border-t-0 border-cream px-5 pb-16 pt-14 text-center sm:px-10 md:rounded-b-[50%_22%] md:pb-32">
-            <p className="font-hand text-2xl text-sun">{camp.datesNote}</p>
+          <div className="-mt-[3px] rounded-b-[2.5rem] border-[3px] border-t-0 border-ink px-5 pb-16 pt-14 text-center sm:px-10 md:rounded-b-[50%_22%] md:pb-32">
+            <p className="font-hand text-2xl text-green">{camp.datesNote}</p>
             <h2 id="waitlist-title" className="display-lg mt-2">
-              {waitlist.title} <span className="text-sun">{waitlist.titleAccent}</span>
+              {waitlist.title} <span className="text-green">{waitlist.titleAccent}</span>
             </h2>
             <p className="lead mx-auto mt-5 max-w-xl">{waitlist.sub}</p>
             <div className="relative mt-12">

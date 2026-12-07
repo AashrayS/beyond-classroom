@@ -48,8 +48,8 @@ export const legend = [
   { label: "Team", color: "bg-sage" },
   { label: "Money", color: "bg-sun" },
   { label: "Build", color: "bg-green" },
-  { label: "Sell", color: "bg-cream" },
-  { label: "Up next", color: "border-2 border-cream" },
+  { label: "Sell", color: "bg-cream-2 ring-1 ring-ink/40" },
+  { label: "Up next", color: "border-2 border-ink" },
 ];
 
 export const fact = {

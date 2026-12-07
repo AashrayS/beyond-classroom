@@ -8,7 +8,7 @@ const icons = [
   { Icon: Users, bg: "bg-sage text-ink" },
   { Icon: HandCoins, bg: "bg-sun text-ink" },
   { Icon: Hammer, bg: "bg-green text-cream" },
-  { Icon: Megaphone, bg: "bg-cream text-ink" },
+  { Icon: Megaphone, bg: "bg-cream-2 text-ink" },
   { Icon: Store, bg: "bg-ink text-sun" },
 ];
 
@@ -24,7 +24,7 @@ export function Days() {
             return (
               <li
                 key={d.day}
-                className={`relative ${i > 0 ? "border-t-[3px] border-cream lg:border-l-[3px] lg:border-t-0" : ""} ${
+                className={`relative ${i > 0 ? "border-t-[3px] border-ink lg:border-l-[3px] lg:border-t-0" : ""} ${
                   last ? "bg-sun text-ink" : ""
                 }`}
               >
@@ -35,14 +35,14 @@ export function Days() {
                       <Icon aria-hidden className="size-5" />
                     </span>
                   </div>
-                  <p className={`mt-6 text-xs font-bold uppercase tracking-wider ${last ? "text-ink/60" : "text-sage"}`}>Day {d.day}</p>
+                  <p className={`mt-6 text-xs font-bold uppercase tracking-wider ${last ? "text-ink/60" : "text-green"}`}>Day {d.day}</p>
                   <h3 className="mt-1 text-2xl font-semibold">{d.title}</h3>
-                  <p className={`mt-3 text-[0.98rem] leading-relaxed ${last ? "text-ink/80" : "text-cream/75"}`}>{d.body}</p>
+                  <p className={`mt-3 text-[0.98rem] leading-relaxed ${last ? "text-ink/80" : "text-ink/75"}`}>{d.body}</p>
                   <ul className="mt-6 flex flex-wrap gap-1.5 pt-2 lg:mt-auto">
                     {d.tags.map((t) => (
                       <li
                         key={t}
-                        className={`rounded-full px-2.5 py-1 text-xs font-bold ${last ? "bg-ink text-cream" : "border border-cream/35 text-cream/85"}`}
+                        className={`rounded-full px-2.5 py-1 text-xs font-bold ${last ? "bg-ink text-cream" : "border border-ink/35 text-ink/85"}`}
                       >
                         {t}
                       </li>
