@@ -12,8 +12,8 @@
   --color-sun: #ffc93c;
   --color-sun-deep: #f2b21b;
 
-  --font-display: var(--font-fredoka);
-  --font-sans: var(--font-nunito);
+  --font-display: var(--font-bricolage);
+  --font-sans: var(--font-jakarta);
   --font-hand: var(--font-caveat);
 
   --ease-hop: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -37,7 +37,7 @@
   h2,
   h3 {
     font-family: var(--font-display), system-ui, sans-serif;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.035em;
     line-height: 0.98;
   }
 

@@ -71,7 +71,7 @@ export function Footer() {
             y="104"
             textLength="1000"
             lengthAdjust="spacingAndGlyphs"
-            style={{ fontFamily: "var(--font-fredoka)", fontWeight: 700, fontSize: 132 }}
+            style={{ fontFamily: "var(--font-bricolage)", fontWeight: 700, fontSize: 132 }}
             fill="#0d262c"
           >
             BEYOND<tspan fill="#2e8661"> CLASSROOM</tspan>

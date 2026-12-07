@@ -64,7 +64,7 @@ export function Stall({ className = "" }: { className?: string }) {
       {/* sign */}
       <path d="M118 104l42-14 42 14" stroke="#0d262c" strokeWidth="3" />
       <rect x="112" y="104" width="96" height="34" rx="8" fill="#ffc93c" />
-      <text x="160" y="128" textAnchor="middle" fontFamily="var(--font-fredoka)" fontWeight="700" fontSize="20" fill="#0d262c">
+      <text x="160" y="128" textAnchor="middle" fontFamily="var(--font-bricolage)" fontWeight="700" fontSize="20" fill="#0d262c">
         OPEN!
       </text>
     </svg>
