@@ -41,9 +41,7 @@ export function Hero() {
             <Framed
               src={hero.image}
               alt={hero.imageAlt}
-              caption={hero.imageCaption}
               priority
-              tone="sun"
               aspect="aspect-[4/4.3]"
               objectPosition="50% 45%"
               sizes="(min-width: 1024px) 25rem, 90vw"

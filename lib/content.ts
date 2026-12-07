@@ -33,7 +33,6 @@ export const hero = {
     "In 5 days your child spots problems, pitches to a bank, makes a product, markets a real event, sells to real customers, pays back a loan, and comes home with profit they earned.",
   image: "/images/fair-candles.jpg",
   imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
-  imageCaption: "A real stall from our last Kids Business Fair",
 };
 
 /** The hopscotch path in the hero. Matches the 5-day plan. */
@@ -74,7 +73,6 @@ export const about = {
   ],
   image: "/images/fair-pitch.jpg",
   imageAlt: "Four girls wearing Polygnan badges talking about their business with a mentor",
-  imageCaption: "Kids explaining their business at the last fair",
   facts: [
     { k: "Who", v: "Kids aged 10–14" },
     { k: "How long", v: "5 days, daytime" },
@@ -191,21 +189,18 @@ export const marketDay = {
     {
       src: "/images/fair-diyas.jpg",
       alt: "Three girls at their stall showing a hand-painted clay diya to a customer",
-      caption: "Pitching hand-painted diyas to a customer",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-cards.jpg",
       alt: "Boys selling handmade cards, bookmarks and portraits to a buyer at their stall",
-      caption: "Handmade cards, bookmarks and portraits",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-parent.jpg",
       alt: "Parents talking with a Polygnan team member in front of the fair banner",
-      caption: "Families came out to shop and cheer",
       w: 1400,
       h: 1072,
     },
@@ -220,9 +215,9 @@ export const org = {
   body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience into five focused days.",
   tagline: "Empowering young minds through creativity, compassion and confidence.",
   photos: [
-    { src: "/images/polygnan-classroom.jpg", alt: "A class of students holding up a giant pair of paper wings covered in their drawings", caption: "Classroom workshops" },
-    { src: "/images/polygnan-fieldtrip.jpg", alt: "Children studying trays of insect specimens on a museum field trip", caption: "Field trips" },
-    { src: "/images/polygnan-mask.jpg", alt: "A girl proudly holding up a mask she decorated", caption: "Art projects" },
+    { src: "/images/polygnan-classroom.jpg", alt: "A class of students holding up a giant pair of paper wings covered in their drawings" },
+    { src: "/images/polygnan-fieldtrip.jpg", alt: "Children studying trays of insect specimens on a museum field trip" },
+    { src: "/images/polygnan-mask.jpg", alt: "A girl proudly holding up a mask she decorated" },
   ],
 };
 

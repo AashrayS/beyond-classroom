@@ -18,14 +18,14 @@ export function MarketDay() {
         />
         <div className="grid gap-8 lg:grid-cols-[1.35fr_1fr] lg:gap-10">
           <Reveal>
-            <Framed {...first} aspect="aspect-[16/10]" tone="sun" sizes="(min-width: 1024px) 44rem, 92vw" className="-rotate-1" />
+            <Framed {...first} aspect="aspect-[16/10]" sizes="(min-width: 1024px) 44rem, 92vw" className="-rotate-1" />
           </Reveal>
           <div className="grid gap-8 lg:gap-10">
             <Reveal delay={0.1}>
               <Framed {...second} aspect="aspect-[16/9]" sizes="(min-width: 1024px) 30rem, 92vw" className="rotate-1" />
             </Reveal>
             <Reveal delay={0.2}>
-              <Framed {...third} aspect="aspect-[16/9]" tone="sage" objectPosition="50% 30%" sizes="(min-width: 1024px) 30rem, 92vw" className="-rotate-[0.5deg]" />
+              <Framed {...third} aspect="aspect-[16/9]" objectPosition="50% 30%" sizes="(min-width: 1024px) 30rem, 92vw" className="-rotate-[0.5deg]" />
             </Reveal>
           </div>
         </div>

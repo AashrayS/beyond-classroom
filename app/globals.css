@@ -66,11 +66,6 @@
   .chalk {
     border: 3px solid var(--color-ink);
   }
-  /* Outlined card with a hard offset shadow so it pops on white */
-  .card-pop {
-    border: 3px solid var(--color-ink);
-    box-shadow: 8px 8px 0 0 var(--color-ink);
-  }
   .display-xl {
     font-size: clamp(3rem, 7.6vw, 6.4rem);
     font-weight: 700;

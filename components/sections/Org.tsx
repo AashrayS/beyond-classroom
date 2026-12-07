@@ -5,7 +5,6 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const tilt = ["-rotate-1", "rotate-[1.5deg]", "-rotate-[0.5deg]"];
-const tones = ["cream", "sage", "sun"] as const;
 
 /** Who runs the camp: Polygnan and its wider work with kids. */
 export function Org() {
@@ -19,8 +18,6 @@ export function Org() {
               <Framed
                 src={p.src}
                 alt={p.alt}
-                caption={p.caption}
-                tone={tones[i]}
                 aspect={i === 0 ? "aspect-[16/9]" : "aspect-[3/4]"}
                 objectPosition={i === 2 ? "50% 5%" : "center"}
                 sizes={i === 0 ? "(min-width: 1024px) 36rem, 92vw" : "(min-width: 1024px) 20rem, 46vw"}

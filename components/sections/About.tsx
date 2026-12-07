@@ -11,7 +11,6 @@ export function About() {
           <Framed
             src={about.image}
             alt={about.imageAlt}
-            caption={about.imageCaption}
             aspect="aspect-[3/2]"
             objectPosition="60% 40%"
             className="-rotate-[1.5deg]"
