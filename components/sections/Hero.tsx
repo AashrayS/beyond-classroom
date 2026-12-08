@@ -4,42 +4,46 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
 /**
- * Exactly one screen tall on md+: the text block takes what it needs and the
- * real event photo fills the rest, so the photo is always in the first view.
+ * Full-screen hero: a real photo from Polygnan's Kids Business Fair fills the
+ * first view (inset under the nav), with the headline and CTA laid over it.
  */
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pb-6 pt-24 md:!h-svh md:min-h-[600px] md:pb-8 md:pt-28">
-      <div className="container-bc flex h-full flex-col">
-        <Reveal className="text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.12em] text-green sm:text-sm sm:tracking-[0.16em]">{hero.eyebrow}</p>
-          <h1 className="mx-auto mt-4 font-serif text-[clamp(3.25rem,min(8.4vw,11.5vh),7.25rem)] font-normal leading-[0.92] tracking-[-0.015em]">
-            {hero.titleTop}
-            <br />
-            <em className="text-green">{hero.titleEnd}</em>
-          </h1>
-          <p className="lead mx-auto mt-6 max-w-xl md:mt-7">{hero.sub}</p>
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:mt-7">
-            <Button href="#waitlist" size="lg">
-              Join the waitlist
-            </Button>
-            <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
-              How it works
-            </a>
-          </div>
-        </Reveal>
-
-        {/* Real photo from the last Kids Business Fair: fills the rest of the screen */}
-        <figure className="relative mt-8 aspect-[4/3] min-h-[200px] overflow-hidden rounded-[2rem] border-[3px] border-ink bg-sage md:mt-10 md:aspect-auto md:flex-1">
+    <section id="top" className="relative h-svh min-h-[600px] px-2 pb-2 pt-20 sm:px-3 sm:pb-3">
+      <div className="relative h-full overflow-hidden rounded-[1.75rem] bg-ink sm:rounded-[2.25rem]">
+        {/* Photo: top half on phones, right side on desktop, fading into the ink panel */}
+        <div className="absolute inset-x-0 top-0 h-[55%] md:inset-y-0 md:left-auto md:right-0 md:h-full md:w-[64%]">
           <Image
             src={hero.image}
             alt={hero.imageAlt}
             fill
             priority
-            sizes="(min-width: 1280px) 72rem, 94vw"
-            className="object-cover object-[68%_45%] md:object-[50%_42%]"
+            sizes="(min-width: 768px) 64vw, 100vw"
+            className="object-cover object-[64%_35%] md:object-[62%_40%]"
           />
-        </figure>
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent md:bg-gradient-to-r md:from-ink md:via-ink/10 md:to-transparent md:[background-size:45%_100%] md:bg-no-repeat" />
+        </div>
+
+        <div className="container-bc relative flex h-full flex-col justify-end pb-8 sm:pb-12 md:justify-center md:pb-0">
+          <Reveal className="max-w-xl text-white md:pb-4">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-sun sm:text-sm">{hero.eyebrow}</p>
+            <h1 className="mt-4 font-serif text-[clamp(3rem,min(6.6vw,12vh),6.5rem)] font-normal leading-[0.92] tracking-[-0.015em]">
+              {hero.titleTop}
+              <br />
+              <em className="text-sun">{hero.titleEnd}</em>
+            </h1>
+            <p className="mt-5 max-w-md text-[1.05rem] leading-relaxed text-white/85 sm:text-lg">{hero.sub}</p>
+            <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3">
+              <Button href="#waitlist" size="lg">
+                Join the waitlist
+              </Button>
+              <a href="#how-it-works" className="text-sm font-bold text-white underline decoration-sun decoration-2 underline-offset-4 hover:text-sun">
+                How it works
+              </a>
+            </div>
+          </Reveal>
+        </div>
+
       </div>
     </section>
   );
