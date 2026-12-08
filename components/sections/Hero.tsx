@@ -4,61 +4,45 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { Squiggle } from "@/components/ui/Doodles";
 
-const facts = [
-  { label: "Ages", value: "10–14" },
-  { label: "Dates", value: "Soon", accent: true },
-];
-
+/**
+ * Exactly one screen tall on md+: the text block takes what it needs and the
+ * real event photo fills the rest, so the photo is always in the first view.
+ */
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pb-12 pt-28 lg:pt-32">
-      <div className="container-bc">
-        <Reveal>
-          <h1 className="mx-auto max-w-5xl text-center text-[clamp(2.75rem,6.6vw,5.75rem)] font-bold leading-[0.98]">
-            {hero.titleTop} {hero.titleMid}{" "}
+    <section id="top" className="relative overflow-hidden pb-6 pt-24 md:!h-svh md:min-h-[600px] md:pb-8 md:pt-28">
+      <div className="container-bc flex h-full flex-col">
+        <Reveal className="text-center">
+          <p className="text-xs font-bold uppercase tracking-[0.12em] text-green sm:text-sm sm:tracking-[0.16em]">{hero.eyebrow}</p>
+          <h1 className="mx-auto mt-4 text-[clamp(2.75rem,min(7vw,9.5vh),6rem)] font-bold leading-[0.95] tracking-[-0.025em]">
+            {hero.titleTop}
+            <br />
             <span className="relative inline-block text-green">
               {hero.titleEnd}
-              <Squiggle className="pointer-events-none absolute left-0 top-[calc(100%-0.02em)] h-[0.14em] w-full text-sun" />
+              <Squiggle className="pointer-events-none absolute left-0 top-[calc(100%-0.04em)] h-[0.13em] w-full text-sun" />
             </span>
           </h1>
+          <p className="lead mx-auto mt-6 max-w-xl md:mt-7">{hero.sub}</p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:mt-7">
+            <Button href="#waitlist" size="lg">
+              Join the waitlist
+            </Button>
+            <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
+              How it works
+            </a>
+          </div>
         </Reveal>
 
-        <Reveal delay={0.1} className="mt-10 grid gap-8 md:mt-14 md:grid-cols-[1fr_auto] md:items-end">
-          <div className="max-w-md">
-            <p className="font-display text-xl font-semibold sm:text-2xl">{hero.sub}</p>
-            <p className="mt-3 text-[1.02rem] leading-relaxed text-ink/75">{hero.promise}</p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Button href="#waitlist" size="lg">
-                Join the waitlist
-              </Button>
-              <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
-                How it works
-              </a>
-            </div>
-          </div>
-
-          <dl className="flex gap-8 sm:gap-12 md:text-right">
-            {facts.map((f) => (
-              <div key={f.label}>
-                <dt className="text-sm text-ink/70">{f.label}</dt>
-                <dd className={`font-display text-4xl font-bold sm:text-5xl ${f.accent ? "text-green" : ""}`}>{f.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </Reveal>
-
-        {/* Real photo from the last Kids Business Fair: in view on first load, no reveal delay */}
-        <figure className="relative mt-10 overflow-hidden rounded-[2rem] border-[3px] border-ink bg-sage md:mt-12">
-          <div className="relative aspect-[4/3] sm:aspect-[16/8] lg:aspect-[21/8]">
-            <Image
-              src={hero.image}
-              alt={hero.imageAlt}
-              fill
-              priority
-              sizes="(min-width: 1280px) 72rem, 94vw"
-              className="object-cover object-[68%_45%] sm:object-[50%_45%]"
-            />
-          </div>
+        {/* Real photo from the last Kids Business Fair: fills the rest of the screen */}
+        <figure className="relative mt-8 aspect-[4/3] min-h-[200px] overflow-hidden rounded-[2rem] border-[3px] border-ink bg-sage md:mt-10 md:aspect-auto md:flex-1">
+          <Image
+            src={hero.image}
+            alt={hero.imageAlt}
+            fill
+            priority
+            sizes="(min-width: 1280px) 72rem, 94vw"
+            className="object-cover object-[68%_45%] md:object-[50%_42%]"
+          />
         </figure>
       </div>
     </section>

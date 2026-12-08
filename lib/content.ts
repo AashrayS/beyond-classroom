@@ -24,12 +24,10 @@ export const nav = [
 ];
 
 export const hero = {
+  eyebrow: "Ages 10–14 · Dates announced soon",
   titleTop: "Their first",
-  titleMid: "real",
-  titleEnd: "business.",
-  sub: "Kids run it. You watch them earn.",
-  promise:
-    "Your child spots a real problem, builds a product, pitches it, sells to real customers and comes home with profit they earned.",
+  titleEnd: "real business.",
+  sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
   image: "/images/fair-pitch.jpg",
   imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
 };
