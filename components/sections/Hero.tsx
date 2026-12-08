@@ -3,43 +3,79 @@ import { hero } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
+/** A real photo card that breaks out of the hero panel's edge. */
+function PhotoCard({ src, alt, className, sizes }: { src: string; alt: string; className: string; sizes: string }) {
+  return (
+    <figure className={`overflow-hidden rounded-2xl border-[3px] border-ink bg-sage ${className}`}>
+      <Image src={src} alt={alt} fill priority sizes={sizes} className="object-cover" />
+    </figure>
+  );
+}
+
 /**
- * Full-screen hero on white: message on the left, a tall real photo from
- * Polygnan's Kids Business Fair filling the right (on top on phones).
+ * Poster-style hero: a white grid panel with a big centred headline, real
+ * fair photos breaking out of both sides, and a ribbon of outcomes across it.
  */
 export function Hero() {
+  const words = [...hero.ribbon, ...hero.ribbon];
   return (
-    <section id="top" className="relative h-svh min-h-[600px] pb-4 pt-20 sm:pb-6">
-      <div className="container-bc flex h-full flex-col gap-6 pt-2 md:grid md:grid-cols-[1fr_1.1fr] md:items-center md:gap-12 md:pt-4 lg:gap-16">
-        <Reveal className="order-2 md:order-1">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-green sm:text-sm">{hero.eyebrow}</p>
-          <h1 className="mt-4 font-serif text-[clamp(3rem,min(6.4vw,12vh),6.5rem)] font-normal leading-[0.92] tracking-[-0.015em]">
-            {hero.titleTop}
-            <br />
-            <em className="text-green">{hero.titleEnd}</em>
-          </h1>
-          <p className="lead mt-5 max-w-md">{hero.sub}</p>
-          <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3">
-            <Button href="#waitlist" size="lg">
-              Join the waitlist
-            </Button>
-            <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
-              How it works
-            </a>
+    <section id="top" className="relative h-svh min-h-[600px] overflow-x-clip pb-4 pt-20 sm:pb-6">
+      <div className="container-bc h-full">
+        <div
+          className="relative flex h-full flex-col items-center justify-center rounded-[2rem] border-[3px] border-ink px-5 pb-28 pt-8 text-center sm:rounded-[2.5rem] md:pb-32"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgb(143 188 148 / 0.28) 1px, transparent 1px), linear-gradient(90deg, rgb(143 188 148 / 0.28) 1px, transparent 1px)",
+            backgroundSize: "56px 56px",
+            backgroundPosition: "center",
+          }}
+        >
+          {/* Real photos: a pair above the text on phones, breaking out of the sides on desktop */}
+          <div className="mb-6 flex justify-center gap-3 md:mb-0">
+            <PhotoCard
+              src={hero.sideImage}
+              alt={hero.sideImageAlt}
+              sizes="(min-width: 768px) 14rem, 8rem"
+              className="relative aspect-[4/5] w-32 -rotate-6 md:absolute md:-left-6 md:top-[10%] md:w-[clamp(10rem,14.5vw,14rem)] lg:-left-10 [&_img]:object-[12%_50%]"
+            />
+            <PhotoCard
+              src={hero.image}
+              alt={hero.imageAlt}
+              sizes="(min-width: 768px) 14rem, 8rem"
+              className="relative aspect-[4/5] w-32 rotate-6 md:absolute md:-right-6 md:bottom-[24%] md:w-[clamp(10rem,14.5vw,14rem)] lg:-right-10 [&_img]:object-[50%_40%]"
+            />
           </div>
-        </Reveal>
 
-        {/* Real photo: in view on first load, no reveal delay */}
-        <figure className="relative order-1 min-h-0 flex-1 overflow-hidden rounded-[2rem] border-[3px] border-ink bg-sage md:order-2 md:h-full md:flex-none">
-          <Image
-            src={hero.image}
-            alt={hero.imageAlt}
-            fill
-            priority
-            sizes="(min-width: 768px) 55vw, 100vw"
-            className="object-cover object-[50%_35%] md:object-[50%_50%]"
-          />
-        </figure>
+          <Reveal className="relative max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-green sm:text-sm">{hero.eyebrow}</p>
+            <h1 className="mt-4 text-[clamp(2.6rem,min(6.4vw,11vh),5.75rem)] font-extrabold uppercase leading-[0.92] tracking-[-0.02em]">
+              {hero.titleTop}
+              <br />
+              <span className="text-green">{hero.titleEnd}</span>
+            </h1>
+            <p className="lead mx-auto mt-5 max-w-lg">{hero.sub}</p>
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
+              <Button href="#waitlist" size="lg">
+                Join the waitlist
+              </Button>
+              <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
+                How it works
+              </a>
+            </div>
+          </Reveal>
+
+          {/* Outcome ribbon crossing the panel */}
+          <div aria-hidden className="absolute -inset-x-8 bottom-8 z-10 -rotate-2 overflow-hidden border-y-[3px] border-ink bg-green py-3 sm:bottom-10 md:-inset-x-16">
+            <div className="marquee flex w-max">
+              {words.map((w, i) => (
+                <span key={i} className="flex items-center gap-6 pr-6 font-display text-base font-bold uppercase tracking-[0.08em] text-white sm:text-lg">
+                  {w}
+                  <span className="size-2 rounded-full bg-sun" />
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

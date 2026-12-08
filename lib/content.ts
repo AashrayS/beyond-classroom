@@ -28,6 +28,9 @@ export const hero = {
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
+  ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Teamwork", "Confidence"],
+  sideImage: "/images/fair-diyas.jpg",
+  sideImageAlt: "Three girls at their stall showing a hand-painted clay diya to a customer",
   image: "/images/fair-candles.jpg",
   imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
 };
