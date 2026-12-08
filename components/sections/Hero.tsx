@@ -1,6 +1,6 @@
 import { CalendarDays, MapPin } from "lucide-react";
-import { camp, hero, legend, waitlist } from "@/lib/content";
-import { AgePicker } from "@/components/ui/AgePicker";
+import { camp, hero, legend } from "@/lib/content";
+import { Button } from "@/components/ui/Button";
 import { Hopscotch } from "@/components/ui/Hopscotch";
 import { Framed } from "@/components/ui/Framed";
 import { Reveal } from "@/components/ui/Reveal";
@@ -66,7 +66,9 @@ export function Hero() {
           </div>
           <div className="lg:pb-1">
             <p className="mb-8 hidden max-w-sm text-[1.02rem] leading-relaxed text-ink/75 lg:block">{hero.promise}</p>
-            <AgePicker ages={waitlist.ages} />
+            <Button href="#waitlist" size="lg">
+              Join the waitlist
+            </Button>
             <p className="mt-4 text-sm text-ink/70">
               Want to see the days first?{" "}
               <a href="#how-it-works" className="font-bold text-ink underline decoration-sun decoration-2 underline-offset-4">

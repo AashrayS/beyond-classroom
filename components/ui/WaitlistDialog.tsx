@@ -4,7 +4,6 @@ import { X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion, type Transition, type Variants } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { camp, waitlist } from "@/lib/content";
-import { AGE_EVENT, OPEN_WAITLIST } from "./AgePicker";
 import { WaitlistForm } from "./WaitlistForm";
 
 const panel: Variants = {
@@ -24,11 +23,7 @@ export function WaitlistDialog() {
   const [open, setOpen] = useState(false);
   const reduce = useReducedMotion();
 
-  const show = useCallback((age?: string) => {
-    setOpen(true);
-    // The form mounts with the dialog; pass the age once it is listening.
-    if (age) requestAnimationFrame(() => window.dispatchEvent(new CustomEvent(AGE_EVENT, { detail: age })));
-  }, []);
+  const show = useCallback(() => setOpen(true), []);
 
   // Open on any click of a link to #waitlist, except links already inside the form section.
   useEffect(() => {
@@ -39,12 +34,9 @@ export function WaitlistDialog() {
       e.preventDefault();
       show();
     };
-    const onOpen = (e: Event) => show((e as CustomEvent<string | undefined>).detail);
     document.addEventListener("click", onClick);
-    window.addEventListener(OPEN_WAITLIST, onOpen);
     return () => {
       document.removeEventListener("click", onClick);
-      window.removeEventListener(OPEN_WAITLIST, onOpen);
     };
   }, [show]);
 

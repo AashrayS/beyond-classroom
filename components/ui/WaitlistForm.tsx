@@ -3,11 +3,10 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import confetti from "canvas-confetti";
 import { ArrowRight, Loader2, PartyPopper } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { camp, waitlist } from "@/lib/content";
 import { waitlistSchema, type WaitlistInput } from "@/lib/schema";
-import { AGE_EVENT } from "./AgePicker";
 import { buttonClass } from "./Button";
 
 const field =
@@ -20,16 +19,9 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
   const {
     register,
     handleSubmit,
-    setValue,
     formState: { errors },
   } = useForm<WaitlistInput>({ resolver: zodResolver(waitlistSchema), defaultValues: { childAge: "" } });
 
-  // Age picked in the hero pre-fills the form
-  useEffect(() => {
-    const onAge = (e: Event) => setValue("childAge", (e as CustomEvent<string>).detail, { shouldValidate: true });
-    window.addEventListener(AGE_EVENT, onAge);
-    return () => window.removeEventListener(AGE_EVENT, onAge);
-  }, [setValue]);
 
   const onSubmit = async (data: WaitlistInput) => {
     setStatus("sending");
