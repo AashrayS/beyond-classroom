@@ -189,18 +189,21 @@ export const marketDay = {
     {
       src: "/images/fair-diyas.jpg",
       alt: "Three girls at their stall showing a hand-painted clay diya to a customer",
+      title: "Hand-painted diyas", tag: "Kids Business Fair", text: "Three girls show a customer the clay diyas they painted. Talking to strangers about something you made is exactly what market day practises.",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-cards.jpg",
       alt: "Boys selling handmade cards, bookmarks and portraits to a buyer at their stall",
+      title: "Cards, bookmarks and portraits", tag: "Kids Business Fair", text: "A team sells handmade cards, bookmarks and portraits to a buyer at their stall.",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-parent.jpg",
       alt: "Parents talking with a Polygnan team member in front of the fair banner",
+      title: "Families came too", tag: "Kids Business Fair", text: "Parents chat with the Polygnan team at the fair. On market day, families are customers as well.",
       w: 1400,
       h: 1072,
     },
@@ -215,9 +218,9 @@ export const org = {
   body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience into five focused days.",
   tagline: "Empowering young minds through creativity, compassion and confidence.",
   photos: [
-    { src: "/images/polygnan-classroom.jpg", alt: "A class of students holding up a giant pair of paper wings covered in their drawings" },
-    { src: "/images/polygnan-fieldtrip.jpg", alt: "Children studying trays of insect specimens on a museum field trip" },
-    { src: "/images/polygnan-mask.jpg", alt: "A girl proudly holding up a mask she decorated" },
+    { src: "/images/polygnan-classroom.jpg", alt: "A class of students holding up a giant pair of paper wings covered in their drawings", title: "Classroom workshops", tag: "Polygnan programme", text: "A class holds up a giant pair of paper wings covered in their own drawings.", w: 1800, h: 1013 },
+    { src: "/images/polygnan-fieldtrip.jpg", alt: "Children studying trays of insect specimens on a museum field trip", title: "Field trips", tag: "Polygnan programme", text: "Students study trays of insect specimens on a museum visit.", w: 1100, h: 1467 },
+    { src: "/images/polygnan-mask.jpg", alt: "A girl proudly holding up a mask she decorated", title: "Art projects", tag: "Polygnan programme", text: "A girl shows off the mask she decorated.", w: 373, h: 667 },
   ],
 };
 

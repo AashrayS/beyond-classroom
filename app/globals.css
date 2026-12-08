@@ -54,7 +54,7 @@
 
 @layer components {
   .section {
-    padding-block: clamp(5rem, 10vw, 8.5rem);
+    padding-block: clamp(4.5rem, 8vw, 6rem);
   }
   .container-bc {
     width: 100%;
@@ -100,5 +100,25 @@
   }
   50% {
     transform: translateY(-10px) rotate(6deg);
+  }
+}
+
+/* One section per screen on tablet and desktop: each fills the viewport,
+   centres its content, and scrolling gently settles on section starts. */
+@media (min-width: 768px) {
+  html {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 0;
+  }
+  main > section {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+  }
+  /* Clear the fixed 5rem nav bar */
+  main > section.section {
+    padding-top: 7rem;
   }
 }
