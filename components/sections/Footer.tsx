@@ -23,7 +23,7 @@ export function Footer() {
             A hands-on programme for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
           </p>
           <p className="mt-5 text-sm font-semibold text-ink/50">
-            {camp.city} · {camp.datesNote}
+            {camp.datesNote}
             {camp.email && (
               <>
                 {" · "}

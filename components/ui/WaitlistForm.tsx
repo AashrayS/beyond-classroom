@@ -46,7 +46,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
       <div role="status" className="px-2 py-8 text-center text-ink">
         <PartyPopper aria-hidden className="mx-auto size-12 text-green" />
         <p className="mt-4 font-display text-3xl font-bold">You’re on the list!</p>
-        <p className="mt-3 text-lg text-ink/75">We’ll message you first when dates are out. Keep an eye on your inbox and WhatsApp.</p>
+        <p className="mt-3 text-lg text-ink/75">We’ll message you first when a new batch opens near you. Keep an eye on your inbox and WhatsApp.</p>
         {camp.whatsappUrl && (
           <a href={camp.whatsappUrl} target="_blank" rel="noopener noreferrer" className={`${buttonClass("ink")} mt-6`}>
             Say hi on WhatsApp
@@ -125,7 +125,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
       <div className="sm:col-span-2">
         <label className="flex cursor-pointer items-start gap-3 text-[0.95rem] leading-snug text-ink/85">
           <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[#ffc93c]" {...a11y("consent")} {...register("consent")} />
-          It’s OK to contact me about Beyond Classroom dates by email or WhatsApp.
+          It’s OK to contact me about new Beyond Classroom batches by email or WhatsApp.
         </label>
         {err("consent")}
       </div>
@@ -147,7 +147,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
             Something went wrong. Please try again in a moment.
           </p>
         )}
-        <p className="text-center text-sm text-ink/60">No spam. Just dates and one useful activity.</p>
+        <p className="text-center text-sm text-ink/60">No spam. Just new batches and one useful activity.</p>
       </div>
     </form>
   );

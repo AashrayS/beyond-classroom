@@ -37,7 +37,7 @@ export function MobileCta() {
       <p className="text-xs font-semibold leading-tight text-ink/70">
         Ages 10–14
         <br />
-        Dates announced soon
+        New batches soon
       </p>
       <a href="#waitlist" tabIndex={show ? 0 : -1} className={`${buttonClass("sun")} ml-auto !py-2.5`}>
         Join the waitlist

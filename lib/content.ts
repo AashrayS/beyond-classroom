@@ -8,9 +8,8 @@ export const camp = {
   org: "Polygnan",
   orgTagline: "Empowering young minds through creativity, compassion and confidence.",
   ages: "Ages 10–14",
-  // TODO: replace with the real city / venue
-  city: "Venue announced soon",
-  datesNote: "Dates announced soon",
+  // Batches run at different venues and times, so nothing here names a place or date.
+  datesNote: "New batches announced soon",
   whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
   email: "", // e.g. hello@beyondclassroom.in
 };
@@ -24,7 +23,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "Ages 10–14 · Dates announced soon",
+  eyebrow: "Ages 10–14 · New batches announced soon",
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
@@ -59,8 +58,7 @@ export const about = {
   facts: [
     { k: "Who", v: "Kids aged 10–14" },
     { k: "What", v: "Their own small business" },
-    { k: "Where", v: camp.city },
-    { k: "When", v: camp.datesNote },
+    { k: "Where & when", v: "Different venues, announced with each batch" },
   ],
 };
 
@@ -230,8 +228,8 @@ export const faq = {
       a: "Answer coming soon.",
     },
     {
-      q: "When are the dates?",
-      a: "We are finalising dates now. Join the waitlist and you will hear first.",
+      q: "When and where does it happen?",
+      a: "Beyond Classroom runs in batches at different venues. Each new batch is announced to the waitlist first.",
     },
   ],
 };
@@ -239,9 +237,9 @@ export const faq = {
 export const waitlist = {
   title: "Ready?",
   titleAccent: "Open shop.",
-  sub: "Dates drop soon. Join the waitlist and we will message you first, before seats open to everyone.",
+  sub: "We run new batches at different venues. Join the waitlist and we will message you first when one opens near you.",
   perks: [
-    "First pick of dates",
+    "First pick of seats in new batches",
     "The full programme plan in your inbox",
     "A free ‘spot a problem’ activity to try at home",
   ],
