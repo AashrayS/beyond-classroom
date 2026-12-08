@@ -10,7 +10,7 @@ import { waitlistSchema, type WaitlistInput } from "@/lib/schema";
 import { buttonClass } from "./Button";
 
 const field =
-  "w-full rounded-xl border-2 border-ink/20 bg-white px-4 py-3.5 text-ink placeholder:text-ink/40 outline-none transition focus:border-ink focus:ring-4 focus:ring-sun/50 aria-[invalid=true]:border-[#b42318]";
+  "w-full rounded-xl border-2 border-ink/20 bg-white px-4 py-3 text-ink placeholder:text-ink/40 outline-none transition focus:border-ink focus:ring-4 focus:ring-sun/50 aria-[invalid=true]:border-[#b42318]";
 const label = "mb-1.5 block text-sm font-bold";
 
 export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
@@ -43,7 +43,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
 
   if (status === "done") {
     return (
-      <div role="status" className="mx-auto max-w-xl rounded-3xl bg-cream px-8 py-10 text-center text-ink">
+      <div role="status" className="px-2 py-8 text-center text-ink">
         <PartyPopper aria-hidden className="mx-auto size-12 text-green" />
         <p className="mt-4 font-display text-3xl font-bold">You’re on the list!</p>
         <p className="mt-3 text-lg text-ink/75">We’ll message you first when camp dates are out. Keep an eye on your inbox and WhatsApp.</p>
@@ -69,7 +69,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
   });
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} noValidate className="mx-auto grid max-w-2xl gap-5 text-left sm:grid-cols-2">
+    <form onSubmit={handleSubmit(onSubmit)} noValidate className="grid gap-x-5 gap-y-4 text-left sm:grid-cols-2">
       <div>
         <label htmlFor={`${p}parentName`} className={label}>Your name</label>
         <input id={`${p}parentName`} autoComplete="name" placeholder="Your full name" className={field} {...a11y("parentName")} {...register("parentName")} />
@@ -106,7 +106,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
       </div>
       <div>
         <label htmlFor={`${p}source`} className={label}>
-          How did you hear about us? <span className="font-normal text-ink/60">(optional)</span>
+          How did you hear? <span className="font-normal text-ink/60">(optional)</span>
         </label>
         <select id={`${p}source`} defaultValue="" className={field} {...register("source")}>
           <option value="">Choose one</option>
@@ -130,8 +130,8 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
         {err("consent")}
       </div>
 
-      <div className="flex flex-col items-center gap-3 sm:col-span-2">
-        <button type="submit" disabled={status === "sending"} className={`${buttonClass("sun", "lg")} w-full sm:w-auto disabled:opacity-70`}>
+      <div className="mt-2 flex flex-col gap-3 sm:col-span-2">
+        <button type="submit" disabled={status === "sending"} className={`${buttonClass("sun", "lg")} w-full disabled:opacity-70`}>
           {status === "sending" ? (
             <>
               <Loader2 aria-hidden className="size-5 animate-spin" /> Saving your spot…
@@ -147,7 +147,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
             Something went wrong. Please try again in a moment.
           </p>
         )}
-        <p className="text-sm text-ink/60">No spam. Just camp dates and one useful activity.</p>
+        <p className="text-center text-sm text-ink/60">No spam. Just camp dates and one useful activity.</p>
       </div>
     </form>
   );

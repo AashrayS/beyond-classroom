@@ -1,46 +1,36 @@
-import { Check } from "lucide-react";
 import { camp, waitlist } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { WaitlistForm } from "@/components/ui/WaitlistForm";
-import { Stall } from "@/components/ui/Doodles";
 
 export function Waitlist() {
   return (
     <section id="waitlist" aria-labelledby="waitlist-title" className="section">
-      <div className="container-bc">
+      <div className="container-bc grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-16">
         <Reveal>
-          {/* Two boxes on top, then the half-circle "home" of the hopscotch */}
-          <div className="grid border-[3px] border-ink md:grid-cols-2">
-            <div className="relative flex min-h-72 flex-col justify-between overflow-hidden p-8 md:p-10">
-              <div className="relative z-10 max-w-[15rem]">
-                <h3 className="text-4xl font-bold">For your child</h3>
-                <p className="mt-3 text-ink/75">Five days that feel like a game, and end with profit they earned.</p>
-              </div>
-              <Stall className="pointer-events-none absolute -bottom-5 right-2 w-[46%] max-w-56" />
-            </div>
-            <div className="border-t-[3px] border-ink p-8 md:border-l-[3px] md:border-t-0 md:p-10">
-              <h3 className="text-4xl font-bold">For you</h3>
-              <ul className="mt-5 grid gap-3">
-                {waitlist.perks.map((p) => (
-                  <li key={p} className="flex items-start gap-3 text-[1.05rem]">
-                    <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-sun text-ink">
-                      <Check aria-hidden className="size-4" strokeWidth={3} />
-                    </span>
-                    {p}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-          <div className="-mt-[3px] rounded-b-[2.5rem] border-[3px] border-t-0 border-ink px-5 pb-16 pt-14 text-center sm:px-10 md:rounded-b-[50%_22%] md:pb-32">
-            <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">{camp.datesNote}</p>
-            <h2 id="waitlist-title" className="display-lg mt-2">
-              {waitlist.title} <span className="text-green">{waitlist.titleAccent}</span>
-            </h2>
-            <p className="lead mx-auto mt-5 max-w-xl">{waitlist.sub}</p>
-            <div className="relative mt-12">
-              <WaitlistForm />
-            </div>
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">{camp.datesNote}</p>
+          <h2 id="waitlist-title" className="display-lg mt-4">
+            {waitlist.title}
+            <br />
+            <span className="text-green">{waitlist.titleAccent}</span>
+          </h2>
+          <p className="lead mt-6 max-w-md">{waitlist.sub}</p>
+
+          <p className="mt-10 text-sm font-bold uppercase tracking-[0.16em] text-ink/70">What you get</p>
+          <ol className="mt-3 max-w-md">
+            {waitlist.perks.map((p, i) => (
+              <li key={p} className="flex items-baseline gap-5 border-t-2 border-ink/15 py-4 text-[1.05rem] last:border-b-2">
+                <span aria-hidden className="w-6 shrink-0 font-display text-sm font-bold tabular-nums text-green">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                {p}
+              </li>
+            ))}
+          </ol>
+        </Reveal>
+
+        <Reveal>
+          <div className="rounded-[1.75rem] border-[3px] border-ink bg-white px-5 py-7 sm:px-9 sm:py-9">
+            <WaitlistForm />
           </div>
         </Reveal>
       </div>
