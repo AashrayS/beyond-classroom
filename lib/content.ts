@@ -28,9 +28,15 @@ export const hero = {
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
-  ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Teamwork", "Confidence"],
-  sideImage: "/images/fair-diyas.jpg",
-  sideImageAlt: "Kids at their stall at Polygnan's Kids Business Fair",
+  team: "/images/hero-team.webp",
+  teamAlt: "Four girls from Polygnan's Kids Business Fair",
+  steps: [
+    { n: 1, title: "Team up", meta: "Spot problems", tone: "team", done: true },
+    { n: 2, title: "Pitch it", meta: "Test the idea", tone: "money", done: true },
+    { n: 3, title: "Make & price", meta: "Pick the winner", tone: "build", done: true, now: true },
+    { n: 4, title: "Brand it", meta: "Spread the word", tone: "next", done: false },
+    { n: 5, title: "Sell", meta: "Real customers", tone: "next", done: false },
+  ],
   image: "/images/fair-candles.jpg",
   imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
 };
