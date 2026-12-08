@@ -15,7 +15,6 @@
 
   --font-display: var(--font-bricolage);
   --font-sans: var(--font-jakarta);
-  --font-hand: var(--font-caveat);
 
   --ease-hop: cubic-bezier(0.34, 1.56, 0.64, 1);
 }

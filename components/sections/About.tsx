@@ -18,7 +18,7 @@ export function About() {
         </Reveal>
 
         <Reveal delay={0.1} className="order-1 lg:order-2">
-          <p className="mb-4 font-hand text-2xl text-green">{about.eyebrow}</p>
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{about.eyebrow}</p>
           <h2 id="about-title" className="display-lg">
             {about.title}
             <br />

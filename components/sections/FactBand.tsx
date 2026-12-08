@@ -7,7 +7,7 @@ export function FactBand() {
     <section aria-labelledby="fact-title" className="relative bg-sun text-ink">
       <div className="container-bc grid gap-10 py-16 md:py-20 lg:grid-cols-[1.45fr_1fr] lg:items-center">
         <Reveal>
-          <p className="font-hand text-2xl text-ink/70">In the age of AI…</p>
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-ink/70">In the age of AI</p>
           <h2 id="fact-title" className="mt-2 text-[clamp(2rem,3.9vw,3.25rem)] font-bold">
             {fact.title}
             <br />

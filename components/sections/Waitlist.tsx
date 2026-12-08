@@ -33,7 +33,7 @@ export function Waitlist() {
             </div>
           </div>
           <div className="-mt-[3px] rounded-b-[2.5rem] border-[3px] border-t-0 border-ink px-5 pb-16 pt-14 text-center sm:px-10 md:rounded-b-[50%_22%] md:pb-32">
-            <p className="font-hand text-2xl text-green">{camp.datesNote}</p>
+            <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">{camp.datesNote}</p>
             <h2 id="waitlist-title" className="display-lg mt-2">
               {waitlist.title} <span className="text-green">{waitlist.titleAccent}</span>
             </h2>
