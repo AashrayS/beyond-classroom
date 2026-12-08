@@ -1,82 +1,65 @@
-import { CalendarDays, MapPin } from "lucide-react";
-import { camp, hero, legend } from "@/lib/content";
+import Image from "next/image";
+import { hero } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
-import { Hopscotch } from "@/components/ui/Hopscotch";
-import { Framed } from "@/components/ui/Framed";
 import { Reveal } from "@/components/ui/Reveal";
 import { Squiggle } from "@/components/ui/Doodles";
 
+const facts = [
+  { label: "Ages", value: "10–14" },
+  { label: "Dates", value: "Soon", accent: true },
+];
+
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pb-16 pt-28 lg:pb-12 lg:pt-32">
-      <div className="container-bc relative">
-        <div className="grid gap-10 lg:grid-cols-[1.25fr_1fr]">
-          <Reveal>
-            <h1 className="display-xl pb-[0.12em]">
-              {hero.titleTop}
-              <br />
-              {hero.titleMid}{" "}
-              <span className="relative inline-block text-green">
-                {hero.titleEnd}
-                <Squiggle className="pointer-events-none absolute left-0 top-[calc(100%-0.02em)] h-[0.14em] w-full text-sun" />
-              </span>
-            </h1>
-            <p className="mt-8 font-display text-2xl font-medium text-ink/85">{hero.sub}</p>
-            <ul className="mt-6 flex flex-wrap gap-2 text-sm font-bold">
-              <li className="rounded-full border-2 border-ink/40 px-3 py-1.5">{camp.ages}</li>
-              <li className="rounded-full border-2 border-ink/40 px-3 py-1.5">{camp.length}</li>
-              <li className="flex items-center gap-1.5 rounded-full border-2 border-ink/40 px-3 py-1.5">
-                <MapPin aria-hidden className="size-4 text-green" /> {camp.city}
-              </li>
-              <li className="flex items-center gap-1.5 rounded-full bg-sun px-3 py-1.5 text-ink">
-                <CalendarDays aria-hidden className="size-4" /> {camp.datesNote}
-              </li>
-            </ul>
-          </Reveal>
+    <section id="top" className="relative overflow-hidden pb-12 pt-28 lg:pt-32">
+      <div className="container-bc">
+        <Reveal>
+          <h1 className="mx-auto max-w-5xl text-center text-[clamp(2.75rem,6.6vw,5.75rem)] font-bold leading-[0.98]">
+            {hero.titleTop} {hero.titleMid}{" "}
+            <span className="relative inline-block text-green">
+              {hero.titleEnd}
+              <Squiggle className="pointer-events-none absolute left-0 top-[calc(100%-0.02em)] h-[0.14em] w-full text-sun" />
+            </span>
+          </h1>
+        </Reveal>
 
-          {/* Real photo from the last Kids Business Fair */}
-          <Reveal delay={0.2} className="relative mx-auto w-full max-w-sm lg:mx-0 lg:max-w-[25rem] lg:justify-self-end">
-            <Framed
-              src={hero.image}
-              alt={hero.imageAlt}
-              priority
-              aspect="aspect-[4/4.3]"
-              objectPosition="50% 45%"
-              sizes="(min-width: 1024px) 25rem, 90vw"
-              className="rotate-[2.5deg]"
-            />
-          </Reveal>
-        </div>
-
-        <p className="mt-10 max-w-xl text-[1.02rem] leading-relaxed text-ink/75 lg:hidden">{hero.promise}</p>
-
-        {/* Path + action row */}
-        <div className="mt-14 grid gap-12 lg:mt-28 lg:grid-cols-[1fr_auto] lg:items-end">
-          <div className="overflow-x-auto pb-2 pt-16 lg:overflow-visible lg:pb-0 lg:pt-0">
-            <div className="lg:pl-6 lg:pt-24">
-              <Hopscotch />
-            </div>
-            <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-ink/80 lg:mt-14">
-              {legend.map((l) => (
-                <li key={l.label} className="flex items-center gap-2">
-                  <span className={`size-3.5 rounded-[3px] ${l.color}`} /> {l.label}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="lg:pb-1">
-            <p className="mb-8 hidden max-w-sm text-[1.02rem] leading-relaxed text-ink/75 lg:block">{hero.promise}</p>
-            <Button href="#waitlist" size="lg">
-              Join the waitlist
-            </Button>
-            <p className="mt-4 text-sm text-ink/70">
-              Want to see the days first?{" "}
-              <a href="#how-it-works" className="font-bold text-ink underline decoration-sun decoration-2 underline-offset-4">
+        <Reveal delay={0.1} className="mt-10 grid gap-8 md:mt-14 md:grid-cols-[1fr_auto] md:items-end">
+          <div className="max-w-md">
+            <p className="font-display text-xl font-semibold sm:text-2xl">{hero.sub}</p>
+            <p className="mt-3 text-[1.02rem] leading-relaxed text-ink/75">{hero.promise}</p>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Button href="#waitlist" size="lg">
+                Join the waitlist
+              </Button>
+              <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
                 How it works
               </a>
-            </p>
+            </div>
           </div>
-        </div>
+
+          <dl className="flex gap-8 sm:gap-12 md:text-right">
+            {facts.map((f) => (
+              <div key={f.label}>
+                <dt className="text-sm text-ink/70">{f.label}</dt>
+                <dd className={`font-display text-4xl font-bold sm:text-5xl ${f.accent ? "text-green" : ""}`}>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
+
+        {/* Real photo from the last Kids Business Fair: in view on first load, no reveal delay */}
+        <figure className="relative mt-10 overflow-hidden rounded-[2rem] border-[3px] border-ink bg-sage md:mt-12">
+          <div className="relative aspect-[4/3] sm:aspect-[16/8] lg:aspect-[21/8]">
+            <Image
+              src={hero.image}
+              alt={hero.imageAlt}
+              fill
+              priority
+              sizes="(min-width: 1280px) 72rem, 94vw"
+              className="object-cover object-[68%_45%] sm:object-[50%_45%]"
+            />
+          </div>
+        </figure>
       </div>
     </section>
   );

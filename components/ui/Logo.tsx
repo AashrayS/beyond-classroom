@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-/** Camp mark (chalk square with a sun dot breaking out) plus the Polygnan logo as the parent brand. */
+/** Brand mark (chalk square with a sun dot breaking out) plus the Polygnan logo as the parent brand. */
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <a href="#top" className={`group inline-flex items-center gap-2.5 ${className}`} aria-label="Beyond Classroom by Polygnan, back to top">

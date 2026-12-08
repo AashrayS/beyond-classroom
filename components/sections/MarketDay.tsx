@@ -3,7 +3,7 @@ import { MorphPhoto } from "@/components/ui/MorphPhoto";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
-/** Real photos from Polygnan's last Kids Business Fair: proof the market day works. */
+/** Real photos from Polygnan's last Kids Business Fair: proof it works. */
 export function MarketDay() {
   const [first, second, third] = marketDay.photos;
   return (

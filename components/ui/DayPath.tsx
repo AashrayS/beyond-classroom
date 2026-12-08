@@ -10,7 +10,7 @@ import {
 import { useEffect, useState, type PointerEvent } from "react";
 import { days } from "@/lib/content";
 
-/** Cards land one after another, like days arriving. */
+/** Cards land one after another, like steps arriving. */
 const group: Variants = { visible: { transition: { staggerChildren: 0.08 } } };
 const card: Variants = {
   hidden: { opacity: 0, filter: "blur(12px)", y: -60, rotateX: 90 },
@@ -23,13 +23,13 @@ const card: Variants = {
   },
 };
 
-/** What the cursor says over each day: a countdown to market day. */
+/** What the cursor says over each step: a countdown to the first sale. */
 const countdown = [
-  "4 days to market day",
-  "3 days to market day",
-  "2 days to market day",
-  "Tomorrow is market day",
-  "Market day!",
+  "4 steps to the first sale",
+  "3 steps to the first sale",
+  "2 steps to the first sale",
+  "Next up: the first sale",
+  "First sale!",
 ];
 
 function Pointer() {
@@ -95,21 +95,16 @@ export function DayPath() {
           const last = i === days.items.length - 1;
           return (
             <motion.li
-              key={d.day}
+              key={d.step}
               data-day={i}
               variants={card}
               className={`relative ${i > 0 ? "border-t-[3px] border-ink lg:border-l-[3px] lg:border-t-0" : ""} ${last ? "bg-sun text-ink" : "bg-white"}`}
             >
               <div className="flex h-full flex-col p-7 lg:p-6 xl:p-7">
                 <span className="font-display text-7xl font-bold leading-none">
-                  {d.day}
+                  {d.step}
                 </span>
-                <p
-                  className={`mt-6 text-xs font-bold uppercase tracking-wider ${last ? "text-ink/60" : "text-green"}`}
-                >
-                  Day {d.day}
-                </p>
-                <h3 className="mt-1 text-2xl font-semibold">{d.title}</h3>
+                <h3 className="mt-6 text-2xl font-semibold">{d.title}</h3>
                 <p
                   className={`mt-3 text-[0.98rem] leading-relaxed ${last ? "text-ink/80" : "text-ink/75"}`}
                 >

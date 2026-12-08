@@ -29,7 +29,7 @@ export function Problems() {
                 <p className="mt-auto flex items-start gap-3 text-lg leading-relaxed">
                   <ArrowDownRight aria-hidden className="mt-1 size-6 shrink-0 text-green transition-transform duration-300 group-hover:rotate-[-45deg]" />
                   <span>
-                    <span className="font-bold text-green">At camp: </span>
+                    <span className="font-bold text-green">With us: </span>
                     {p.fix}
                   </span>
                 </p>

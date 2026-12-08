@@ -4,7 +4,7 @@ import { BackToTop } from "@/components/ui/BackToTop";
 
 const campLinks = [
   { label: "Join the waitlist", href: "#waitlist" },
-  { label: "The 5 days", href: "#how-it-works" },
+  { label: "How it works", href: "#how-it-works" },
   { label: "Questions", href: "#faq" },
 ];
 
@@ -17,10 +17,10 @@ export function Footer() {
       <div className="container-bc flex flex-col gap-12 pt-16 md:flex-row md:items-start md:justify-between">
         <div className="max-w-md">
           <p className="font-display text-2xl font-semibold leading-snug">
-            Five days. One real business.
+            Their first real business.
           </p>
           <p className="mt-3 leading-relaxed text-ink/60">
-            A day camp for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
+            A hands-on programme for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
           </p>
           <p className="mt-5 text-sm font-semibold text-ink/50">
             {camp.city} · {camp.datesNote}

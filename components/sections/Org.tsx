@@ -6,7 +6,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const tilt = [-1, 1.5, -0.5];
 
-/** The organisation behind the camp: Polygnan and its wider work with kids. */
+/** The organisation behind the programme: Polygnan and its wider work with kids. */
 export function Org() {
   return (
     <section id="polygnan" aria-labelledby="org-title" className="section">
