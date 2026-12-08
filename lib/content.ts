@@ -28,8 +28,8 @@ export const hero = {
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
-  image: "/images/fair-pitch.jpg",
-  imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
+  image: "/images/fair-candles.jpg",
+  imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
 };
 
 export const fact = {
@@ -51,8 +51,8 @@ export const about = {
     "Beyond Classroom is a hands-on programme by Polygnan where kids aged 10 to 14 start and run a real small business, with real money and real customers.",
     "They team up through games, use AI to brainstorm, make a product and sell it to real people. The profit they earn is theirs to keep.",
   ],
-  image: "/images/fair-candles.jpg",
-  imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
+  image: "/images/fair-pitch.jpg",
+  imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
   facts: [
     { k: "Who", v: "Kids aged 10–14" },
     { k: "What", v: "Their own small business" },

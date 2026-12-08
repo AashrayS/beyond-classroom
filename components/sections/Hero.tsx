@@ -10,23 +10,23 @@ import { Reveal } from "@/components/ui/Reveal";
 export function Hero() {
   return (
     <section id="top" className="relative h-svh min-h-[600px] px-2 pb-2 pt-20 sm:px-3 sm:pb-3">
-      <div className="relative h-full overflow-hidden rounded-[1.75rem] bg-ink sm:rounded-[2.25rem]">
+      <div className="relative h-full overflow-hidden rounded-[1.75rem] bg-teal sm:rounded-[2.25rem]">
         {/* Photo: top half on phones, right side on desktop, fading into the ink panel */}
-        <div className="absolute inset-x-0 top-0 h-[55%] md:inset-y-0 md:left-auto md:right-0 md:h-full md:w-[64%]">
+        <div className="absolute inset-x-0 top-0 h-[55%] md:inset-y-0 md:left-auto md:right-0 md:h-full md:w-[58%]">
           <Image
             src={hero.image}
             alt={hero.imageAlt}
             fill
             priority
-            sizes="(min-width: 768px) 64vw, 100vw"
-            className="object-cover object-[64%_35%] md:object-[62%_40%]"
+            sizes="(min-width: 768px) 58vw, 100vw"
+            className="object-cover object-[50%_30%] md:object-[50%_55%]"
           />
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent md:bg-gradient-to-r md:from-ink md:via-ink/10 md:to-transparent md:[background-size:45%_100%] md:bg-no-repeat" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-teal via-teal/20 to-transparent md:bg-gradient-to-r md:from-teal md:via-teal/10 md:to-transparent md:[background-size:45%_100%] md:bg-no-repeat" />
         </div>
 
         <div className="container-bc relative flex h-full flex-col justify-end pb-8 sm:pb-12 md:justify-center md:pb-0">
           <Reveal className="max-w-xl text-white md:pb-4">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-sun sm:text-sm">{hero.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-sage sm:text-sm">{hero.eyebrow}</p>
             <h1 className="mt-4 font-serif text-[clamp(3rem,min(6.6vw,12vh),6.5rem)] font-normal leading-[0.92] tracking-[-0.015em]">
               {hero.titleTop}
               <br />
