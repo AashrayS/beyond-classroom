@@ -93,6 +93,20 @@
   }
 }
 
+/* Hero ribbon: content is rendered twice, so sliding by half loops seamlessly */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: marquee 32s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none !important;
+  }
+}
 
 /* One section per screen on tablet and desktop: each fills the viewport,
    centres its content, and scrolling gently settles on section starts. */
