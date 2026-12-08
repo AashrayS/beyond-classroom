@@ -63,24 +63,8 @@ export function Footer() {
         </nav>
       </div>
 
-      {/* Giant wordmark, stretched to the container width */}
-      <div className="container-bc py-14 md:py-20" aria-hidden>
-        <svg viewBox="0 0 1000 120" className="block w-full" preserveAspectRatio="xMidYMid meet">
-          <text
-            x="0"
-            y="104"
-            textLength="1000"
-            lengthAdjust="spacingAndGlyphs"
-            style={{ fontFamily: "var(--font-bricolage)", fontWeight: 700, fontSize: 132 }}
-            fill="#0d262c"
-          >
-            BEYOND<tspan fill="#2e8661"> CLASSROOM</tspan>
-          </text>
-        </svg>
-      </div>
-
       {/* Bottom bar */}
-      <div className="container-bc">
+      <div className="container-bc mt-14 md:mt-20">
         <div className="flex flex-col gap-5 border-t border-ink/15 py-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Logo />
