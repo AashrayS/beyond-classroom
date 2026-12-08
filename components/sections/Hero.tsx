@@ -2,7 +2,6 @@ import Image from "next/image";
 import { hero } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
-import { Squiggle } from "@/components/ui/Doodles";
 
 /**
  * Exactly one screen tall on md+: the text block takes what it needs and the
@@ -14,13 +13,10 @@ export function Hero() {
       <div className="container-bc flex h-full flex-col">
         <Reveal className="text-center">
           <p className="text-xs font-bold uppercase tracking-[0.12em] text-green sm:text-sm sm:tracking-[0.16em]">{hero.eyebrow}</p>
-          <h1 className="mx-auto mt-4 text-[clamp(2.75rem,min(7vw,9.5vh),6rem)] font-bold leading-[0.95] tracking-[-0.025em]">
+          <h1 className="mx-auto mt-4 font-serif text-[clamp(3.25rem,min(8.4vw,11.5vh),7.25rem)] font-normal leading-[0.92] tracking-[-0.015em]">
             {hero.titleTop}
             <br />
-            <span className="relative inline-block text-green">
-              {hero.titleEnd}
-              <Squiggle className="pointer-events-none absolute left-0 top-[calc(100%-0.04em)] h-[0.13em] w-full text-sun" />
-            </span>
+            <em className="text-green">{hero.titleEnd}</em>
           </h1>
           <p className="lead mx-auto mt-6 max-w-xl md:mt-7">{hero.sub}</p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:mt-7">
