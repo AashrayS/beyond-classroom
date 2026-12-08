@@ -207,9 +207,9 @@ export const marketDay = {
   ],
 };
 
-/** Who runs the camp: Polygnan's wider work with kids. */
+/** The organisation behind the camp: Polygnan's wider work with kids. */
 export const org = {
-  eyebrow: "Who runs the camp",
+  eyebrow: "The people behind it",
   title: "Built by",
   titleAccent: "Polygnan.",
   body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience into five focused days.",
@@ -227,7 +227,7 @@ export const faq = {
   // TODO: the team will update these answers
   items: [
     {
-      q: "Who runs the camp?",
+      q: "Who is behind Beyond Classroom?",
       a: "Polygnan, an organisation that runs hands-on learning programmes for kids in schools and communities. The camp's market day grew out of Polygnan's Kids Business Fair.",
     },
     {

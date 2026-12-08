@@ -22,8 +22,8 @@ export function Sparkle({ className = "" }: { className?: string }) {
 
 export function Squiggle({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 200 20" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round">
-      <path d="M4 12c16-10 26 8 42 0s26-10 42 0 26 8 42 0 26-10 42 0 14 4 24 0" />
+    <svg viewBox="0 0 200 20" preserveAspectRatio="none" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round">
+      <path d="M4 12c16-10 26 8 42 0s26-10 42 0 26 8 42 0 26-10 42 0 14 4 24 0" vectorEffect="non-scaling-stroke" />
     </svg>
   );
 }

@@ -6,10 +6,10 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const tilt = ["-rotate-1", "rotate-[1.5deg]", "-rotate-[0.5deg]"];
 
-/** Who runs the camp: Polygnan and its wider work with kids. */
+/** The organisation behind the camp: Polygnan and its wider work with kids. */
 export function Org() {
   return (
-    <section id="polygnan" aria-labelledby="org-title" className="section">
+    <section id="polygnan" aria-labelledby="org-title" className="section !pb-0">
       <div className="container-bc">
         <SectionTitle id="org-title" eyebrow={org.eyebrow} title={org.title} accent={org.titleAccent} sub={org.body} />
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_0.8fr] lg:items-start">
@@ -27,7 +27,7 @@ export function Org() {
           ))}
         </div>
         <Reveal>
-          <Image src="/images/polygnan-logo.png" alt="Polygnan" width={600} height={215} className="mx-auto mt-20 h-16 w-auto sm:h-20" />
+          <Image src="/images/polygnan-logo.png" alt="Polygnan" width={600} height={215} className="mx-auto mt-16 h-14 w-auto sm:h-16" />
           <p className="mx-auto mt-8 max-w-3xl text-center font-display text-[clamp(1.5rem,3vw,2.3rem)] font-semibold leading-tight">
             “{org.tagline.replace(/\.$/, "")}<span className="text-green">.</span>”
           </p>

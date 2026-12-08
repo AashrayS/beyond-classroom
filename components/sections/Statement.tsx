@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { statement } from "@/lib/content";
-import { Coin, Rings, Sparkle } from "@/components/ui/Doodles";
+import { Coin, Rings } from "@/components/ui/Doodles";
 import { Reveal } from "@/components/ui/Reveal";
 
 /** Oversized type moment with a photo set into the words, and a CTA right where a parent decides. */
@@ -9,7 +9,6 @@ export function Statement() {
   return (
     <section aria-labelledby="statement-title" className="relative overflow-hidden py-24 sm:py-32">
       <Rings className="pointer-events-none absolute left-1/2 top-1/2 w-[72rem] max-w-none -translate-x-1/2 -translate-y-1/2 text-ink/15" />
-      <Sparkle className="pointer-events-none absolute right-[10%] top-16 size-10 text-sun-deep" />
       <div className="container-bc relative">
         <Reveal>
           <p className="max-w-[16ch] font-display text-[clamp(1.4rem,2.6vw,2.2rem)] font-semibold leading-[1.05] tracking-tight sm:ml-[6%]">

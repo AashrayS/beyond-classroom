@@ -1,16 +1,16 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Hammer, Lightbulb, Megaphone, PiggyBank } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion, type PanInfo } from "motion/react";
 import { useCallback, useState, type KeyboardEvent } from "react";
 import { outcomes } from "@/lib/content";
-import { Coin, Rings, Sparkle } from "@/components/ui/Doodles";
+import { Rings } from "@/components/ui/Doodles";
 
 const look = {
-  sage: { card: "bg-sage text-ink", soft: "bg-white/55", Icon: Lightbulb },
-  teal: { card: "bg-teal text-white", soft: "bg-white/12", Icon: Hammer },
-  sun: { card: "bg-sun text-ink", soft: "bg-white/60", Icon: Megaphone },
-  orange: { card: "bg-orange text-ink", soft: "bg-white/55", Icon: PiggyBank },
+  sage: { card: "bg-sage text-ink", soft: "bg-white/55" },
+  teal: { card: "bg-teal text-white", soft: "bg-white/12" },
+  sun: { card: "bg-sun text-ink", soft: "bg-white/60" },
+  orange: { card: "bg-orange text-ink", soft: "bg-white/55" },
 } as const;
 
 const items = outcomes.items;
@@ -51,8 +51,6 @@ export function SkillDeck() {
       className="relative rounded-3xl focus-visible:outline-offset-8"
     >
       <Rings className="pointer-events-none absolute left-1/2 top-[45%] w-[58rem] max-w-none -translate-x-1/2 -translate-y-1/2 text-ink/15" />
-      <Coin className="pointer-events-none absolute right-[8%] top-0 hidden size-14 animate-[bob_4s_ease-in-out_infinite] text-2xl sm:grid" />
-      <Sparkle className="pointer-events-none absolute left-[12%] top-[12%] hidden size-9 text-sun-deep sm:block" />
 
       {/* Deck */}
       <motion.div
@@ -61,7 +59,7 @@ export function SkillDeck() {
         dragElastic={0.18}
         onDragEnd={onDragEnd}
         style={{ touchAction: "pan-y" }}
-        className="relative mx-auto h-[33rem] cursor-grab active:cursor-grabbing sm:h-[31rem]"
+        className="relative mx-auto h-[30rem] cursor-grab active:cursor-grabbing sm:h-[28rem]"
       >
         {items.map((o, i) => {
           const d = offsetOf(i, active);
@@ -84,19 +82,11 @@ export function SkillDeck() {
               }}
               transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 260, damping: 28 }}
               style={{ zIndex: front ? 30 : hidden ? 5 : 20 }}
-              className={`absolute inset-x-0 top-10 mx-auto h-[calc(100%-2.5rem)] w-[min(80vw,23rem)] rounded-[2rem] border-[3px] border-ink ${l.card}`}
+              className={`absolute inset-x-0 top-4 mx-auto h-[calc(100%-1rem)] w-[min(80vw,23rem)] rounded-[2rem] border-[3px] border-ink ${l.card}`}
             >
-              {/* Icon bubble peeking over the top edge */}
-              <span className="absolute -top-10 left-1/2 grid size-20 -translate-x-1/2 place-items-center rounded-full border-[3px] border-ink bg-white text-ink">
-                <l.Icon aria-hidden strokeWidth={1.8} className="size-9" />
-              </span>
-
               {/* Front face */}
-              <div className={`flex h-full flex-col px-7 pb-7 pt-14 transition-opacity duration-300 ${front ? "opacity-100" : "opacity-0"}`}>
-                <p className="text-xs font-bold uppercase tracking-[0.2em] opacity-70">
-                  Shift {i + 1} of {n}
-                </p>
-                <h3 className="mt-1 text-[clamp(2.6rem,9vw,3.4rem)] font-extrabold leading-none tracking-[-0.04em]">{o.word}</h3>
+              <div className={`flex h-full flex-col px-7 pb-7 pt-8 transition-opacity duration-300 ${front ? "opacity-100" : "opacity-0"}`}>
+                <h3 className="text-[clamp(2.6rem,9vw,3.4rem)] font-extrabold leading-none tracking-[-0.04em]">{o.word}</h3>
                 <p className="mt-3 text-[1.05rem] font-semibold leading-snug">{o.line}</p>
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {o.skills.map((s) => (
