@@ -11,6 +11,7 @@ import { MarketDay } from "@/components/sections/MarketDay";
 import { Org } from "@/components/sections/Org";
 import { Statement } from "@/components/sections/Statement";
 import { MobileCta } from "@/components/ui/MobileCta";
+import { WaitlistDialog } from "@/components/ui/WaitlistDialog";
 import { Waitlist } from "@/components/sections/Waitlist";
 
 export default function Home() {
@@ -35,6 +36,7 @@ export default function Home() {
       </main>
       <Footer />
       <MobileCta />
+      <WaitlistDialog />
     </>
   );
 }

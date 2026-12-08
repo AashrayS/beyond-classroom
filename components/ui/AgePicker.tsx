@@ -5,15 +5,14 @@ import { buttonClass } from "./Button";
 import { ArrowRight } from "lucide-react";
 
 export const AGE_EVENT = "bc:pick-age";
+export const OPEN_WAITLIST = "bc:open-waitlist";
 
 /** "Who's joining? Pick an age" chips. Picking one pre-fills the waitlist form. */
 export function AgePicker({ ages, compact = false }: { ages: number[]; compact?: boolean }) {
   const [age, setAge] = useState<number | null>(null);
 
-  const go = () => {
-    if (age) window.dispatchEvent(new CustomEvent(AGE_EVENT, { detail: String(age) }));
-    document.getElementById("waitlist")?.scrollIntoView({ behavior: "smooth" });
-  };
+  // Opens the waitlist dialog (see WaitlistDialog) with the age already filled in.
+  const go = () => window.dispatchEvent(new CustomEvent(OPEN_WAITLIST, { detail: age ? String(age) : undefined }));
 
   return (
     <div className={compact ? "flex flex-col items-center" : ""}>

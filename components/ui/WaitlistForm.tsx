@@ -14,7 +14,8 @@ const field =
   "w-full rounded-xl border-2 border-ink/20 bg-white px-4 py-3.5 text-ink placeholder:text-ink/40 outline-none transition focus:border-ink focus:ring-4 focus:ring-sun/50 aria-[invalid=true]:border-[#b42318]";
 const label = "mb-1.5 block text-sm font-bold";
 
-export function WaitlistForm() {
+export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
+  const p = idPrefix;
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
   const {
     register,
@@ -65,36 +66,36 @@ export function WaitlistForm() {
 
   const err = (name: keyof WaitlistInput) =>
     errors[name] ? (
-      <p id={`${name}-error`} className="mt-1.5 text-sm font-bold text-[#b42318]">
+      <p id={`${p}${name}-error`} className="mt-1.5 text-sm font-bold text-[#b42318]">
         {errors[name]?.message as string}
       </p>
     ) : null;
 
   const a11y = (name: keyof WaitlistInput) => ({
     "aria-invalid": errors[name] ? true : undefined,
-    "aria-describedby": errors[name] ? `${name}-error` : undefined,
+    "aria-describedby": errors[name] ? `${p}${name}-error` : undefined,
   });
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="mx-auto grid max-w-2xl gap-5 text-left sm:grid-cols-2">
       <div>
-        <label htmlFor="parentName" className={label}>Your name</label>
-        <input id="parentName" autoComplete="name" placeholder="Your full name" className={field} {...a11y("parentName")} {...register("parentName")} />
+        <label htmlFor={`${p}parentName`} className={label}>Your name</label>
+        <input id={`${p}parentName`} autoComplete="name" placeholder="Your full name" className={field} {...a11y("parentName")} {...register("parentName")} />
         {err("parentName")}
       </div>
       <div>
-        <label htmlFor="email" className={label}>Email</label>
-        <input id="email" type="email" autoComplete="email" placeholder="you@email.com" className={field} {...a11y("email")} {...register("email")} />
+        <label htmlFor={`${p}email`} className={label}>Email</label>
+        <input id={`${p}email`} type="email" autoComplete="email" placeholder="you@email.com" className={field} {...a11y("email")} {...register("email")} />
         {err("email")}
       </div>
       <div>
-        <label htmlFor="phone" className={label}>Phone / WhatsApp</label>
-        <input id="phone" type="tel" autoComplete="tel" placeholder="With country code" className={field} {...a11y("phone")} {...register("phone")} />
+        <label htmlFor={`${p}phone`} className={label}>Phone / WhatsApp</label>
+        <input id={`${p}phone`} type="tel" autoComplete="tel" placeholder="With country code" className={field} {...a11y("phone")} {...register("phone")} />
         {err("phone")}
       </div>
       <div>
-        <label htmlFor="childAge" className={label}>Child’s age</label>
-        <select id="childAge" className={field} {...a11y("childAge")} {...register("childAge")}>
+        <label htmlFor={`${p}childAge`} className={label}>Child’s age</label>
+        <select id={`${p}childAge`} className={field} {...a11y("childAge")} {...register("childAge")}>
           <option value="" disabled>
             Pick an age
           </option>
@@ -107,15 +108,15 @@ export function WaitlistForm() {
         {err("childAge")}
       </div>
       <div>
-        <label htmlFor="city" className={label}>City</label>
-        <input id="city" autoComplete="address-level2" placeholder="Your city" className={field} {...a11y("city")} {...register("city")} />
+        <label htmlFor={`${p}city`} className={label}>City</label>
+        <input id={`${p}city`} autoComplete="address-level2" placeholder="Your city" className={field} {...a11y("city")} {...register("city")} />
         {err("city")}
       </div>
       <div>
-        <label htmlFor="source" className={label}>
+        <label htmlFor={`${p}source`} className={label}>
           How did you hear about us? <span className="font-normal text-ink/60">(optional)</span>
         </label>
-        <select id="source" defaultValue="" className={field} {...register("source")}>
+        <select id={`${p}source`} defaultValue="" className={field} {...register("source")}>
           <option value="">Choose one</option>
           {waitlist.sources.map((s) => (
             <option key={s}>{s}</option>
@@ -125,8 +126,8 @@ export function WaitlistForm() {
 
       {/* Honeypot */}
       <div aria-hidden className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor="company">Company</label>
-        <input id="company" tabIndex={-1} autoComplete="off" {...register("company")} />
+        <label htmlFor={`${p}company`}>Company</label>
+        <input id={`${p}company`} tabIndex={-1} autoComplete="off" {...register("company")} />
       </div>
 
       <div className="sm:col-span-2">
