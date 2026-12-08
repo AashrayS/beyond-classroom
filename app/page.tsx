@@ -9,6 +9,8 @@ import { Outcomes } from "@/components/sections/Outcomes";
 import { Problems } from "@/components/sections/Problems";
 import { MarketDay } from "@/components/sections/MarketDay";
 import { Org } from "@/components/sections/Org";
+import { Statement } from "@/components/sections/Statement";
+import { MobileCta } from "@/components/ui/MobileCta";
 import { Waitlist } from "@/components/sections/Waitlist";
 
 export default function Home() {
@@ -26,11 +28,13 @@ export default function Home() {
         <Days />
         <MarketDay />
         <Outcomes />
+        <Statement />
         <Org />
         <Faq />
         <Waitlist />
       </main>
       <Footer />
+      <MobileCta />
     </>
   );
 }

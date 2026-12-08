@@ -70,3 +70,15 @@ export function Stall({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+/** Dashed concentric rings, a quiet backdrop for big moments. */
+export function Rings({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 800 800" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 9">
+      {[140, 240, 330, 396].map((r) => (
+        <circle key={r} cx="400" cy="400" r={r} />
+      ))}
+      <ellipse cx="400" cy="400" rx="396" ry="210" />
+    </svg>
+  );
+}

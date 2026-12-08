@@ -160,7 +160,7 @@ export const outcomes = {
       line: "They turn an idea into something real.",
       skills: ["Design thinking", "Testing", "Teamwork"],
       takeaway: "They learn a first try is a draft, and they get better on purpose.",
-      tone: "green",
+      tone: "teal",
     },
     {
       word: "Sell",
@@ -174,7 +174,7 @@ export const outcomes = {
       line: "They repay a loan and keep the profit.",
       skills: ["Pricing", "Budgeting", "Responsibility"],
       takeaway: "Money becomes something they earn and manage, not just spend.",
-      tone: "cream",
+      tone: "orange",
     },
   ],
 };
@@ -264,4 +264,12 @@ export const waitlist = {
   ],
   ages: [10, 11, 12, 13, 14],
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
+};
+
+export const statement = {
+  kicker: "Five days. Real customers. Real profit.",
+  line1: "Make it.",
+  line2: "Sell it!",
+  cta: "Join the waitlist",
+  image: "/images/fair-candles.jpg",
 };

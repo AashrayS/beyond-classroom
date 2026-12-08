@@ -11,6 +11,7 @@
   --color-cream-2: #e9e3d2;
   --color-sun: #ffc93c;
   --color-sun-deep: #f2b21b;
+  --color-orange: #f06a24;
 
   --font-display: var(--font-bricolage);
   --font-sans: var(--font-jakarta);
@@ -90,5 +91,15 @@
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(6deg);
   }
 }
