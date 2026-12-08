@@ -4,7 +4,6 @@ import { Check } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import type { CSSProperties } from "react";
 import { path } from "@/lib/content";
-import { Coin } from "./Doodles";
 
 type Step = (typeof path)[number];
 
@@ -67,13 +66,6 @@ export function Hopscotch() {
 
             {today && (
               <>
-                <motion.span
-                  className="absolute right-[12%] top-[38%]"
-                  animate={reduce ? undefined : { y: [0, -10, 0] }}
-                  transition={{ duration: 1.4, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
-                >
-                  <Coin className="size-[calc(var(--b)*0.3)] text-[calc(var(--b)*0.12)]" />
-                </motion.span>
                 <span className="absolute bottom-[calc(100%+12px)] left-1/2 hidden w-max -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-cream shadow-xl sm:block">
                   <span className="flex items-center gap-2 font-display text-sm font-semibold">
                     {s.title}

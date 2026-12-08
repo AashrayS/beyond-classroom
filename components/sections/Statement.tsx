@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { statement } from "@/lib/content";
-import { Coin, Rings } from "@/components/ui/Doodles";
+import { Rings } from "@/components/ui/Doodles";
 import { Reveal } from "@/components/ui/Reveal";
 
 /** Oversized type moment with a photo set into the words, and a CTA right where a parent decides. */
@@ -23,7 +23,6 @@ export function Statement() {
               <span className="relative inline-block aspect-square h-[0.86em] shrink-0 -rotate-6 overflow-hidden rounded-full border-[0.035em] border-ink">
                 <Image src={statement.image} alt="" fill sizes="10rem" className="object-cover" style={{ objectPosition: "50% 35%" }} />
               </span>
-              <Coin className="ml-[-0.25em] mt-[-0.6em] size-[0.4em] animate-[bob_4s_ease-in-out_infinite] text-[0.2em]" />
             </div>
             <div className="text-right text-green">{statement.line2}</div>
           </div>

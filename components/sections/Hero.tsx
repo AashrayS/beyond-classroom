@@ -51,9 +51,9 @@ export function Hero() {
         <p className="mt-10 max-w-xl text-[1.02rem] leading-relaxed text-ink/75 lg:hidden">{hero.promise}</p>
 
         {/* Path + action row */}
-        <div className="mt-14 grid gap-12 lg:mt-16 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mt-14 grid gap-12 lg:mt-28 lg:grid-cols-[1fr_auto] lg:items-end">
           <div className="overflow-x-auto pb-2 pt-16 lg:overflow-visible lg:pb-0 lg:pt-0">
-            <div className="lg:pl-2 lg:pt-24">
+            <div className="lg:pl-6 lg:pt-24">
               <Hopscotch />
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-ink/80 lg:mt-14">
