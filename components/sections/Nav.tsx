@@ -1,6 +1,7 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
+import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useState } from "react";
 import { nav } from "@/lib/content";
 import { Logo } from "@/components/ui/Logo";
@@ -10,6 +11,9 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [current, setCurrent] = useState("");
+  const [hovered, setHovered] = useState<string | null>(null);
+  const reduce = useReducedMotion();
+  const spring = reduce ? { duration: 0 } : { type: "spring" as const, bounce: 0.2, duration: 0.3 };
 
   // Scrollspy: highlight the menu item for the section in the middle of the screen.
   useEffect(() => {
@@ -41,20 +45,35 @@ export function Nav() {
     >
       <nav aria-label="Main" className="container-bc flex h-20 items-center justify-between gap-6">
         <Logo />
-        <ul className="hidden items-center gap-2 xl:flex">
-          {nav.map((n) => (
-            <li key={n.href}>
-              <a
-                href={n.href}
-                aria-current={current === n.href.slice(1) ? "location" : undefined}
-                className={`rounded-full px-4 py-2 text-[0.9rem] font-semibold transition-colors ${
-                  current === n.href.slice(1) ? "bg-ink text-white" : "bg-ink/[0.06] text-ink/80 hover:bg-ink/[0.12]"
-                }`}
-              >
-                {n.label}
-              </a>
-            </li>
-          ))}
+        <ul
+          className="hidden items-center rounded-full bg-ink/[0.05] p-1 xl:flex"
+          onMouseLeave={() => setHovered(null)}
+        >
+          {nav.map((n) => {
+            const id = n.href.slice(1);
+            const on = current === id;
+            return (
+              <li key={n.href} className="relative">
+                {/* Hover highlight glides between items; the dark pill marks the section you are reading. */}
+                {hovered === id && !on && (
+                  <motion.span layoutId="nav-hover" transition={spring} className="absolute inset-0 rounded-full bg-white shadow-[0_1px_3px_rgb(13_38_44/0.12)]" />
+                )}
+                {on && <motion.span layoutId="nav-active" transition={spring} className="absolute inset-0 rounded-full bg-ink" />}
+                <a
+                  href={n.href}
+                  aria-current={on ? "location" : undefined}
+                  onMouseEnter={() => setHovered(id)}
+                  onFocus={() => setHovered(id)}
+                  onBlur={() => setHovered(null)}
+                  className={`relative block rounded-full px-4 py-2 text-[0.9rem] font-semibold transition-colors duration-300 ${
+                    on ? "text-white" : "text-ink/65 hover:text-ink"
+                  }`}
+                >
+                  {n.label}
+                </a>
+              </li>
+            );
+          })}
         </ul>
         <div className="flex items-center gap-3">
           <span className="hidden sm:block">
