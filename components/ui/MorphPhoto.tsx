@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Plus, X } from "lucide-react";
+import { X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion, type Transition } from "motion/react";
 import { useEffect, useId, useRef, useState } from "react";
 
@@ -67,9 +67,6 @@ export function MorphPhoto({ src, alt, w, h, aspect = "aspect-[4/3]", objectPosi
           <motion.div layoutId={`${uid}-img`} transition={t} className={`relative ${aspect}`}>
             <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" style={{ objectPosition }} />
           </motion.div>
-          <span className="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full border-2 border-ink bg-white text-ink transition-transform duration-300 group-hover:rotate-90">
-            <Plus aria-hidden className="size-4" strokeWidth={2.5} />
-          </span>
         </motion.div>
       </button>
 
