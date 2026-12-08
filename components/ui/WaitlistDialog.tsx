@@ -3,7 +3,7 @@
 import { X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion, type Transition, type Variants } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { camp, waitlist } from "@/lib/content";
+import { waitlist } from "@/lib/content";
 import { WaitlistForm } from "./WaitlistForm";
 
 const panel: Variants = {
@@ -86,7 +86,7 @@ export function WaitlistDialog() {
               >
                 <X className="size-5" />
               </button>
-              <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">{camp.datesNote}</p>
+              <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">Be the first to know</p>
               <h2 id="wl-dialog-title" className="mt-1 pr-10 text-[clamp(2rem,6vw,2.6rem)] font-bold">
                 {waitlist.title} <span className="text-green">{waitlist.titleAccent}</span>
               </h2>

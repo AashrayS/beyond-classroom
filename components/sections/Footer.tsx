@@ -22,17 +22,6 @@ export function Footer() {
           <p className="mt-3 leading-relaxed text-ink/60">
             A hands-on programme for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
           </p>
-          <p className="mt-5 text-sm font-semibold text-ink/50">
-            {camp.datesNote}
-            {camp.email && (
-              <>
-                {" · "}
-                <a href={`mailto:${camp.email}`} className="hover:text-green">
-                  {camp.email}
-                </a>
-              </>
-            )}
-          </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-4 sm:gap-x-24">
           <ul className="grid gap-4">

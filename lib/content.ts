@@ -8,8 +8,6 @@ export const camp = {
   org: "Polygnan",
   orgTagline: "Empowering young minds through creativity, compassion and confidence.",
   ages: "Ages 10–14",
-  // Batches run at different venues and times, so nothing here names a place or date.
-  datesNote: "New batches announced soon",
   whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
   email: "", // e.g. hello@beyondclassroom.in
 };
@@ -23,7 +21,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "Ages 10–14 · New batches announced soon",
+  eyebrow: "For kids aged 10–14",
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
@@ -58,7 +56,7 @@ export const about = {
   facts: [
     { k: "Who", v: "Kids aged 10–14" },
     { k: "What", v: "Their own small business" },
-    { k: "Where & when", v: "Different venues, announced with each batch" },
+    { k: "How", v: "Hands-on, with real customers" },
   ],
 };
 
@@ -227,19 +225,15 @@ export const faq = {
       q: "What should my child bring?",
       a: "Answer coming soon.",
     },
-    {
-      q: "When and where does it happen?",
-      a: "Beyond Classroom runs in batches at different venues. Each new batch is announced to the waitlist first.",
-    },
   ],
 };
 
 export const waitlist = {
   title: "Ready?",
   titleAccent: "Open shop.",
-  sub: "We run new batches at different venues. Join the waitlist and we will message you first when one opens near you.",
+  sub: "Join the waitlist and we will keep you posted.",
   perks: [
-    "First pick of seats in new batches",
+    "Early access, before anyone else",
     "The full programme plan in your inbox",
     "A free ‘spot a problem’ activity to try at home",
   ],

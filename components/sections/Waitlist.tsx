@@ -1,4 +1,4 @@
-import { camp, waitlist } from "@/lib/content";
+import { waitlist } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { WaitlistForm } from "@/components/ui/WaitlistForm";
 
@@ -7,7 +7,7 @@ export function Waitlist() {
     <section id="waitlist" aria-labelledby="waitlist-title" className="section">
       <div className="container-bc grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-16">
         <Reveal>
-          <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">{camp.datesNote}</p>
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-green">Be the first to know</p>
           <h2 id="waitlist-title" className="display-lg mt-4">
             {waitlist.title}
             <br />
