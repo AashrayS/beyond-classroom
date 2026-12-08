@@ -30,7 +30,7 @@ export const hero = {
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
   ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Teamwork", "Confidence"],
   sideImage: "/images/fair-diyas.jpg",
-  sideImageAlt: "Three girls at their stall showing a hand-painted clay diya to a customer",
+  sideImageAlt: "Kids at their stall at Polygnan's Kids Business Fair",
   image: "/images/fair-candles.jpg",
   imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan's Kids Business Fair",
 };
@@ -167,26 +167,23 @@ export const marketDay = {
   eyebrow: "It has happened before",
   title: "Our last fair,",
   titleAccent: "in pictures.",
-  sub: "At Polygnan's Kids Business Fair, teams of kids ran their own stalls: scented candles, hand-painted diyas, handmade cards and art. Real customers, real sales.",
+  sub: "At Polygnan's Kids Business Fair, teams of kids ran their own stalls and sold what they made. Real customers, real sales.",
   photos: [
     {
       src: "/images/fair-diyas.jpg",
-      alt: "Three girls at their stall showing a hand-painted clay diya to a customer",
-      title: "Hand-painted diyas", tag: "Kids Business Fair", text: "Three girls show a customer the clay diyas they painted. Talking to strangers about something you made is exactly what the programme practises.",
+      alt: "Kids at their stall at Polygnan's Kids Business Fair",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-cards.jpg",
-      alt: "Boys selling handmade cards, bookmarks and portraits to a buyer at their stall",
-      title: "Cards, bookmarks and portraits", tag: "Kids Business Fair", text: "A team sells handmade cards, bookmarks and portraits to a buyer at their stall.",
+      alt: "Kids at their stall at Polygnan's Kids Business Fair",
       w: 1600,
       h: 900,
     },
     {
       src: "/images/fair-parent.jpg",
-      alt: "Parents talking with a Polygnan team member in front of the fair banner",
-      title: "Families came too", tag: "Kids Business Fair", text: "Parents chat with the Polygnan team at the fair. At the fair, families are customers as well.",
+      alt: "Visitors at Polygnan's Kids Business Fair",
       w: 1400,
       h: 1072,
     },
@@ -201,9 +198,9 @@ export const org = {
   body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience to running a real business.",
   tagline: "Empowering young minds through creativity, compassion and confidence.",
   photos: [
-    { src: "/images/polygnan-classroom.jpg", alt: "A class of students holding up a giant pair of paper wings covered in their drawings", title: "Classroom workshops", tag: "Polygnan programme", text: "A class holds up a giant pair of paper wings covered in their own drawings.", w: 1800, h: 1013 },
-    { src: "/images/polygnan-fieldtrip.jpg", alt: "Children studying trays of insect specimens on a museum field trip", title: "Field trips", tag: "Polygnan programme", text: "Students study trays of insect specimens on a museum visit.", w: 1100, h: 1467 },
-    { src: "/images/polygnan-mask.jpg", alt: "A girl proudly holding up a mask she decorated", title: "Art projects", tag: "Polygnan programme", text: "A girl shows off the mask she decorated.", w: 373, h: 667 },
+    { src: "/images/polygnan-classroom.jpg", alt: "Students at a Polygnan workshop", w: 1800, h: 1013 },
+    { src: "/images/polygnan-fieldtrip.jpg", alt: "Students on a Polygnan field trip", w: 1100, h: 1467 },
+    { src: "/images/polygnan-mask.jpg", alt: "A student at a Polygnan art session", w: 373, h: 667 },
   ],
 };
 

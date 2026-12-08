@@ -2,22 +2,14 @@
 
 import Image from "next/image";
 import { Plus, X } from "lucide-react";
-import { AnimatePresence, motion, useReducedMotion, type Transition, type Variants } from "motion/react";
+import { AnimatePresence, motion, useReducedMotion, type Transition } from "motion/react";
 import { useEffect, useId, useRef, useState } from "react";
 
 const spring: Transition = { type: "spring", bounce: 0.05, duration: 0.25 };
-const reveal: Variants = {
-  initial: { opacity: 0, scale: 0.8, y: 100 },
-  animate: { opacity: 1, scale: 1, y: 0 },
-  exit: { opacity: 0, scale: 0.8, y: 100 },
-};
 
 type Props = {
   src: string;
   alt: string;
-  title: string;
-  tag: string;
-  text: string;
   w: number;
   h: number;
   aspect?: string;
@@ -27,10 +19,10 @@ type Props = {
 };
 
 /**
- * A framed photo that morphs into a larger view with its story when tapped,
+ * A framed photo that morphs into a larger view when tapped,
  * then shrinks back into place. Built on a native <dialog> for Esc, focus and an inert page.
  */
-export function MorphPhoto({ src, alt, title, tag, text, w, h, aspect = "aspect-[4/3]", objectPosition = "center", sizes, tilt = 0 }: Props) {
+export function MorphPhoto({ src, alt, w, h, aspect = "aspect-[4/3]", objectPosition = "center", sizes, tilt = 0 }: Props) {
   const uid = useId();
   const ref = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -63,7 +55,7 @@ export function MorphPhoto({ src, alt, title, tag, text, w, h, aspect = "aspect-
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        aria-label={`Open photo: ${title}`}
+        aria-label="Open photo"
         className="group block w-full text-left"
       >
         <motion.div
@@ -83,7 +75,7 @@ export function MorphPhoto({ src, alt, title, tag, text, w, h, aspect = "aspect-
 
       <dialog
         ref={ref}
-        aria-labelledby={`${uid}-title`}
+        aria-label="Photo"
         onCancel={(e) => {
           e.preventDefault();
           close();
@@ -105,17 +97,10 @@ export function MorphPhoto({ src, alt, title, tag, text, w, h, aspect = "aspect-
                 layoutId={`${uid}-frame`}
                 transition={t}
                 style={{ borderRadius: 24, rotate: 0 }}
-                className={`relative w-full overflow-hidden border-[3px] border-ink bg-white ${portrait ? "max-w-sm" : "max-w-2xl"}`}
+                className={`relative w-full overflow-hidden border-[3px] border-ink bg-white ${portrait ? "max-w-md" : "max-w-4xl"}`}
               >
                 <motion.div layoutId={`${uid}-img`} transition={t} className="relative" style={{ aspectRatio: `${w} / ${h}` }}>
-                  <Image src={src} alt={alt} fill sizes={portrait ? "24rem" : "(min-width: 768px) 42rem, 92vw"} className="object-cover" />
-                </motion.div>
-                <motion.div variants={reveal} initial="initial" animate="animate" exit="exit" transition={t} className="border-t-[3px] border-ink p-6">
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-green">{tag}</p>
-                  <h3 id={`${uid}-title`} className="mt-1 text-2xl font-bold">
-                    {title}
-                  </h3>
-                  <p className="mt-2 leading-relaxed text-ink/75">{text}</p>
+                  <Image src={src} alt={alt} fill sizes={portrait ? "28rem" : "(min-width: 1024px) 56rem, 92vw"} className="object-cover" />
                 </motion.div>
                 <button
                   type="button"
