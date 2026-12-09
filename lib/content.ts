@@ -25,7 +25,7 @@ export const hero = {
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
-  ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Teamwork", "Confidence"],
+  ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Creativity", "Confidence"],
   sideImage: "/images/fair-diyas.jpg",
   sideImageAlt: "Kids at their stall at Polygnan's Kids Business Fair",
   image: "/images/fair-candles.jpg",
@@ -49,7 +49,7 @@ export const about = {
   titleAccent: "meets earning.",
   body: [
     "Beyond Classroom is a hands-on programme by Polygnan where kids aged 10 to 14 start and run a real small business, with real money and real customers.",
-    "They team up through games, use AI to brainstorm, make a product and sell it to real people. The profit they earn is theirs to keep.",
+    "They spot a problem, use AI to brainstorm, make a product and sell it to real people. The profit they earn is theirs to keep.",
   ],
   image: "/images/fair-pitch.jpg",
   imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
@@ -91,9 +91,9 @@ export const days = {
   items: [
     {
       step: 1,
-      title: "Become a team",
-      body: "Games that turn strangers into a team. Then a walk to spot everyday problems.",
-      tags: ["Teamwork", "Problem spotting"],
+      title: "Spot a problem",
+      body: "Look around with fresh eyes and find everyday problems worth solving.",
+      tags: ["Curiosity", "Problem spotting"],
     },
     {
       step: 2,
@@ -137,7 +137,7 @@ export const outcomes = {
     {
       word: "Build",
       line: "They turn an idea into something real.",
-      skills: ["Design thinking", "Testing", "Teamwork"],
+      skills: ["Design thinking", "Testing", "Resilience"],
       takeaway: "They learn a first try is a draft, and they get better on purpose.",
       tone: "teal",
     },
@@ -163,7 +163,7 @@ export const marketDay = {
   eyebrow: "It has happened before",
   title: "Our last fair,",
   titleAccent: "in pictures.",
-  sub: "At Polygnan's Kids Business Fair, teams of kids ran their own stalls and sold what they made. Real customers, real sales.",
+  sub: "At Polygnan's Kids Business Fair, kids ran their own stalls and sold what they made. Real customers, real sales.",
   photos: [
     {
       src: "/images/fair-diyas.jpg",
@@ -211,10 +211,10 @@ export const faq = {
     },
     {
       q: "Is the money real?",
-      a: "Yes. Teams work with real money to buy materials, and sell to real customers.",
+      a: "Yes. Kids work with real money to buy materials, and sell to real customers.",
     },
     {
-      q: "What if a team makes a loss?",
+      q: "What if they make a loss?",
       a: "Answer coming soon.",
     },
     {
