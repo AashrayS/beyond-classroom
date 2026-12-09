@@ -57,7 +57,12 @@ export function Footer() {
         <div className="flex flex-col gap-5 border-t border-ink/15 py-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Logo />
-            <p className="basis-full text-sm text-ink/50">© Polygnan. All rights reserved.</p>
+            <p className="basis-full text-sm text-ink/50">
+              © Polygnan. All rights reserved. ·{" "}
+              <a href="/privacy" className="underline-offset-2 hover:text-green hover:underline">
+                Privacy
+              </a>
+            </p>
           </div>
           <ul className="flex flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase tracking-[0.18em] text-ink/55">
             {nav.map((n) => (

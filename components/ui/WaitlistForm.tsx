@@ -147,7 +147,12 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
             Something went wrong. Please try again in a moment.
           </p>
         )}
-        <p className="text-center text-sm text-ink/60">No spam. Just updates and one useful activity.</p>
+        <p className="text-center text-sm text-ink/60">
+          No spam. Just updates and one useful activity.{" "}
+          <a href="/privacy" target="_blank" rel="noopener" className="font-semibold text-ink/80 underline decoration-ink/30 underline-offset-2 hover:text-green">
+            Privacy note
+          </a>
+        </p>
       </div>
     </form>
   );
