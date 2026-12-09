@@ -20,11 +20,11 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "A hands-on programme by Polygnan",
-  titleTop: "Their first",
-  titleEnd: "real business.",
-  sub: "Kids spot a real problem, build a product and sell it to real customers. Then they keep what they earn.",
-  ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Creativity", "Confidence"],
+  eyebrow: "Beyond Classroom by Polygnan",
+  titleTop: "Learn by",
+  titleEnd: "doing.",
+  sub: "A hands-on programme where kids spot real problems, create, pitch and test ideas with real people, and grow the confidence school can't teach.",
+  ribbon: ["Problem solving", "Creativity", "Confidence", "Pitching", "Real customers", "Money skills", "Learning by doing"],
   sideImage: "/images/fair-diyas.jpg",
   sideImageAlt: "Kids at their stall at Polygnan's Kids Business Fair",
   image: "/images/fair-candles.jpg",
@@ -45,17 +45,17 @@ export const fact = {
 export const about = {
   eyebrow: "About the programme",
   title: "Where learning",
-  titleAccent: "meets earning.",
+  titleAccent: "meets doing.",
   body: [
-    "Beyond Classroom is a hands-on programme by Polygnan where kids start and run a real small business, with real money and real customers.",
-    "They spot a problem, use AI to brainstorm, make a product and sell it to real people. The profit they earn is theirs to keep.",
+    "Beyond Classroom is a hands-on programme by Polygnan where kids learn by doing real things, with real people and real stakes.",
+    "They spot a problem, brainstorm with AI, design and make something, and test it in the real world. Taking it to real customers is one part of the journey.",
   ],
   image: "/images/fair-pitch.jpg",
   imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
   facts: [
     { k: "Who", v: "Curious young minds" },
-    { k: "What", v: "Their own small business" },
-    { k: "How", v: "Hands-on, with real customers" },
+    { k: "What", v: "Real-world projects, start to finish" },
+    { k: "How", v: "Hands-on, with real people" },
   ],
 };
 
@@ -85,8 +85,8 @@ export const problems = {
 
 export const days = {
   title: "One idea.",
-  titleAccent: "One path to market.",
-  sub: "Every step moves them closer to their first real customer.",
+  titleAccent: "Five real steps.",
+  sub: "From noticing a problem to seeing their idea work in the real world.",
   items: [
     {
       step: 1,
@@ -190,7 +190,7 @@ export const org = {
   eyebrow: "The people behind it",
   title: "Built by",
   titleAccent: "Polygnan.",
-  body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience to running a real business.",
+  body: "Polygnan works with kids in schools and communities on hands-on learning. Beyond Classroom brings that experience into one hands-on programme.",
   tagline: "Empowering young minds through creativity, compassion and confidence.",
   photos: [
     { src: "/images/polygnan-classroom.jpg", alt: "Students at a Polygnan workshop", w: 1800, h: 1013 },
@@ -229,7 +229,7 @@ export const faq = {
 
 export const waitlist = {
   title: "Ready?",
-  titleAccent: "Open shop.",
+  titleAccent: "Let's begin.",
   sub: "Join the waitlist and we will keep you posted.",
   perks: [
     "Early access, before anyone else",
@@ -240,9 +240,9 @@ export const waitlist = {
 };
 
 export const statement = {
-  kicker: "Real ideas. Real customers. Real profit.",
-  line1: "Make it.",
-  line2: "Sell it!",
+  kicker: "Real ideas. Real people. Real learning.",
+  line1: "Think it.",
+  line2: "Make it!",
   cta: "Join the waitlist",
   image: "/images/fair-candles.jpg",
 };

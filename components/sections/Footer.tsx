@@ -17,7 +17,7 @@ export function Footer() {
       <div className="container-bc flex flex-col gap-12 pt-16 md:flex-row md:items-start md:justify-between">
         <div className="max-w-md">
           <p className="font-display text-2xl font-semibold leading-snug">
-            Their first real business.
+            Learn by doing.
           </p>
           <p className="mt-3 leading-relaxed text-ink/60">
             A hands-on programme for kids by Polygnan, where skills are earned, not just taught.
