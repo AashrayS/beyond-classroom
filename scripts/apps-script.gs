@@ -10,7 +10,7 @@
  *      GSHEET_SECRET=the same random string
  */
 
-const HEADERS = ["Submitted at", "Parent name", "Email", "Phone", "Child age", "City", "Heard from", "Consent"];
+const HEADERS = ["Submitted at", "Parent name", "Email", "Phone", "Learner age", "City", "Heard from", "Consent"];
 
 function doPost(e) {
   try {
