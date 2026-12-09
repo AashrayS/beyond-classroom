@@ -86,7 +86,9 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
         {err("phone")}
       </div>
       <div>
-        <label htmlFor={`${p}childAge`} className={label}>Child’s age</label>
+        <label htmlFor={`${p}childAge`} className={label}>
+          Learner’s age <span className="font-normal text-ink/60">(optional)</span>
+        </label>
         <input id={`${p}childAge`} type="text" inputMode="numeric" maxLength={2} autoComplete="off" placeholder="Age in years" className={field} {...a11y("childAge")} {...register("childAge")} />
         {err("childAge")}
       </div>

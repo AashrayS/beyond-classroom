@@ -45,7 +45,7 @@ export function SkillDeck() {
     <div
       role="region"
       aria-roledescription="carousel"
-      aria-label="What your child gains"
+      aria-label="What kids take away"
       tabIndex={0}
       onKeyDown={onKey}
       className="relative rounded-3xl focus-visible:outline-offset-8"

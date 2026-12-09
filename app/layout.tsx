@@ -8,7 +8,7 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 export const metadata: Metadata = {
   title: "Beyond Classroom by Polygnan | A real-business programme for kids",
   description:
-    "Your child spots a real problem, builds a product, sells to real customers and keeps the profit they earn. Join the waitlist.",
+    "Kids spot a real problem, build a product, sell to real customers and keep the profit they earn. Join the waitlist.",
   openGraph: {
     title: "Beyond Classroom by Polygnan | Their first real business.",
     description: "A hands-on programme where kids run a real small business, with real money and real customers.",

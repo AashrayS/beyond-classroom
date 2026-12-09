@@ -14,7 +14,7 @@ const panel: Variants = {
 const spring: Transition = { type: "spring", bounce: 0, duration: 0.25 };
 
 /**
- * Every "Join the waitlist" link opens the form in a dialog, so parents sign up
+ * Every "Join the waitlist" link opens the form in a dialog, so visitors sign up
  * without losing their place. Links keep href="#waitlist" as a no-JS fallback,
  * and the full form section at the bottom of the page stays.
  */

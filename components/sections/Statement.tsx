@@ -4,7 +4,7 @@ import { statement } from "@/lib/content";
 import { Rings } from "@/components/ui/Doodles";
 import { Reveal } from "@/components/ui/Reveal";
 
-/** Oversized type moment with a photo set into the words, and a CTA right where a parent decides. */
+/** Oversized type moment with a photo set into the words, and a CTA right where a visitor decides. */
 export function Statement() {
   return (
     <section aria-labelledby="statement-title" className="relative overflow-hidden py-24 sm:py-32">

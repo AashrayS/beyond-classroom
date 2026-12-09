@@ -11,14 +11,14 @@ const sections = [
   {
     h: "What we collect",
     p: [
-      "When you join the waitlist we collect your name, email, phone or WhatsApp number, your child’s age, your city and, if you choose to tell us, how you heard about us.",
-      "We do not ask for your child’s name or photo through this form.",
+      "When you join the waitlist we collect your name, email, phone or WhatsApp number, the learner’s age if you share it, your city and, if you choose to tell us, how you heard about us.",
+      "We do not ask for a child’s name or photo through this form.",
     ],
   },
   {
     h: "Why we collect it",
     p: [
-      "Only to keep you posted about Beyond Classroom and to send what the waitlist promises: early access, the programme plan and a free activity. Your child’s age and your city help us plan.",
+      "Only to keep you posted about Beyond Classroom and to send what the waitlist promises: early access, the programme plan and a free activity. Age and city help us plan.",
     ],
   },
   {

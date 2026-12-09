@@ -23,7 +23,7 @@ export const hero = {
   eyebrow: "A hands-on programme by Polygnan",
   titleTop: "Their first",
   titleEnd: "real business.",
-  sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
+  sub: "Kids spot a real problem, build a product and sell it to real customers. Then they keep what they earn.",
   ribbon: ["Real customers", "Real money", "Real profit", "Problem solving", "Pitching", "Creativity", "Confidence"],
   sideImage: "/images/fair-diyas.jpg",
   sideImageAlt: "Kids at their stall at Polygnan's Kids Business Fair",
@@ -38,7 +38,7 @@ export const fact = {
   sourceUrl:
     "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/",
   title: "AI can write the plan.",
-  titleAccent: "Your child learns to run it.",
+  titleAccent: "Kids learn to run it.",
   body: "Creative thinking, resilience and curiosity are the skills rising fastest. They are learned by doing, not by memorising.",
 };
 
@@ -62,7 +62,7 @@ export const about = {
 export const problems = {
   title: "School teaches answers.",
   titleAccent: "Life asks questions.",
-  sub: "Our kids are brilliant. They just rarely get to try something real, with real stakes.",
+  sub: "Kids are brilliant. They just rarely get to try something real, with real stakes.",
   items: [
     {
       problem: "Kids learn answers, not how to find problems.",
@@ -122,9 +122,9 @@ export const days = {
 };
 
 export const outcomes = {
-  title: "What happens to",
-  titleAccent: "your child.",
-  sub: "Four big shifts. Here is what you will notice when they come home.",
+  title: "What kids",
+  titleAccent: "take away.",
+  sub: "Four big shifts that stay with them long after.",
   items: [
     {
       word: "Understand",
@@ -200,8 +200,8 @@ export const org = {
 };
 
 export const faq = {
-  title: "Questions from",
-  titleAccent: "parents.",
+  title: "Questions,",
+  titleAccent: "answered.",
   // TODO: the team will update these answers
   items: [
     {
@@ -217,11 +217,11 @@ export const faq = {
       a: "Answer coming soon.",
     },
     {
-      q: "Is my child supervised all day?",
+      q: "Are kids supervised throughout?",
       a: "Answer coming soon.",
     },
     {
-      q: "What should my child bring?",
+      q: "What do kids need to bring?",
       a: "Answer coming soon.",
     },
   ],
@@ -233,8 +233,8 @@ export const waitlist = {
   sub: "Join the waitlist and we will keep you posted.",
   perks: [
     "Early access, before anyone else",
-    "The full programme plan in your inbox",
-    "A free ‘spot a problem’ activity to try at home",
+    "The full programme plan by email",
+    "A free ‘spot a problem’ activity to try",
   ],
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
 };
