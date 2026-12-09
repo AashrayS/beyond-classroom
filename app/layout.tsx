@@ -6,12 +6,12 @@ const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: [
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Beyond Classroom by Polygnan | A real-business programme for kids aged 10–14",
+  title: "Beyond Classroom by Polygnan | A real-business programme for kids",
   description:
     "Your child spots a real problem, builds a product, sells to real customers and keeps the profit they earn. Join the waitlist.",
   openGraph: {
     title: "Beyond Classroom by Polygnan | Their first real business.",
-    description: "A hands-on programme where kids aged 10–14 run a real small business, with real money and real customers.",
+    description: "A hands-on programme where kids run a real small business, with real money and real customers.",
     type: "website",
   },
 };

@@ -87,16 +87,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
       </div>
       <div>
         <label htmlFor={`${p}childAge`} className={label}>Child’s age</label>
-        <select id={`${p}childAge`} className={field} {...a11y("childAge")} {...register("childAge")}>
-          <option value="" disabled>
-            Pick an age
-          </option>
-          {waitlist.ages.map((a) => (
-            <option key={a} value={String(a)}>
-              {a} years
-            </option>
-          ))}
-        </select>
+        <input id={`${p}childAge`} type="text" inputMode="numeric" maxLength={2} autoComplete="off" placeholder="Age in years" className={field} {...a11y("childAge")} {...register("childAge")} />
         {err("childAge")}
       </div>
       <div>

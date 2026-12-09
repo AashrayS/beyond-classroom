@@ -20,7 +20,7 @@ export function Footer() {
             Their first real business.
           </p>
           <p className="mt-3 leading-relaxed text-ink/60">
-            A hands-on programme for kids aged 10–14 by Polygnan, where skills are earned, not just taught.
+            A hands-on programme for kids by Polygnan, where skills are earned, not just taught.
           </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-4 sm:gap-x-24">

@@ -7,7 +7,6 @@ export const camp = {
   name: "Beyond Classroom",
   org: "Polygnan",
   orgTagline: "Empowering young minds through creativity, compassion and confidence.",
-  ages: "Ages 10–14",
   whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
   email: "", // e.g. hello@beyondclassroom.in
 };
@@ -21,7 +20,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "For kids aged 10–14",
+  eyebrow: "A hands-on programme by Polygnan",
   titleTop: "Their first",
   titleEnd: "real business.",
   sub: "Your child spots a real problem, builds a product and sells it to real customers. You watch them earn.",
@@ -48,13 +47,13 @@ export const about = {
   title: "Where learning",
   titleAccent: "meets earning.",
   body: [
-    "Beyond Classroom is a hands-on programme by Polygnan where kids aged 10 to 14 start and run a real small business, with real money and real customers.",
+    "Beyond Classroom is a hands-on programme by Polygnan where kids start and run a real small business, with real money and real customers.",
     "They spot a problem, use AI to brainstorm, make a product and sell it to real people. The profit they earn is theirs to keep.",
   ],
   image: "/images/fair-pitch.jpg",
   imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
   facts: [
-    { k: "Who", v: "Kids aged 10–14" },
+    { k: "Who", v: "Curious young minds" },
     { k: "What", v: "Their own small business" },
     { k: "How", v: "Hands-on, with real customers" },
   ],
@@ -237,7 +236,6 @@ export const waitlist = {
     "The full programme plan in your inbox",
     "A free ‘spot a problem’ activity to try at home",
   ],
-  ages: [10, 11, 12, 13, 14],
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
 };
 
