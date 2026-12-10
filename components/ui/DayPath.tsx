@@ -8,7 +8,7 @@ import {
   type Variants,
 } from "motion/react";
 import { useEffect, useState, type PointerEvent } from "react";
-import { days } from "@/lib/content";
+import type { days } from "@/lib/content";
 
 /** Cards land one after another, like steps arriving. */
 const group: Variants = { visible: { transition: { staggerChildren: 0.08 } } };
@@ -22,15 +22,6 @@ const card: Variants = {
     transition: { type: "spring", bounce: 0.3, duration: 1 },
   },
 };
-
-/** What the cursor says over each step: a countdown to the first sale. */
-const countdown = [
-  "4 steps to the first sale",
-  "3 steps to the first sale",
-  "2 steps to the first sale",
-  "Next up: the first sale",
-  "First sale!",
-];
 
 function Pointer() {
   return (
@@ -55,7 +46,8 @@ function Pointer() {
   );
 }
 
-export function DayPath() {
+/** countdown: what the cursor says over each step. */
+export function DayPath({ items, countdown }: { items: (typeof days)["items"]; countdown: string[] }) {
   const reduce = useReducedMotion();
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -91,8 +83,8 @@ export function DayPath() {
         viewport={{ once: true, margin: "-80px" }}
         className="chalk grid [perspective:1400px] lg:grid-cols-5"
       >
-        {days.items.map((d, i) => {
-          const last = i === days.items.length - 1;
+        {items.map((d, i) => {
+          const last = i === items.length - 1;
           return (
             <motion.li
               key={d.step}

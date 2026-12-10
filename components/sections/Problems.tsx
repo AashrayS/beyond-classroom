@@ -1,11 +1,11 @@
 import { ArrowDownRight } from "lucide-react";
-import { problems } from "@/lib/content";
+import { problems as homeProblems } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
-export function Problems() {
+export function Problems({ data: problems = homeProblems, id }: { data?: typeof homeProblems; id?: string }) {
   return (
-    <section aria-labelledby="problems-title" className="section">
+    <section id={id} aria-labelledby="problems-title" className="section">
       <div className="container-bc">
         <SectionTitle id="problems-title" title={problems.title} accent={problems.titleAccent} sub={problems.sub} />
         <Reveal>

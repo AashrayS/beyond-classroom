@@ -1,9 +1,10 @@
 import Image from "next/image";
+import Link from "next/link";
 
 /** Brand mark (chalk square with a sun dot breaking out) plus the Polygnan logo as the parent brand. */
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <a href="#top" className={`group inline-flex items-center gap-2.5 ${className}`} aria-label="Beyond Classroom by Polygnan, back to top">
+    <Link href="/#top" className={`group inline-flex items-center gap-2.5 ${className}`} aria-label="Beyond Classroom by Polygnan, home">
       <span className="relative block size-7 shrink-0 rounded-[5px] border-[2.5px] border-ink">
         <span className="absolute -right-1.5 -top-1.5 size-3 rounded-full bg-sun transition-transform duration-300 ease-[var(--ease-hop)] group-hover:-translate-y-1 group-hover:translate-x-1" />
       </span>
@@ -16,6 +17,6 @@ export function Logo({ className = "" }: { className?: string }) {
           <Image src="/images/polygnan-logo.png" alt="" width={600} height={215} className="h-4 w-auto sm:h-6" />
         </span>
       </span>
-    </a>
+    </Link>
   );
 }

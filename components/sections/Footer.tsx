@@ -4,13 +4,13 @@ import { BackToTop } from "@/components/ui/BackToTop";
 
 const campLinks = [
   { label: "Join the waitlist", href: "#waitlist" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Questions", href: "#faq" },
+  { label: "Beyond Classroom", href: "/" },
+  { label: "Business & Entrepreneurship", href: "/business-entrepreneurship" },
 ];
 
 const linkClass = "font-semibold text-ink/80 transition-colors hover:text-green";
 
-export function Footer() {
+export function Footer({ items = nav }: { items?: { label: string; href: string }[] }) {
   return (
     <footer className="border-t-[3px] border-ink/15">
       {/* Top row: tagline left, two link columns right */}
@@ -25,7 +25,7 @@ export function Footer() {
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-4 sm:gap-x-24">
           <ul className="grid gap-4">
-            {nav.map((n) => (
+            {items.map((n) => (
               <li key={n.href}>
                 <a href={n.href} className={linkClass}>
                   {n.label}
@@ -65,7 +65,7 @@ export function Footer() {
             </p>
           </div>
           <ul className="flex flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase tracking-[0.18em] text-ink/55">
-            {nav.map((n) => (
+            {items.map((n) => (
               <li key={n.href}>
                 <a href={n.href} className="transition-colors hover:text-green">
                   {n.label}

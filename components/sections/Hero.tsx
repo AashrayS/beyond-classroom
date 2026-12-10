@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { hero } from "@/lib/content";
+import { hero as homeHero } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -16,7 +16,7 @@ function PhotoCard({ src, alt, className, sizes }: { src: string; alt: string; c
  * Poster-style hero: a white grid panel with a big centred headline, real
  * fair photos breaking out of both sides, and a ribbon of outcomes across it.
  */
-export function Hero() {
+export function Hero({ data: hero = homeHero }: { data?: typeof homeHero }) {
   const words = [...hero.ribbon, ...hero.ribbon];
   return (
     <section id="top" className="relative h-svh min-h-[600px] overflow-x-clip pb-4 pt-20 sm:pb-6">
@@ -58,8 +58,8 @@ export function Hero() {
               <Button href="#waitlist" size="lg">
                 Join the waitlist
               </Button>
-              <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
-                How it works
+              <a href={hero.link.href} className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
+                {hero.link.label}
               </a>
             </div>
           </Reveal>
