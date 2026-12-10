@@ -1,9 +1,9 @@
 import { Plus } from "lucide-react";
-import { faq as homeFaq } from "@/lib/content";
+import { faq } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
-export function Faq({ data: faq = homeFaq }: { data?: typeof homeFaq }) {
+export function Faq() {
   return (
     <section id="faq" aria-labelledby="faq-title" className="section">
       <div className="container-bc">

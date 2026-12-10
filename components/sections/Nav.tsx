@@ -7,7 +7,7 @@ import { nav } from "@/lib/content";
 import { Logo } from "@/components/ui/Logo";
 import { buttonClass } from "@/components/ui/Button";
 
-export function Nav({ items = nav }: { items?: { label: string; href: string }[] }) {
+export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [current, setCurrent] = useState("");
@@ -17,7 +17,7 @@ export function Nav({ items = nav }: { items?: { label: string; href: string }[]
 
   // Scrollspy: highlight the menu item for the section in the middle of the screen.
   useEffect(() => {
-    const ids = new Set(items.map((n) => n.href.slice(1)));
+    const ids = new Set(nav.map((n) => n.href.slice(1)));
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -28,7 +28,7 @@ export function Nav({ items = nav }: { items?: { label: string; href: string }[]
     );
     document.querySelectorAll("main > section").forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, [items]);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -49,7 +49,7 @@ export function Nav({ items = nav }: { items?: { label: string; href: string }[]
           className="hidden items-center rounded-full bg-ink/[0.05] p-1 xl:flex"
           onMouseLeave={() => setHovered(null)}
         >
-          {items.map((n) => {
+          {nav.map((n) => {
             const id = n.href.slice(1);
             const on = current === id;
             return (
@@ -96,7 +96,7 @@ export function Nav({ items = nav }: { items?: { label: string; href: string }[]
       {open && (
         <div id="mobile-menu" className="container-bc pb-6 xl:hidden">
           <ul className="grid gap-1 border-t border-ink/15 pt-4">
-            {items.map((n) => (
+            {nav.map((n) => (
               <li key={n.href}>
                 <a
                   href={n.href}

@@ -3,7 +3,7 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion, type PanInfo } from "motion/react";
 import { useCallback, useState, type KeyboardEvent } from "react";
-import type { outcomes } from "@/lib/content";
+import { outcomes } from "@/lib/content";
 import { Rings } from "@/components/ui/Doodles";
 
 const look = {
@@ -13,19 +13,21 @@ const look = {
   orange: { card: "bg-orange text-ink", soft: "bg-white/55" },
 } as const;
 
+const items = outcomes.items;
+const n = items.length;
+
 /** Signed distance of card i from the active card, wrapped so the deck loops. */
-function offsetOf(i: number, active: number, n: number) {
+function offsetOf(i: number, active: number) {
   let d = (i - active + n) % n;
   if (d > n / 2) d -= n;
   return d;
 }
 
 /** Fanned deck of outcome cards: swipe, arrow keys, arrow buttons or tabs to move. */
-export function SkillDeck({ items }: { items: (typeof outcomes)["items"] }) {
-  const n = items.length;
+export function SkillDeck() {
   const [active, setActive] = useState(0);
   const reduce = useReducedMotion();
-  const go = useCallback((step: number) => setActive((a) => (a + step + n) % n), [n]);
+  const go = useCallback((step: number) => setActive((a) => (a + step + n) % n), []);
 
   const onKey = (e: KeyboardEvent) => {
     if (e.key === "ArrowRight") (e.preventDefault(), go(1));
@@ -60,7 +62,7 @@ export function SkillDeck({ items }: { items: (typeof outcomes)["items"] }) {
         className="relative mx-auto h-[30rem] cursor-grab active:cursor-grabbing sm:h-[28rem]"
       >
         {items.map((o, i) => {
-          const d = offsetOf(i, active, n);
+          const d = offsetOf(i, active);
           const l = look[o.tone as keyof typeof look];
           const front = d === 0;
           const hidden = Math.abs(d) > 1;

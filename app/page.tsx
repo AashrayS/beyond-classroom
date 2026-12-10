@@ -7,8 +7,8 @@ import { Hero } from "@/components/sections/Hero";
 import { Nav } from "@/components/sections/Nav";
 import { Outcomes } from "@/components/sections/Outcomes";
 import { Problems } from "@/components/sections/Problems";
+import { MarketDay } from "@/components/sections/MarketDay";
 import { Org } from "@/components/sections/Org";
-import { Themes } from "@/components/sections/Themes";
 import { Statement } from "@/components/sections/Statement";
 import { MobileCta } from "@/components/ui/MobileCta";
 import { WaitlistDialog } from "@/components/ui/WaitlistDialog";
@@ -27,7 +27,7 @@ export default function Home() {
         <About />
         <Problems />
         <Days />
-        <Themes />
+        <MarketDay />
         <Outcomes />
         <Statement />
         <Org />
