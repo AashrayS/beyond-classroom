@@ -59,7 +59,7 @@ export function SkillDeck() {
         dragElastic={0.18}
         onDragEnd={onDragEnd}
         style={{ touchAction: "pan-y" }}
-        className="relative mx-auto h-[30rem] cursor-grab active:cursor-grabbing sm:h-[28rem]"
+        className="relative mx-auto h-[28rem] cursor-grab active:cursor-grabbing sm:h-[26rem]"
       >
         {items.map((o, i) => {
           const d = offsetOf(i, active);
@@ -119,7 +119,7 @@ export function SkillDeck() {
       </motion.div>
 
       {/* Controls */}
-      <div className="relative z-40 mt-8 flex items-center justify-center gap-3 sm:gap-5">
+      <div className="relative z-40 mt-6 flex items-center justify-center gap-3 sm:gap-5">
         <button type="button" onClick={() => go(-1)} className={arrow} aria-label="Previous shift">
           <ArrowLeft className="size-5" />
         </button>
