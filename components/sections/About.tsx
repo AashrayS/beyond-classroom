@@ -12,7 +12,7 @@ export function About() {
             src={about.image}
             alt={about.imageAlt}
             aspect="aspect-[3/2]"
-            objectPosition="60% 40%"
+            objectPosition="50% 40%"
             className="-rotate-[1.5deg]"
           />
         </Reveal>

@@ -51,8 +51,8 @@ export const about = {
     "Business & Entrepreneurship is a Beyond Classroom track by Polygnan, where kids learn by doing real things, with real people and real stakes.",
     "They spot a problem, brainstorm with AI, design and make something, and test it in the real world. Taking it to real customers is one part of the journey.",
   ],
-  image: "/images/fair-pitch.jpg",
-  imageAlt: "Four girls talking with a Polygnan mentor in front of the Polygnan banner at the Kids Business Fair",
+  image: "/images/report-group.jpg",
+  imageAlt: "The kids and Polygnan mentors from the first wave of Beyond Classroom, together on the steps",
   facts: [
     { k: "Who", v: "Curious young minds" },
     { k: "What", v: "Real-world projects, start to finish" },
@@ -161,28 +161,15 @@ export const outcomes = {
 /** Proof: photos from Polygnan's last Kids Business Fair. */
 export const marketDay = {
   eyebrow: "It has happened before",
-  title: "Our last fair,",
+  title: "Our first wave,",
   titleAccent: "in pictures.",
-  sub: "At Polygnan's Kids Business Fair, kids ran their own stalls and sold what they made. Real customers, real sales.",
+  sub: "Kids made their own products, ran their own stalls and sold to real customers at Polygnan's Kids Business Fair.",
   photos: [
-    {
-      src: "/images/fair-diyas.jpg",
-      alt: "Kids at their stall at Polygnan's Kids Business Fair",
-      w: 1600,
-      h: 900,
-    },
-    {
-      src: "/images/fair-cards.jpg",
-      alt: "Kids at their stall at Polygnan's Kids Business Fair",
-      w: 1600,
-      h: 900,
-    },
-    {
-      src: "/images/fair-parent.jpg",
-      alt: "Visitors at Polygnan's Kids Business Fair",
-      w: 1400,
-      h: 1072,
-    },
+    { src: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer at Polygnan's Kids Business Fair", w: 1194, h: 819 },
+    { src: "/images/report-stall-browse.jpg", alt: "Visitors browsing handmade products at a stall at the Kids Business Fair", w: 1473, h: 1220 },
+    { src: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", w: 1590, h: 1063 },
+    { src: "/images/report-resin.jpg", alt: "Resin art pieces made by the kids", w: 1337, h: 1033 },
+    { src: "/images/report-workshop-table.jpg", alt: "Kids planning their business around a table with a Polygnan mentor", w: 1125, h: 1316 },
   ],
 };
 
