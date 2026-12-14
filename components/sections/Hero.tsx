@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { hero } from "@/lib/content";
+import { hero, impact } from "@/lib/content";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -61,6 +61,21 @@ export function Hero() {
               <a href="#how-it-works" className="text-sm font-bold underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
                 How it works
               </a>
+            </div>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-ink/55">Featured in</span>
+              {impact.press.map((p) => (
+                <a
+                  key={p.url}
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${p.outlet} (opens in a new tab)`}
+                  className="rounded-md opacity-85 transition-opacity hover:opacity-100"
+                >
+                  <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className={p.logo.w / p.logo.h > 3 ? "h-5 w-auto" : "h-7 w-auto"} />
+                </a>
+              ))}
             </div>
           </Reveal>
 

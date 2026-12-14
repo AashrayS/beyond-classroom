@@ -30,7 +30,7 @@ export function Impact() {
                     className="group flex h-full flex-col rounded-2xl border-[3px] border-ink bg-white p-5 transition-colors hover:bg-cream"
                   >
                     <span className="flex h-8 items-center">
-                      <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-7 w-auto max-w-full" />
+                      <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-8 w-auto max-w-full" />
                     </span>
                     <span className="mt-4 font-display text-[1.05rem] font-semibold leading-snug">“{p.headline}”</span>
                     <span className="mt-auto flex items-center justify-between gap-3 pt-4 text-sm font-bold">

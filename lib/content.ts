@@ -13,6 +13,7 @@ export const camp = {
 
 export const nav = [
   { label: "About", href: "#about" },
+  { label: "Results", href: "#impact" },
   { label: "How it works", href: "#how-it-works" },
   { label: "The fair", href: "#market-day" },
   { label: "What they gain", href: "#outcomes" },
@@ -203,14 +204,14 @@ export const impact = {
   press: [
     {
       outlet: "The Hindu",
-      logo: { src: "/press/the-hindu.svg", w: 479, h: 58 },
+      logo: { src: "/press/the-hindu.svg", w: 660, h: 62 },
       headline: "A summer camp with a difference!",
       date: "28 April 2025",
       url: "https://www.thehindu.com/news/national/karnataka/a-summer-camp-with-a-difference/article69501450.ece",
     },
     {
       outlet: "The Times of India",
-      logo: { src: "/press/times-of-india.svg", w: 323, h: 23 },
+      logo: { src: "/press/toi.png", w: 153, h: 85 },
       headline: "Kids’ business fair ignites entrepreneurship skills in children",
       date: "April 2025",
       url: "https://timesofindia.indiatimes.com/city/mysuru/kids-business-fair-ignites-entrepreneurship-skills-in-children/articleshow/120704605.cms",

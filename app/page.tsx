@@ -26,10 +26,10 @@ export default function Home() {
         <Hero />
         <FactBand />
         <About />
+        <Impact />
         <Problems />
         <Days />
         <MarketDay />
-        <Impact />
         <Outcomes />
         <Statement />
         <Org />
