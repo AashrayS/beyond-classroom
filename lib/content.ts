@@ -185,6 +185,39 @@ export const marketDay = {
   ],
 };
 
+/** Results from the first fair, taken from Polygnan's event report, plus press coverage. */
+export const impact = {
+  eyebrow: "Our first fair",
+  title: "Real kids.",
+  titleAccent: "Real results.",
+  stats: [
+    { n: "34", label: "young founders" },
+    { n: "9", label: "mock companies, each with its own name and logo" },
+    { n: "450", label: "handmade products" },
+    { n: "600+", label: "visitors at the stalls" },
+    { n: "₹22.2K", label: "in real sales" },
+    { n: "100%", label: "of profits donated to an old-age home" },
+  ],
+  quote: "I’ve never seen my child this confident.",
+  quoteBy: "A parent at the fair",
+  press: [
+    {
+      outlet: "The Hindu",
+      headline: "A summer camp with a difference!",
+      date: "28 April 2025",
+      url: "https://www.thehindu.com/news/national/karnataka/a-summer-camp-with-a-difference/article69501450.ece",
+    },
+    {
+      outlet: "The Times of India",
+      headline: "Kids’ business fair ignites entrepreneurship skills in children",
+      date: "April 2025",
+      url: "https://timesofindia.indiatimes.com/city/mysuru/kids-business-fair-ignites-entrepreneurship-skills-in-children/articleshow/120704605.cms",
+    },
+  ],
+  reportCta: "Get the full report",
+  reportNote: "Join the waitlist to download the report from our first fair.",
+};
+
 /** The organisation behind the programme: Polygnan's wider work with kids. */
 export const org = {
   eyebrow: "The people behind it",
@@ -389,9 +422,11 @@ export const waitlist = {
   sub: "Join the waitlist and we will keep you posted.",
   perks: [
     "Early access, before anyone else",
+    "The report from our first fair, right after you sign up",
     "The full programme plan by email",
     "A free ‘spot a problem’ activity to try",
   ],
+  report: { href: "/report/first-fair-report.pdf", label: "Download the first fair report", size: "PDF, 2 MB" },
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
 };
 

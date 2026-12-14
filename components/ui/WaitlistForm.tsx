@@ -2,7 +2,7 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import confetti from "canvas-confetti";
-import { ArrowRight, Loader2, PartyPopper } from "lucide-react";
+import { ArrowRight, Download, Loader2, PartyPopper } from "lucide-react";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { camp, waitlist } from "@/lib/content";
@@ -47,6 +47,11 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
         <PartyPopper aria-hidden className="mx-auto size-12 text-green" />
         <p className="mt-4 font-display text-3xl font-bold">You’re on the list!</p>
         <p className="mt-3 text-lg text-ink/75">We’ll be in touch first. Keep an eye on your inbox and WhatsApp.</p>
+        <a href={waitlist.report.href} download className={`${buttonClass("sun")} mt-6`}>
+          <Download aria-hidden className="size-5" />
+          {waitlist.report.label}
+        </a>
+        <p className="mt-2 text-sm text-ink/55">{waitlist.report.size}</p>
         {camp.whatsappUrl && (
           <a href={camp.whatsappUrl} target="_blank" rel="noopener noreferrer" className={`${buttonClass("ink")} mt-6`}>
             Say hi on WhatsApp

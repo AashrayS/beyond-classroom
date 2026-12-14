@@ -8,6 +8,7 @@ import { Nav } from "@/components/sections/Nav";
 import { Outcomes } from "@/components/sections/Outcomes";
 import { Problems } from "@/components/sections/Problems";
 import { MarketDay } from "@/components/sections/MarketDay";
+import { Impact } from "@/components/sections/Impact";
 import { Org } from "@/components/sections/Org";
 import { Statement } from "@/components/sections/Statement";
 import { MobileCta } from "@/components/ui/MobileCta";
@@ -28,6 +29,7 @@ export default function Home() {
         <Problems />
         <Days />
         <MarketDay />
+        <Impact />
         <Outcomes />
         <Statement />
         <Org />
