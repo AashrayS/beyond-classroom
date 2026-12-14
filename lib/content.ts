@@ -202,29 +202,185 @@ export const org = {
 export const faq = {
   title: "Questions,",
   titleAccent: "answered.",
-  // TODO: the team will update these answers
-  items: [
+  groups: [
     {
-      q: "Who is behind Beyond Classroom?",
-      a: "Polygnan, an organisation that runs hands-on learning programmes for kids in schools and communities. Beyond Classroom grew out of Polygnan's Kids Business Fair.",
+      label: "The basics",
+      items: [
+        {
+          q: "What is Beyond Classroom?",
+          a: [
+            "Beyond Classroom is an experiential learning initiative that empowers young minds to explore entrepreneurship through real-world experiences. Students discover their interests, identify opportunities, interact with entrepreneurs, build their own ideas to take it to the market and experience what it takes to become a founder."
+          ]
+        },
+        {
+          q: "Who can participate in Beyond Classroom?",
+          a: [
+            "Our current entrepreneurship programs are open to school students. Students from all educational backgrounds and levels of exposure are welcome."
+          ]
+        },
+        {
+          q: "Is Beyond Classroom only for children who want to become entrepreneurs?",
+          a: [
+            "Not at all. Our objective is not to make every child a business owner, but to help children develop an entrepreneurial mindset, the ability to identify opportunities, take initiative, solve problems, experiment and turn ideas into action."
+          ]
+        },
+        {
+          q: "What skills will my child develop through Beyond Classroom?",
+          a: [
+            "Beyond business knowledge, students will have opportunities to develop creativity, critical thinking, problem-solving, communication, financial literacy, leadership, teamwork, decision-making, confidence, adaptability and resilience.",
+            "These are skills that remain valuable irrespective of the career they choose in the future."
+          ]
+        },
+        {
+          q: "How can I register my child?",
+          a: [
+            "Parents of students can register their interest by joining the waitlist on this page. Details about upcoming programs, schedules, locations, formats and fees will be communicated as they become available."
+          ],
+          waitlist: true
+        }
+      ]
     },
     {
-      q: "Is the money real?",
-      a: "Yes. Kids work with real money to buy materials, and sell to real customers.",
+      label: "What they build",
+      items: [
+        {
+          q: "What exactly will my child be doing during the program?",
+          a: [
+            "Students will explore the world of entrepreneurship through hands-on activities, founder interactions, customer conversations, brainstorming, DIY product development, branding, financial literacy, marketing and selling to the public.",
+            "Depending on their interests, they may build a product, develop a service, explore a digital business, begin a content creation journey or work on solving a real-world problem."
+          ]
+        },
+        {
+          q: "What kind of businesses can students build?",
+          a: [
+            "The possibilities are open-ended! Young students can create handmade products such as bookmarks, scrunchies, greeting cards, jewellery, artwork, educational charts, fridge magnets and electronic items.",
+            "They can also explore technology-based solutions, digital businesses, content creation, games, food and beverages, social enterprises, creative ventures and sustainable businesses.",
+            "We encourage students to explore ideas that genuinely excite them rather than restricting them to a predefined set of projects."
+          ]
+        },
+        {
+          q: "Will all students be working on the same project?",
+          a: [
+            "No. Every child brings a different set of interests, experiences, skills and ideas.",
+            "While students are introduced to common entrepreneurship fundamentals, what they choose to build and the complexity of their projects can vary. Our approach is flexible and adaptable to each child's learning journey."
+          ]
+        },
+        {
+          q: "Can younger students work on advanced business ideas?",
+          a: [
+            "Absolutely! We do not restrict business ideas purely based on a student's age or class.",
+            "If a student demonstrates interest in technology, digital products or solving a complex real-world problem, we are happy to explore and guide them based on their readiness, feasibility and the support available."
+          ]
+        },
+        {
+          q: "Does my child need to have a business idea before joining?",
+          a: [
+            "Not at all. Students will be guided through discovering their interests, observing problems, exploring opportunities and brainstorming ideas.",
+            "Children who already have an idea are equally welcome to develop it further."
+          ]
+        }
+      ]
     },
     {
-      q: "What if they make a loss?",
-      a: "Answer coming soon.",
+      label: "What they learn",
+      items: [
+        {
+          q: "Will students get to interact with real entrepreneurs?",
+          a: [
+            "Yes! Understanding entrepreneurship from people who have experienced it firsthand is an important part of our learning approach.",
+            "Depending on the program, students may interact with founders and business owners, interview them, ask questions and understand their day-to-day responsibilities, challenges, failures and decision-making processes."
+          ]
+        },
+        {
+          q: "Will students learn how to identify real-world problems?",
+          a: [
+            "Yes. Students are encouraged to observe their surroundings, speak to people, ask meaningful questions and understand everyday challenges.",
+            "They learn that entrepreneurship is not just about creating something to sell, but also about identifying needs and building solutions that create value for others."
+          ]
+        },
+        {
+          q: "Will my child learn about money and business finances?",
+          a: [
+            "Yes. Students will be introduced to practical financial concepts such as investment, banking, loans, interest, repayment, budgeting, expenses, pricing, revenue, profit and loss.",
+            "They will understand these concepts by applying them to their own ventures rather than learning them solely through theory."
+          ]
+        },
+        {
+          q: "Can my child explore content creation as a business?",
+          a: [
+            "Yes. Students interested in storytelling, art, education, technology or other creative areas can explore content creation and understand how creators build an audience, communicate ideas and create value through digital platforms.",
+            "Activities will be designed with age-appropriate digital safety and parental involvement wherever necessary."
+          ]
+        }
+      ]
     },
     {
-      q: "Are kids supervised throughout?",
-      a: "Answer coming soon.",
+      label: "Selling",
+      items: [
+        {
+          q: "Will students get to sell their products to real customers?",
+          a: [
+            "Yes! Programs that include our marketplace experience give students the opportunity to set up their own stalls, showcase their products or services, interact with customers and experience real-world selling.",
+            "Students learn how to communicate the value of their products, handle customer questions, manage transactions and understand customer feedback."
+          ]
+        },
+        {
+          q: "Who can visit and purchase from the students' businesses?",
+          a: [
+            "Depending on the program and venue, parents, friends, family members, neighbours, members of the local community and the wider public may be invited to explore and purchase from student-led businesses.",
+            "The objective is to give children exposure to real customers in a supervised and supportive environment."
+          ]
+        },
+        {
+          q: "What if my child's idea is not a physical product that can be sold at a stall?",
+          a: [
+            "Not every business needs to have a physical product. Students working on digital products, content creation, services or technology-based solutions can showcase their work through demonstrations, presentations, prototypes, customer testing or other suitable formats.",
+            "We adapt the final experience based on the nature of the student's venture."
+          ]
+        },
+        {
+          q: "What happens if my child does not make any sales or profit?",
+          a: [
+            "Entrepreneurship is about experimenting, learning and improving. Not making a sale or profit can be just as valuable a learning experience.",
+            "Students are encouraged to reflect on their decisions, understand customer feedback and explore what they could do differently.",
+            "Success is not measured solely by financial outcomes."
+          ]
+        }
+      ]
     },
     {
-      q: "What do kids need to bring?",
-      a: "Answer coming soon.",
-    },
-  ],
+      label: "Format & schools",
+      items: [
+        {
+          q: "How long is the Beyond Classroom program?",
+          a: [
+            "The duration varies depending on the program, its learning objectives and the participating cohort.",
+            "We may conduct short workshops, weekend programs, holiday camps or longer entrepreneurship experiences. The specific duration and schedule will be communicated for each program."
+          ]
+        },
+        {
+          q: "Are the programs conducted online or in person?",
+          a: [
+            "Beyond Classroom can be delivered through online, in-person or hybrid formats, depending on the program requirements, location and participating students.",
+            "Hands-on activities, founder interactions and marketplace experiences will be adapted accordingly."
+          ]
+        },
+        {
+          q: "Does Beyond Classroom partner with schools and institutions?",
+          a: [
+            "Yes! We welcome collaborations with schools, educational institutions, learning centres, residential communities and other organisations interested in bringing experiential entrepreneurship education to children."
+          ]
+        },
+        {
+          q: "Can the program be customised for our school or community?",
+          a: [
+            "Yes. We understand that every institution and student community has different needs.",
+            "We are happy to explore customised programs based on students' interests, existing exposure, learning objectives, available resources, duration and preferred mode of delivery."
+          ]
+        }
+      ]
+    }
+  ] as { label: string; items: { q: string; a: string[]; waitlist?: boolean }[] }[],
 };
 
 export const waitlist = {
