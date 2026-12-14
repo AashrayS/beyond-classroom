@@ -1,6 +1,7 @@
-import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
+import { ArrowUpRight, FileText } from "lucide-react";
 import { impact } from "@/lib/content";
-import { Button } from "@/components/ui/Button";
+import { buttonClass } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
 /** Proof from the first fair: real numbers from the event report, a parent's words and press coverage. */
@@ -8,7 +9,7 @@ export function Impact() {
   return (
     <section id="impact" aria-labelledby="impact-title" className="section">
       <div className="container-bc">
-        <Reveal className="mb-10 grid gap-8 md:mb-12 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+        <Reveal className="mb-8 grid gap-8 md:mb-10 lg:grid-cols-[1fr_1.15fr] lg:items-end">
           <div>
             <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{impact.eyebrow}</p>
             <h2 id="impact-title" className="display-lg">
@@ -18,20 +19,27 @@ export function Impact() {
             </h2>
           </div>
           <div>
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-ink/55">In the news</p>
-            <ul className="border-t-2 border-ink">
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.16em] text-ink">In the news</p>
+            <ul className="grid gap-3 sm:grid-cols-2">
               {impact.press.map((p) => (
-                <li key={p.url} className="border-b border-ink/20">
-                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="group flex items-start justify-between gap-4 py-3">
-                    <span>
-                      <span className="block text-sm font-bold text-ink/60">
-                        {p.outlet} · {p.date}
-                      </span>
-                      <span className="mt-0.5 block font-display text-lg font-semibold leading-snug transition-colors group-hover:text-green">
-                        {p.headline}
+                <li key={p.url}>
+                  <a
+                    href={p.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex h-full flex-col rounded-2xl border-[3px] border-ink bg-white p-5 transition-colors hover:bg-cream"
+                  >
+                    <span className="flex h-8 items-center">
+                      <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-7 w-auto max-w-full" />
+                    </span>
+                    <span className="mt-4 font-display text-[1.05rem] font-semibold leading-snug">“{p.headline}”</span>
+                    <span className="mt-auto flex items-center justify-between gap-3 pt-4 text-sm font-bold">
+                      <span className="text-ink/55">{p.date}</span>
+                      <span className="flex items-center gap-1 text-green">
+                        Read
+                        <ArrowUpRight aria-hidden className="size-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                       </span>
                     </span>
-                    <ArrowUpRight aria-hidden className="mt-1 size-5 shrink-0 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     <span className="sr-only">(opens in a new tab)</span>
                   </a>
                 </li>
@@ -66,8 +74,11 @@ export function Impact() {
             <figcaption className="mt-2 text-sm font-semibold text-ink/60">{impact.quoteBy}</figcaption>
           </figure>
           <div className="md:text-right">
-            <Button href="#waitlist">{impact.reportCta}</Button>
-            <p className="mt-2 max-w-xs text-sm text-ink/60">{impact.reportNote}</p>
+            <a href={impact.report.href} target="_blank" rel="noopener noreferrer" className={buttonClass("sun")}>
+              <FileText aria-hidden className="size-5" />
+              {impact.report.label}
+            </a>
+            <p className="mt-2 text-sm text-ink/60">{impact.report.note}</p>
           </div>
         </Reveal>
       </div>

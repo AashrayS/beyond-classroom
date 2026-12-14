@@ -187,7 +187,7 @@ export const marketDay = {
 
 /** Results from the first fair, taken from Polygnan's event report, plus press coverage. */
 export const impact = {
-  eyebrow: "Our first fair",
+  eyebrow: "Our first wave",
   title: "Real kids.",
   titleAccent: "Real results.",
   stats: [
@@ -203,19 +203,20 @@ export const impact = {
   press: [
     {
       outlet: "The Hindu",
+      logo: { src: "/press/the-hindu.svg", w: 479, h: 58 },
       headline: "A summer camp with a difference!",
       date: "28 April 2025",
       url: "https://www.thehindu.com/news/national/karnataka/a-summer-camp-with-a-difference/article69501450.ece",
     },
     {
       outlet: "The Times of India",
+      logo: { src: "/press/times-of-india.svg", w: 323, h: 23 },
       headline: "Kids’ business fair ignites entrepreneurship skills in children",
       date: "April 2025",
       url: "https://timesofindia.indiatimes.com/city/mysuru/kids-business-fair-ignites-entrepreneurship-skills-in-children/articleshow/120704605.cms",
     },
   ],
-  reportCta: "Get the full report",
-  reportNote: "Join the waitlist to download the report from our first fair.",
+  report: { href: "/report/first-fair-report.pdf", label: "View the first wave report", note: "The full story in 11 pages · PDF, 2 MB" },
 };
 
 /** The organisation behind the programme: Polygnan's wider work with kids. */
@@ -422,11 +423,11 @@ export const waitlist = {
   sub: "Join the waitlist and we will keep you posted.",
   perks: [
     "Early access, before anyone else",
-    "The report from our first fair, right after you sign up",
+    "The first wave report, right after you sign up",
     "The full programme plan by email",
     "A free ‘spot a problem’ activity to try",
   ],
-  report: { href: "/report/first-fair-report.pdf", label: "Download the first fair report", size: "PDF, 2 MB" },
+  report: { href: "/report/first-fair-report.pdf", label: "Download the first wave report", size: "PDF, 2 MB" },
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
 };
 
