@@ -165,9 +165,12 @@ export const marketDay = {
   titleAccent: "in pictures.",
   sub: "Kids made their own products, ran their own stalls and sold to real customers at Polygnan's Kids Business Fair.",
   photos: [
+    { src: "/images/fair-diyas.jpg", alt: "Kids at their stall at Polygnan's Kids Business Fair", w: 1600, h: 900 },
     { src: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer at Polygnan's Kids Business Fair", w: 1194, h: 819 },
-    { src: "/images/report-stall-browse.jpg", alt: "Visitors browsing handmade products at a stall at the Kids Business Fair", w: 1473, h: 1220 },
+    { src: "/images/fair-cards.jpg", alt: "Kids at their stall at Polygnan's Kids Business Fair", w: 1600, h: 900 },
     { src: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", w: 1590, h: 1063 },
+    { src: "/images/report-stall-browse.jpg", alt: "Visitors browsing handmade products at a stall at the Kids Business Fair", w: 1473, h: 1220 },
+    { src: "/images/fair-parent.jpg", alt: "Visitors at Polygnan's Kids Business Fair", w: 1400, h: 1072 },
     { src: "/images/report-resin.jpg", alt: "Resin art pieces made by the kids", w: 1337, h: 1033 },
     { src: "/images/report-workshop-table.jpg", alt: "Kids planning their business around a table with a Polygnan mentor", w: 1125, h: 1316 },
   ],
