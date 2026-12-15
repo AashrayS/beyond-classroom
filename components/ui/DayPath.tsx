@@ -89,7 +89,7 @@ export function DayPath() {
         initial={reduce ? false : "hidden"}
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="grid gap-3 [perspective:1400px] sm:gap-4 lg:grid-cols-5"
+        className="grid gap-10 [perspective:1400px] sm:gap-12 lg:grid-cols-5 lg:gap-8 xl:gap-10"
       >
         {days.items.map((d, i) => {
           const last = i === days.items.length - 1;
@@ -98,17 +98,17 @@ export function DayPath() {
               key={d.step}
               data-day={i}
               variants={card}
-              className={`group relative rounded-[1.5rem] ${last ? "bg-sun text-ink" : "bg-cream"}`}
+              className="group relative"
             >
-              <div className="flex h-full flex-col p-6 lg:p-6 xl:p-7">
+              <div className="flex h-full flex-col">
                 <div className="flex items-center gap-4 lg:block">
-                  <span className="font-display text-5xl font-bold leading-none lg:text-7xl">
+                  <span className={`font-display text-5xl font-bold leading-none lg:text-7xl ${last ? "rounded-xl bg-sun px-3 py-1 text-ink" : "text-green"}`}>
                     {d.step}
                   </span>
                   <h3 className="text-2xl font-semibold lg:mt-6">{d.title}</h3>
                 </div>
                 <p
-                  className={`mt-3 text-[0.98rem] leading-relaxed ${last ? "text-ink/80" : "text-ink/75"}`}
+                  className={`mt-3 text-[0.98rem] leading-relaxed text-ink/70`}
                 >
                   {d.body}
                 </p>

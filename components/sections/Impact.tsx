@@ -85,7 +85,7 @@ export function Impact() {
                     href={p.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex h-full flex-col rounded-2xl bg-cream p-6 transition-colors hover:bg-sage/25 md:p-7"
+                    className="group flex h-full flex-col"
                   >
                     <span className="flex h-8 items-center">
                       <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-8 w-auto max-w-full" />
