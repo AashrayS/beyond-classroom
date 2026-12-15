@@ -4,8 +4,8 @@ import { BackToTop } from "@/components/ui/BackToTop";
 
 const campLinks = [
   { label: "Join the waitlist", href: "#waitlist" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Questions", href: "#faq" },
+  { label: "First wave report", href: "/report/first-fair-report.pdf" },
+  { label: "Privacy note", href: "/privacy" },
 ];
 
 const linkClass = "font-semibold text-ink/80 transition-colors hover:text-green";
@@ -64,7 +64,7 @@ export function Footer() {
               </a>
             </p>
           </div>
-          <ul className="flex flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase tracking-[0.18em] text-ink/55">
+          <ul className="hidden flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase md:flex tracking-[0.18em] text-ink/55">
             {nav.map((n) => (
               <li key={n.href}>
                 <a href={n.href} className="transition-colors hover:text-green">

@@ -19,10 +19,10 @@ function PhotoCard({ src, alt, className, sizes }: { src: string; alt: string; c
 export function Hero() {
   const words = [...hero.ribbon, ...hero.ribbon];
   return (
-    <section id="top" className="relative h-svh min-h-[600px] overflow-x-clip pb-4 pt-20 sm:pb-6">
-      <div className="container-bc h-full">
+    <section id="top" className="relative min-h-svh overflow-x-clip pb-4 pt-20 sm:pb-6 md:h-svh md:min-h-[600px]">
+      <div className="container-bc md:h-full">
         <div
-          className="relative flex h-full flex-col items-center justify-center rounded-[2rem] border-[3px] border-ink px-5 pb-28 pt-8 text-center sm:rounded-[2.5rem] md:pb-32"
+          className="relative flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center overflow-x-clip rounded-[2rem] border-[3px] border-ink px-5 pb-8 pt-8 text-center sm:rounded-[2.5rem] md:h-full md:min-h-0 md:overflow-x-visible md:pb-32"
           style={{
             backgroundImage:
               "linear-gradient(rgb(143 188 148 / 0.28) 1px, transparent 1px), linear-gradient(90deg, rgb(143 188 148 / 0.28) 1px, transparent 1px)",
@@ -80,7 +80,7 @@ export function Hero() {
           </Reveal>
 
           {/* Outcome ribbon crossing the panel */}
-          <div aria-hidden className="absolute -inset-x-8 bottom-8 z-10 -rotate-2 overflow-hidden border-y-[3px] border-ink bg-green py-3 sm:bottom-10 md:-inset-x-16">
+          <div aria-hidden className="relative z-10 -mx-10 mt-10 w-[calc(100%+5rem)] -rotate-2 overflow-hidden border-y-[3px] border-ink bg-green py-3 md:absolute md:-inset-x-16 md:bottom-10 md:mx-0 md:mt-0 md:w-auto">
             <div className="marquee flex w-max">
               {words.map((w, i) => (
                 <span key={i} className="flex items-center gap-6 pr-6 font-display text-base font-bold uppercase tracking-[0.08em] text-white sm:text-lg">

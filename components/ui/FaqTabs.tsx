@@ -29,7 +29,7 @@ export function FaqTabs({ heading }: { heading: ReactNode }) {
           role="tablist"
           aria-label="Question topics"
           onKeyDown={onKey}
-          className="flex flex-wrap gap-2 lg:max-w-[44rem] lg:justify-end"
+          className="-mx-[clamp(1.25rem,4vw,3rem)] flex snap-x gap-2 overflow-x-auto px-[clamp(1.25rem,4vw,3rem)] pb-1 [scrollbar-width:none] lg:mx-0 lg:max-w-[44rem] lg:flex-wrap lg:justify-end lg:overflow-visible lg:px-0 [&::-webkit-scrollbar]:hidden"
         >
           {faq.groups.map((g, i) => {
             const on = i === active;
@@ -46,7 +46,7 @@ export function FaqTabs({ heading }: { heading: ReactNode }) {
                 aria-controls={`faq-panel-${i}`}
                 tabIndex={on ? 0 : -1}
                 onClick={() => setActive(i)}
-                className={`relative rounded-full px-4 py-2 text-sm font-bold transition-colors sm:text-[0.95rem] ${
+                className={`relative shrink-0 snap-start whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-bold transition-colors sm:text-[0.95rem] ${
                   on
                     ? "text-white"
                     : "bg-ink/[0.06] text-ink/75 hover:bg-ink/[0.12]"

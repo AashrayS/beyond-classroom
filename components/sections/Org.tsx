@@ -11,9 +11,9 @@ export function Org() {
     <section id="polygnan" aria-labelledby="org-title" className="section">
       <div className="container-bc">
         <SectionTitle id="org-title" eyebrow={org.eyebrow} title={org.title} accent={org.titleAccent} sub={org.body} />
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.7fr_1fr_1fr] lg:items-center">
+        <div className="grid grid-cols-2 gap-5 sm:gap-8 lg:grid-cols-[1.7fr_1fr_1fr] lg:items-center">
           {org.photos.map((p, i) => (
-            <Reveal key={p.src} delay={i * 0.1} className={i === 0 ? "sm:col-span-2 lg:col-span-1" : ""}>
+            <Reveal key={p.src} delay={i * 0.1} className={i === 0 ? "col-span-2 lg:col-span-1" : ""}>
               <MorphPhoto
                 {...p}
                 aspect={i === 0 ? "aspect-[16/10]" : "aspect-square"}

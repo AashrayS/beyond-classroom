@@ -18,7 +18,7 @@ export function Problems() {
                 } ${i % 2 === 1 ? "md:border-l-[3px]" : ""}`}
               >
                 <div className="flex items-start justify-between gap-6">
-                  <span className="font-display text-5xl font-bold leading-none">{i + 1}</span>
+                  <span className="font-display text-4xl font-bold leading-none md:text-5xl">{i + 1}</span>
                   <span className="text-xs font-bold uppercase tracking-[0.16em] text-ink/50">
                     The problem
                   </span>
