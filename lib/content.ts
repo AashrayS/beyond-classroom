@@ -21,7 +21,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "Beyond Classroom · Business & Entrepreneurship",
+  eyebrow: "Beyond Classroom by Polygnan",
   titleTop: "Learn by",
   titleEnd: "doing.",
   sub: "A hands-on programme where kids spot real problems, create, pitch and test ideas with real people, and grow the confidence school can't teach.",
@@ -44,11 +44,11 @@ export const fact = {
 };
 
 export const about = {
-  eyebrow: "About the track",
+  eyebrow: "About Beyond Classroom",
   title: "Where learning",
   titleAccent: "meets doing.",
   body: [
-    "Business & Entrepreneurship is a Beyond Classroom track by Polygnan, where kids learn by doing real things, with real people and real stakes.",
+    "Beyond Classroom is a hands-on programme by Polygnan, where kids learn by doing real things, with real people and real stakes.",
     "They spot a problem, brainstorm with AI, design and make something, and test it in the real world. Taking it to real customers is one part of the journey.",
   ],
   image: "/images/report-group.jpg",
@@ -189,8 +189,10 @@ export const impact = {
     { n: "₹22.2K", label: "in real sales" },
     { n: "100%", label: "of profits donated to an old-age home" },
   ],
-  quote: "I’ve never seen my child this confident.",
-  quoteBy: "A parent at the fair",
+  quote: "More than just business, the camp instilled confidence, communication skills, and financial awareness.",
+  quoteBy: "The Times of India, April 2025",
+  quoteHref:
+    "https://timesofindia.indiatimes.com/city/mysuru/kids-business-fair-ignites-entrepreneurship-skills-in-children/articleshow/120704605.cms",
   press: [
     {
       outlet: "The Hindu",

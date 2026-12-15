@@ -67,11 +67,15 @@ export function Impact() {
         </Reveal>
 
         <Reveal delay={0.2} className="mt-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <figure>
-            <blockquote className="font-display text-[clamp(1.4rem,2.4vw,2rem)] font-semibold leading-tight">
+          <figure className="max-w-3xl">
+            <blockquote className="font-display text-[clamp(1.15rem,1.7vw,1.5rem)] font-semibold leading-snug">
               “{impact.quote.replace(/[“”]/g, "")}”
             </blockquote>
-            <figcaption className="mt-2 text-sm font-semibold text-ink/60">{impact.quoteBy}</figcaption>
+            <figcaption className="mt-3 text-sm font-semibold text-ink/60">
+              <a href={impact.quoteHref} target="_blank" rel="noopener noreferrer" className="underline decoration-sun decoration-2 underline-offset-4 hover:text-green">
+                {impact.quoteBy} ↗
+              </a>
+            </figcaption>
           </figure>
           <div className="md:text-right">
             <a href={impact.report.href} target="_blank" rel="noopener noreferrer" className={buttonClass("sun")}>
