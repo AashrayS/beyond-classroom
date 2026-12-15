@@ -9,7 +9,7 @@ export function Impact() {
   return (
     <section id="impact" aria-labelledby="impact-title" className="section">
       <div className="container-bc">
-        <Reveal className="mb-10 grid gap-8 md:mb-14 lg:grid-cols-[1fr_1.15fr] lg:items-end">
+        <Reveal className="mb-12 grid gap-8 md:mb-16 lg:mb-20 lg:grid-cols-[1fr_1.15fr] lg:items-end">
           <div>
             <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{impact.eyebrow}</p>
             <h2 id="impact-title" className="display-lg">
@@ -62,7 +62,7 @@ export function Impact() {
           </dl>
         </Reveal>
 
-        <Reveal delay={0.2} className="mt-10 flex md:mt-14 flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <Reveal delay={0.2} className="mt-12 flex md:mt-16 flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <figure className="max-w-3xl">
             <blockquote className="font-display text-[clamp(1.15rem,1.7vw,1.5rem)] font-semibold leading-snug">
               “{impact.quote.replace(/[“”]/g, "")}”

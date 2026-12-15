@@ -15,7 +15,7 @@ export function SectionTitle({
   eyebrow?: string;
 }) {
   return (
-    <Reveal className="mb-12 grid gap-6 md:mb-16 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+    <Reveal className="mb-12 grid gap-6 md:mb-16 lg:mb-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
       <div>
         {eyebrow && (
           <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{eyebrow}</p>

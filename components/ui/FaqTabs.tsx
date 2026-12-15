@@ -23,7 +23,7 @@ export function FaqTabs({ heading }: { heading: ReactNode }) {
 
   return (
     <div>
-      <div className="mb-8 grid gap-6 md:mb-10 lg:grid-cols-[1fr_auto] lg:items-end">
+      <div className="mb-10 grid gap-6 md:mb-14 lg:grid-cols-[1fr_auto] lg:items-end">
         {heading}
         <div
           role="tablist"

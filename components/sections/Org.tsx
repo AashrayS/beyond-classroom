@@ -25,7 +25,7 @@ export function Org() {
           ))}
         </div>
         <Reveal>
-          <p className="mx-auto mt-9 max-w-3xl text-center font-display text-[clamp(1.4rem,2.6vw,2rem)] font-semibold leading-tight">
+          <p className="mx-auto mt-14 max-w-3xl md:mt-20 text-center font-display text-[clamp(1.4rem,2.6vw,2rem)] font-semibold leading-tight">
             “{org.tagline.replace(/\.$/, "")}<span className="text-green">.</span>”
           </p>
           <p className="mt-3 text-center text-sm font-bold uppercase tracking-[0.18em] text-ink/55">Polygnan’s mission</p>

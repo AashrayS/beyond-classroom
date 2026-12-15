@@ -4,7 +4,6 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion, type PanInfo } from "motion/react";
 import { useCallback, useState, type KeyboardEvent } from "react";
 import { outcomes } from "@/lib/content";
-import { Rings } from "@/components/ui/Doodles";
 
 const look = {
   sage: { card: "bg-sage text-ink", soft: "bg-white/55" },
@@ -50,7 +49,6 @@ export function SkillDeck() {
       onKeyDown={onKey}
       className="relative rounded-3xl focus-visible:outline-offset-8"
     >
-      <Rings className="pointer-events-none absolute left-1/2 top-[45%] w-[58rem] max-w-none -translate-x-1/2 -translate-y-1/2 text-ink/15" />
 
       {/* Deck */}
       <motion.div

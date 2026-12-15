@@ -29,14 +29,6 @@ export function About() {
               {p}
             </p>
           ))}
-          <dl className="mt-10 border-t border-ink/20">
-            {about.facts.map((f) => (
-              <div key={f.k} className="grid grid-cols-[7rem_1fr] border-b border-ink/20 py-4">
-                <dt className="text-sm font-semibold text-ink/60">{f.k}</dt>
-                <dd className="font-display text-lg font-semibold">{f.v}</dd>
-              </div>
-            ))}
-          </dl>
         </Reveal>
       </div>
     </section>
