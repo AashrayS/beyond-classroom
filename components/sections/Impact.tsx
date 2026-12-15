@@ -9,7 +9,7 @@ export function Impact() {
   return (
     <section id="impact" aria-labelledby="impact-title" className="section">
       <div className="container-bc">
-        <Reveal className="mb-8 grid gap-8 md:mb-10 lg:grid-cols-[1fr_1.15fr] lg:items-end">
+        <Reveal className="mb-10 grid gap-8 md:mb-14 lg:grid-cols-[1fr_1.15fr] lg:items-end">
           <div>
             <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{impact.eyebrow}</p>
             <h2 id="impact-title" className="display-lg">
@@ -49,24 +49,20 @@ export function Impact() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <dl className="chalk grid grid-cols-2 md:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-[3px] border-[3px] border-ink bg-ink md:grid-cols-3 lg:grid-cols-6">
             {impact.stats.map((s, i) => (
               <div
                 key={s.n}
-                className={`flex flex-col-reverse justify-end gap-2 p-5 sm:p-7 ${i % 2 === 1 ? "border-l-[3px] border-ink" : ""} ${
-                  i >= 2 ? "border-t-[3px] border-ink" : ""
-                } md:border-l-0 md:border-t-0 ${i % 3 !== 0 ? "md:border-l-[3px]" : ""} ${i >= 3 ? "md:border-t-[3px]" : ""} ${
-                  i === 4 ? "bg-sun" : ""
-                }`}
+                className={`flex flex-col-reverse justify-end gap-3 p-5 sm:p-7 lg:px-6 lg:py-8 ${i === 4 ? "bg-sun" : "bg-white"}`}
               >
                 <dt className="text-[0.95rem] font-semibold leading-snug text-ink/75">{s.label}</dt>
-                <dd className="font-display text-[clamp(2.4rem,4.6vw,3.6rem)] font-extrabold leading-none tracking-[-0.03em]">{s.n}</dd>
+                <dd className="font-display text-[clamp(2.4rem,3.4vw,3rem)] font-extrabold leading-none tracking-[-0.03em]">{s.n}</dd>
               </div>
             ))}
           </dl>
         </Reveal>
 
-        <Reveal delay={0.2} className="mt-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <Reveal delay={0.2} className="mt-10 flex md:mt-14 flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <figure className="max-w-3xl">
             <blockquote className="font-display text-[clamp(1.15rem,1.7vw,1.5rem)] font-semibold leading-snug">
               “{impact.quote.replace(/[“”]/g, "")}”

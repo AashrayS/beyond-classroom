@@ -183,7 +183,7 @@ export const impact = {
   titleAccent: "Real results.",
   stats: [
     { n: "34", label: "young founders" },
-    { n: "9", label: "mock companies, each with its own name and logo" },
+    { n: "9", label: "mock companies, each with its own logo" },
     { n: "450", label: "handmade products" },
     { n: "600+", label: "visitors at the stalls" },
     { n: "₹22.2K", label: "in real sales" },

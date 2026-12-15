@@ -64,15 +64,6 @@ export function Footer() {
               </a>
             </p>
           </div>
-          <ul className="hidden flex-wrap gap-x-8 gap-y-2 text-xs font-bold uppercase md:flex tracking-[0.18em] text-ink/55">
-            {nav.map((n) => (
-              <li key={n.href}>
-                <a href={n.href} className="transition-colors hover:text-green">
-                  {n.label}
-                </a>
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
       <BackToTop />
