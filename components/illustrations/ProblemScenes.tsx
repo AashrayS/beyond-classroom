@@ -2,6 +2,7 @@
 
 import { useId, type ReactNode } from "react";
 import { motion, useTransform, type MotionValue } from "motion/react";
+import { useAttr } from "./useAttr";
 import { C, Kid, Grownup, Note, SKIN } from "./parts";
 
 const KID = { skin: SKIN[1], shirt: C.green, pants: C.teal } as const;
@@ -9,24 +10,49 @@ const KID = { skin: SKIN[1], shirt: C.green, pants: C.teal } as const;
 /** Before (school mode, greyed out and still) fades into After (colour, moving) as p goes 0 → 1. */
 function Scene({ p, before, after, label }: { p: MotionValue<number>; before: ReactNode; after: ReactNode; label: string }) {
   const id = useId().replace(/:/g, "");
-  const beforeOpacity = useTransform(p, [0.15, 0.65], [1, 0]);
-  const afterOpacity = useTransform(p, [0.15, 0.65], [0, 1]);
+  // a page-turn wipe from left to right: mid-way the frame reads as a split before | after
+  const w = useTransform(p, [0.15, 0.7], [0, 400]);
+  const edgeX = useTransform(w, (v) => `translate(${v} 0)`);
+  const edgeRef = useAttr<SVGGElement>(edgeX);
+  const edgeOpacity = useTransform(p, [0.13, 0.17, 0.66, 0.7], [0, 1, 1, 0]);
   return (
     <svg viewBox="0 0 400 300" role="img" aria-label={label} className="block h-auto w-full">
       <defs>
         <filter id={`g${id}`}>
-          <feColorMatrix type="saturate" values="0" />
+          <feColorMatrix type="saturate" values="0.08" />
         </filter>
+        <clipPath id={`w${id}`}>
+          <motion.rect x={0} y={0} height={300} width={w} />
+        </clipPath>
       </defs>
-      <motion.g style={{ opacity: afterOpacity }}>{after}</motion.g>
-      <motion.g style={{ opacity: beforeOpacity }} filter={`url(#g${id})`}>
-        {before}
+      <g filter={`url(#g${id})`}>{before}</g>
+      <g clipPath={`url(#w${id})`}>{after}</g>
+      <motion.g ref={edgeRef} transform={edgeX.get()} style={{ opacity: edgeOpacity }}>
+        <rect x={-4} y={-4} width={8} height={308} fill={C.sun} stroke={C.ink} strokeWidth={3} />
       </motion.g>
     </svg>
   );
 }
 
 const Ink = { stroke: C.ink, strokeWidth: 3, strokeLinejoin: "round" as const };
+
+/** Soft sun light behind the scene's hero; it comes up as the "after" settles. */
+function Glow({ p, cx, cy, r = 90 }: { p: MotionValue<number>; cx: number; cy: number; r?: number }) {
+  const id = useId().replace(/:/g, "");
+  const o = useTransform(p, [0.55, 0.9], [0, 1]);
+  return (
+    <>
+      <defs>
+        <radialGradient id={`l${id}`}>
+          <stop offset="0%" stopColor={C.sun} stopOpacity={0.75} />
+          <stop offset="55%" stopColor={C.sun} stopOpacity={0.28} />
+          <stop offset="100%" stopColor={C.sun} stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <motion.circle cx={cx} cy={cy} r={r} fill={`url(#l${id})`} style={{ opacity: o }} />
+    </>
+  );
+}
 
 function Outdoors() {
   return (
@@ -65,7 +91,8 @@ export function SceneProblems({ p }: { p: MotionValue<number> }) {
           <Kid x={290} y={262} {...KID} pose="forward" mood="flat" />
           <rect x={220} y={196} width={150} height={12} rx={3} fill={C.orange} {...Ink} />
           <rect x={232} y={208} width={126} height={44} fill={C.orange} {...Ink} />
-          <rect x={268} y={186} width={40} height={10} fill="#fff" {...Ink} />
+          <rect x={262} y={186} width={52} height={10} fill="#fff" {...Ink} />
+          <path className="ill-scribble" d="M270 184 l8 -14" stroke={C.ink} strokeWidth={4} strokeLinecap="round" />
         </>
       }
       after={
@@ -84,11 +111,12 @@ export function SceneProblems({ p }: { p: MotionValue<number> }) {
             <ellipse className="ill-drip" style={{ animationDelay: "0.7s" }} rx={4} ry={6} fill="#5fb7d4" stroke={C.ink} strokeWidth={2} />
           </g>
           <ellipse cx={158} cy={248} rx={22} ry={5} fill="#5fb7d4" {...Ink} />
-          {/* kid with magnifier */}
-          <g className="ill-bob">
-            <Kid x={256} y={252} {...KID} pose="point" flip look={-4} mood="wow" />
-            <circle cx={204} cy={160} r={15} fill="#dff1f6" fillOpacity={0.7} {...Ink} />
-            <path d="M214 170 L222 178" stroke={C.ink} strokeWidth={6} strokeLinecap="round" />
+          {/* kid with magnifier, scanning the leak */}
+          <Glow p={p} cx={200} cy={170} r={100} />
+          <Kid x={256} y={252} {...KID} pose="point" flip look={-4} mood="wow" />
+          <g className="ill-scan" style={{ transformOrigin: "238px 176px" }}>
+            <path d="M212 166 L232 174" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
+            <circle cx={198} cy={160} r={16} fill="#dff1f6" fillOpacity={0.75} {...Ink} />
           </g>
         </>
       }
@@ -129,6 +157,7 @@ export function SceneMaking({ p }: { p: MotionValue<number> }) {
       after={
         <>
           <Room />
+          <Glow p={p} cx={196} cy={170} r={110} />
           <Kid x={200} y={262} {...KID} pose="forward" mood="smile" />
           {/* table */}
           <rect x={70} y={198} width={260} height={12} rx={3} fill="#c98f63" {...Ink} />
@@ -137,19 +166,24 @@ export function SceneMaking({ p }: { p: MotionValue<number> }) {
           <path d="M150 198 L162 164 L206 164 L194 198 Z" fill={C.sun} {...Ink} />
           <path d="M172 178 l6 6 l10 -12" fill="none" stroke={C.orange} strokeWidth={4} strokeLinecap="round" />
           {/* scissors */}
-          <g transform="translate(248 190) rotate(-20)">
-            <circle cx={-10} cy={0} r={5} fill="none" stroke={C.orange} strokeWidth={3} />
-            <circle cx={-10} cy={12} r={5} fill="none" stroke={C.orange} strokeWidth={3} />
-            <path d="M-6 2 L18 8 M-6 10 L18 4" stroke={C.ink} strokeWidth={3} strokeLinecap="round" />
+          <g transform="translate(236 178)">
+            <g className="ill-snip-a" style={{ transformOrigin: "0px 6px" }}>
+              <circle cx={-12} cy={0} r={5.5} fill="none" stroke={C.orange} strokeWidth={3} />
+              <path d="M-7 2 L26 6" stroke={C.ink} strokeWidth={3.5} strokeLinecap="round" />
+            </g>
+            <g className="ill-snip-b" style={{ transformOrigin: "0px 6px" }}>
+              <circle cx={-12} cy={12} r={5.5} fill="none" stroke={C.orange} strokeWidth={3} />
+              <path d="M-7 10 L26 6" stroke={C.ink} strokeWidth={3.5} strokeLinecap="round" />
+            </g>
           </g>
           {/* candle */}
           <rect x={98} y={160} width={26} height={38} rx={4} fill="#fff" {...Ink} />
           <path d="M111 160 V150" stroke={C.ink} strokeWidth={2.5} />
           <path className="ill-glow" d="M111 132 C120 142 118 152 111 152 C104 152 102 142 111 132 Z" fill={C.orange} {...Ink} strokeWidth={2.5} />
           {/* paper scraps */}
-          <rect className="ill-bob" x={276} y={120} width={16} height={12} rx={2} fill={C.sage} {...Ink} strokeWidth={2} transform="rotate(14 284 126)" />
-          <rect className="ill-bob" style={{ animationDelay: "0.6s" }} x={300} y={150} width={12} height={10} rx={2} fill={C.sun} {...Ink} strokeWidth={2} />
-          <rect className="ill-bob" style={{ animationDelay: "1.1s" }} x={70} y={110} width={14} height={11} rx={2} fill={C.orange} {...Ink} strokeWidth={2} />
+          {/* offcuts falling from the scissors */}
+          <rect className="ill-fall" x={262} y={186} width={10} height={8} rx={1.5} fill={C.sage} {...Ink} strokeWidth={2} />
+          <rect className="ill-fall" style={{ animationDelay: "1s" }} x={258} y={188} width={8} height={7} rx={1.5} fill={C.sun} {...Ink} strokeWidth={2} />
         </>
       }
     />
@@ -179,6 +213,7 @@ export function SceneMoney({ p }: { p: MotionValue<number> }) {
       after={
         <>
           <Outdoors />
+          <Glow p={p} cx={160} cy={175} r={110} />
           <Kid x={186} y={262} {...KID} pose="point" mood="smile" />
           <Grownup x={318} y={252} shirt={C.orange} pants={C.ink} skin={SKIN[2]} hair="bun" flip pose="point" mood="smile" />
           {/* table */}
@@ -188,8 +223,8 @@ export function SceneMoney({ p }: { p: MotionValue<number> }) {
           <rect x={82} y={168} width={70} height={28} rx={4} fill={C.teal} {...Ink} />
           <path d="M82 168 L92 150 H162 L152 168" fill={C.green} {...Ink} />
           <Note x={110} y={164} r={-8} />
-          <g className="ill-float">
-            <Note x={128} y={150} r={10} fill={C.sage} />
+          <g className="ill-drop">
+            <Note x={128} y={150} r={4} fill={C.sage} />
           </g>
           {/* change handed over */}
           <Note x={244} y={166} r={-6} fill={C.sun} />
@@ -211,9 +246,8 @@ export function SceneAI({ p }: { p: MotionValue<number> }) {
         <>
           <Room />
           {/* robot writing */}
-          <g className="ill-bob">
-            <Robot x={110} y={196} />
-          </g>
+          <Robot x={110} y={196} />
+          <path className="ill-scribble" d="M160 184 l8 -16" stroke={C.ink} strokeWidth={4} strokeLinecap="round" />
           <Kid x={270} y={290} {...KID} pose="hold" mood="sleep" />
           <rect x={60} y={196} width={290} height={12} rx={3} fill={C.orange} {...Ink} />
           <rect x={72} y={208} width={266} height={44} fill={C.orange} {...Ink} />
@@ -247,12 +281,13 @@ export function SceneAI({ p }: { p: MotionValue<number> }) {
             strokeLinejoin="round"
             style={{ pathLength: tick }}
           />
+          <Glow p={p} cx={170} cy={150} r={120} />
           <Kid x={128} y={262} {...KID} pose="raise" mood="smile" />
           {/* robot with idea bubble */}
-          <g className="ill-bob">
+          <g>
             <Robot x={60} y={250} />
             <path d="M52 152 h46 a10 10 0 0 1 10 10 v20 a10 10 0 0 1 -10 10 h-30 l-10 10 v-10 h-6 a10 10 0 0 1 -10 -10 v-20 a10 10 0 0 1 10 -10 z" fill="#fff" {...Ink} strokeWidth={2.5} />
-            <circle cx={75} cy={168} r={8} fill={C.sun} stroke={C.ink} strokeWidth={2} />
+            <circle className="ill-glow" cx={75} cy={168} r={8} fill={C.sun} stroke={C.ink} strokeWidth={2} />
             <rect x={71} y={176} width={8} height={6} fill={C.ink} />
           </g>
         </>

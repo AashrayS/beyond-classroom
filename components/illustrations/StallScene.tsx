@@ -1,7 +1,8 @@
 "use client";
 
-import type { ReactNode } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { useEffect, useId, type ReactNode } from "react";
+import { motion, useReducedMotion, useSpring, useTransform } from "motion/react";
+import { useAttr } from "./useAttr";
 import { C, Kid, Grownup, Note, SKIN } from "./parts";
 
 const Ink = { stroke: C.ink, strokeWidth: 3, strokeLinejoin: "round" as const };
@@ -19,9 +20,15 @@ function Show({ on, children, animate, dy = 16, delay = 0 }: { on: boolean; chil
   return (
     <motion.g
       initial={false}
-      animate={{ opacity: on ? 1 : 0, y: on ? 0 : dy }}
-      transition={animate ? { type: "spring", stiffness: 160, damping: 18, delay: on ? delay : 0 } : { duration: 0 }}
-      style={{ pointerEvents: "none" }}
+      animate={{ opacity: on ? 1 : 0, y: on ? 0 : dy, scale: on ? 1 : 0.82 }}
+      transition={
+        animate
+          ? on
+            ? { type: "spring", stiffness: 260, damping: 13, delay, opacity: { duration: 0.2, delay } }
+            : { duration: 0.25, ease: "easeIn" }
+          : { duration: 0 }
+      }
+      style={{ pointerEvents: "none", transformBox: "fill-box", transformOrigin: "50% 100%" }}
     >
       {children}
     </motion.g>
@@ -49,18 +56,57 @@ function Tag({ x, y }: { x: number; y: number }) {
   );
 }
 
+/** Where the camera looks at each step: [focus x, focus y, zoom]. Close on the kid first, then pull back to the whole stall. */
+const CAM: [number, number, number][] = [
+  [285, 232, 1.34],
+  [290, 236, 1.12],
+  [262, 262, 1.3],
+  [272, 204, 1.0],
+  [260, 200, 1.0],
+];
+
+function useCamera(step: number, a: boolean) {
+  const [x0, y0, s0] = CAM[step];
+  const spring = { stiffness: 55, damping: 17, mass: 1 };
+  const cx = useSpring(x0, spring);
+  const cy = useSpring(y0, spring);
+  const cs = useSpring(s0, spring);
+  useEffect(() => {
+    const [x, y, z] = CAM[step];
+    if (a) {
+      cx.set(x); cy.set(y); cs.set(z);
+    } else {
+      cx.jump(x); cy.jump(y); cs.jump(z);
+    }
+  }, [step, a, cx, cy, cs]);
+  return useTransform([cx, cy, cs], ([x, y, z]) => `translate(260 200) scale(${z}) translate(${-(x as number)} ${-(y as number)})`);
+}
+
 export function StallScene({ step, animate = true }: { step: number; animate?: boolean }) {
   const reduce = useReducedMotion();
   const a = animate && !reduce;
+  const cam = useCamera(step, a);
+  const camRef = useAttr<SVGGElement>(cam);
+  const gid = `stall-glow-${useId().replace(/:/g, "")}`;
   const kidX = step === 1 ? 190 : 260;
 
   return (
     <svg viewBox="0 0 520 400" role="img" aria-label={LABELS[step]} className="block h-auto w-full">
-      {/* sky + ground */}
+      {/* sky stays put; everything else sits in the camera group */}
       <rect width={520} height={400} fill="#fdf8ea" />
       <circle cx={462} cy={62} r={26} fill={C.sun} {...Ink} />
-      <rect y={340} width={520} height={60} fill={C.sage} />
-      <path d="M0 340 H520" {...Ink} />
+      <g ref={camRef} transform={cam.get()}>
+      <rect x={-300} y={340} width={1120} height={200} fill={C.sage} />
+      <path d="M-300 340 H820" {...Ink} />
+      {/* the hero's light */}
+      <defs>
+        <radialGradient id={gid}>
+          <stop offset="0%" stopColor={C.sun} stopOpacity={0.7} />
+          <stop offset="55%" stopColor={C.sun} stopOpacity={0.25} />
+          <stop offset="100%" stopColor={C.sun} stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <motion.circle initial={false} animate={{ cx: kidX }} transition={a ? { type: "spring", stiffness: 90, damping: 16 } : { duration: 0 }} cy={230} r={120} fill={`url(#${gid})`} />
 
       {/* 4 · awning, sign, poster (behind the kid) */}
       <Show on={step >= 3} animate={a} dy={-30}>
@@ -155,6 +201,7 @@ export function StallScene({ step, animate = true }: { step: number; animate?: b
           </text>
         </g>
       </Show>
+      </g>
     </svg>
   );
 }

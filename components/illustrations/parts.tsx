@@ -70,6 +70,7 @@ export function Kid({
   };
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <ellipse cx={0} cy={1} rx={28} ry={5} fill="#0d262c" opacity={0.12} />
       {/* legs */}
       <rect x={-14} y={-42} width={11} height={42} rx={5} fill={pants} stroke={stroke} strokeWidth={3} />
       <rect x={3} y={-42} width={11} height={42} rx={5} fill={pants} stroke={stroke} strokeWidth={3} />
