@@ -31,18 +31,18 @@ export function Hero() {
           }}
         >
           {/* Real photos: a pair above the text on phones, breaking out of the sides on desktop */}
-          <div className="mb-6 flex justify-center gap-3 md:mb-0">
+          <div className="mb-6 flex justify-center gap-3 md:mb-8 lg:mb-0">
             <PhotoCard
               src={hero.sideImage}
               alt={hero.sideImageAlt}
               sizes="(min-width: 768px) 14rem, 8rem"
-              className="relative aspect-[4/5] w-32 -rotate-6 md:absolute md:-left-6 md:top-[10%] md:w-[clamp(10rem,14.5vw,14rem)] lg:-left-10 [&_img]:object-[12%_50%]"
+              className="relative aspect-[4/5] w-32 -rotate-6 md:w-40 lg:absolute lg:-left-10 lg:top-[10%] lg:w-[clamp(10rem,14.5vw,14rem)] [&_img]:object-[12%_50%]"
             />
             <PhotoCard
               src={hero.image}
               alt={hero.imageAlt}
               sizes="(min-width: 768px) 14rem, 8rem"
-              className="relative aspect-[4/5] w-32 rotate-6 md:absolute md:-right-6 md:bottom-[24%] md:w-[clamp(10rem,14.5vw,14rem)] lg:-right-10 [&_img]:object-[50%_40%]"
+              className="relative aspect-[4/5] w-32 rotate-6 md:w-40 lg:absolute lg:-right-10 lg:bottom-[24%] lg:w-[clamp(10rem,14.5vw,14rem)] [&_img]:object-[50%_40%]"
             />
           </div>
 
