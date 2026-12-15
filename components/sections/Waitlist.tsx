@@ -18,7 +18,7 @@ export function Waitlist() {
           <p className="mt-10 text-sm font-bold uppercase tracking-[0.16em] text-ink/70">What you get</p>
           <ol className="mt-3 max-w-md">
             {waitlist.perks.map((p, i) => (
-              <li key={p} className="flex items-baseline gap-5 border-t-2 border-ink/15 py-4 text-[1.05rem] last:border-b-2">
+              <li key={p} className="flex items-baseline gap-5 py-2.5 text-[1.05rem]">
                 <span aria-hidden className="w-6 shrink-0 font-display text-sm font-bold tabular-nums text-green">
                   {String(i + 1).padStart(2, "0")}
                 </span>
@@ -29,7 +29,7 @@ export function Waitlist() {
         </Reveal>
 
         <Reveal>
-          <div className="rounded-[1.75rem] border-[3px] border-ink bg-white px-5 py-7 sm:px-9 sm:py-9">
+          <div className="rounded-[1.75rem] bg-cream px-5 py-7 sm:px-9 sm:py-9">
             <WaitlistForm />
           </div>
         </Reveal>

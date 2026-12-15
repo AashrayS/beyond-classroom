@@ -41,7 +41,7 @@ export function Impact() {
         <Reveal delay={0.1}>
           <dl className="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-x-10 md:mt-24 md:grid-cols-3 md:gap-x-16 md:gap-y-16">
             {impact.stats.map((s, i) => (
-              <div key={s.n} className="flex flex-col-reverse justify-end gap-3 border-t-2 border-ink/15 pt-5 md:pt-7">
+              <div key={s.n} className="flex flex-col-reverse justify-end gap-3">
                 <dt className="max-w-[17rem] text-[0.95rem] leading-snug text-ink/65 md:text-base">{s.label}</dt>
                 <dd
                   className={`font-display text-[clamp(2.4rem,4.4vw,3.75rem)] font-extrabold leading-none tracking-[-0.03em] ${
@@ -85,7 +85,7 @@ export function Impact() {
                     href={p.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex h-full flex-col rounded-2xl border-[3px] border-ink bg-white p-6 transition-colors hover:bg-cream md:p-7"
+                    className="group flex h-full flex-col rounded-2xl bg-cream p-6 transition-colors hover:bg-sage/25 md:p-7"
                   >
                     <span className="flex h-8 items-center">
                       <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-8 w-auto max-w-full" />

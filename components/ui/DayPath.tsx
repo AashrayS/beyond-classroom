@@ -89,7 +89,7 @@ export function DayPath() {
         initial={reduce ? false : "hidden"}
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="chalk grid [perspective:1400px] lg:grid-cols-5"
+        className="grid gap-3 [perspective:1400px] sm:gap-4 lg:grid-cols-5"
       >
         {days.items.map((d, i) => {
           const last = i === days.items.length - 1;
@@ -98,7 +98,7 @@ export function DayPath() {
               key={d.step}
               data-day={i}
               variants={card}
-              className={`group relative ${i > 0 ? "border-t-[3px] border-ink lg:border-l-[3px] lg:border-t-0" : ""} ${last ? "bg-sun text-ink" : "bg-white"}`}
+              className={`group relative rounded-[1.5rem] ${last ? "bg-sun text-ink" : "bg-cream"}`}
             >
               <div className="flex h-full flex-col p-6 lg:p-6 xl:p-7">
                 <div className="flex items-center gap-4 lg:block">
@@ -113,7 +113,7 @@ export function DayPath() {
                   {d.body}
                 </p>
                 {/* Skills this step builds: always shown on touch, revealed on hover with a mouse */}
-                <p className="mt-6 border-t-2 border-ink/15 pt-3 text-sm font-semibold leading-snug transition-all duration-300 lg:mt-auto [@media(hover:hover)]:translate-y-1 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-hover:opacity-100">
+                <p className="mt-6 text-sm font-semibold leading-snug transition-all duration-300 lg:mt-auto [@media(hover:hover)]:translate-y-1 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-hover:opacity-100">
                   <span className={last ? "text-ink/60" : "text-ink/50"}>Builds </span>
                   {d.tags.join(" · ")}
                 </p>

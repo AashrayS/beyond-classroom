@@ -77,12 +77,12 @@ export function FaqTabs({ heading }: { heading: ReactNode }) {
           id={`faq-panel-${i}`}
           aria-labelledby={`faq-tab-${i}`}
           hidden={i !== active}
-          className="chalk"
+          className="space-y-3"
         >
-          {g.items.map((f, j) => (
+          {g.items.map((f) => (
             <details
               key={f.q}
-              className={`group ${j > 0 ? "border-t-[3px] border-ink" : ""}`}
+              className="group rounded-2xl bg-cream transition-colors open:bg-sage/25"
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 font-display text-lg font-semibold transition-colors hover:text-green sm:px-8 sm:text-xl [&::-webkit-details-marker]:hidden">
                 {f.q}

@@ -86,7 +86,7 @@ export function SkillDeck() {
               <div className={`flex h-full flex-col px-7 pb-7 pt-8 transition-opacity duration-300 ${front ? "opacity-100" : "opacity-0"}`}>
                 <h3 className="text-[clamp(2.6rem,9vw,3.4rem)] font-extrabold leading-none tracking-[-0.04em]">{o.word}</h3>
                 <p className="mt-3 text-[1.05rem] font-semibold leading-snug">{o.line}</p>
-                <p className="mt-5 border-t-2 border-current/25 pt-3 text-[0.95rem] font-bold leading-snug">{o.skills.join(" · ")}</p>
+                <p className="mt-4 text-[0.95rem] font-bold leading-snug">{o.skills.join(" · ")}</p>
                 <p className={`mt-auto rounded-2xl p-4 text-[0.95rem] leading-relaxed ${l.soft}`}>
                   <span className="font-bold">What you’ll notice: </span>
                   {o.takeaway}

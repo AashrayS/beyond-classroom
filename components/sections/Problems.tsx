@@ -9,13 +9,11 @@ export function Problems() {
       <div className="container-bc">
         <SectionTitle id="problems-title" title={problems.title} accent={problems.titleAccent} sub={problems.sub} />
         <Reveal>
-          <ol className="chalk grid md:grid-cols-2">
+          <ol className="grid gap-4 md:grid-cols-2 md:gap-5">
             {problems.items.map((p, i) => (
               <li
                 key={p.problem}
-                className={`group flex gap-4 p-6 sm:p-7 md:gap-6 md:p-10 ${i > 0 ? "border-t-[3px] border-ink" : ""} ${
-                  i === 1 ? "md:border-t-0" : ""
-                } ${i % 2 === 1 ? "md:border-l-[3px]" : ""}`}
+                className="group flex gap-4 rounded-[1.75rem] bg-cream p-6 sm:p-7 md:gap-6 md:p-10"
               >
                 <span className="w-8 shrink-0 font-display text-4xl font-bold leading-none md:w-10 md:text-5xl">{i + 1}</span>
                 <div className="flex flex-col gap-4">
