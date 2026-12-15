@@ -181,9 +181,10 @@ export const impact = {
   eyebrow: "Our first wave",
   title: "Real kids.",
   titleAccent: "Real results.",
+  intro: "What 34 kids made and sold at our first fair, straight from the event report.",
   stats: [
     { n: "34", label: "young founders" },
-    { n: "9", label: "mock companies, each with its own logo" },
+    { n: "9", label: "mock companies, each with its own name and logo" },
     { n: "450", label: "handmade products" },
     { n: "600+", label: "visitors at the stalls" },
     { n: "₹22.2K", label: "in real sales" },
