@@ -9,7 +9,7 @@ export function Faq() {
         <Reveal>
           <FaqTabs
             heading={
-              <h2 id="faq-title" className="display-lg">
+              <h2 id="faq-title" className="text-[clamp(2.4rem,4.2vw,3.6rem)] font-bold leading-[1.02]">
                 {faq.title}
                 <br />
                 <span className="text-green">{faq.titleAccent}</span>
