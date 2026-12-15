@@ -128,3 +128,32 @@
     padding-bottom: clamp(3.5rem, 8vh, 6rem);
   }
 }
+
+/* Small looping motions used inside the illustrated scenes */
+@keyframes ill-drip {
+  0% { transform: translateY(0); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateY(34px); opacity: 0; }
+}
+@keyframes ill-feed {
+  to { transform: translateY(-48px); }
+}
+@keyframes ill-float {
+  0% { transform: translate(0, 0); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translate(14px, -30px); opacity: 0; }
+}
+@keyframes ill-bob {
+  50% { transform: translateY(-5px); }
+}
+@keyframes ill-glow {
+  50% { opacity: 0.35; }
+}
+.ill-drip { animation: ill-drip 1.4s ease-in infinite; transform-box: fill-box; }
+.ill-feed { animation: ill-feed 2.4s linear infinite; }
+.ill-float { animation: ill-float 2.6s ease-out infinite; transform-box: fill-box; }
+.ill-bob { animation: ill-bob 2.2s ease-in-out infinite; transform-box: fill-box; }
+.ill-glow { animation: ill-glow 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ill-drip, .ill-feed, .ill-float, .ill-bob, .ill-glow { animation: none !important; }
+}
