@@ -1,36 +1,38 @@
 import { Reveal } from "./Reveal";
 
-/** Big two-line headline (second line in sage, like the reference) with an optional side note. */
+/** Big green headline. Left-aligned with a side note, or centred with the note underneath. */
 export function SectionTitle({
   id,
   title,
   accent,
   sub,
   eyebrow,
+  center = false,
 }: {
   id?: string;
   title: string;
   accent?: string;
   sub?: string;
   eyebrow?: string;
+  center?: boolean;
 }) {
   return (
-    <Reveal className="mb-12 grid gap-6 md:mb-16 lg:mb-20 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+    <Reveal
+      className={`mb-14 grid gap-6 md:mb-20 ${center ? "justify-items-center text-center" : "lg:grid-cols-[1.4fr_1fr] lg:items-end"}`}
+    >
       <div>
-        {eyebrow && (
-          <p className="mb-4 font-bold text-green">{eyebrow}</p>
-        )}
-        <h2 id={id} className="display-lg">
+        {eyebrow && <p className="mb-4 font-bold">{eyebrow}</p>}
+        <h2 id={id} className="display-lg text-green">
           {title}
           {accent && (
             <>
               <br />
-              <span className="text-green">{accent}</span>
+              {accent}
             </>
           )}
         </h2>
       </div>
-      {sub && <p className="lead max-w-md lg:justify-self-end">{sub}</p>}
+      {sub && <p className={`lead max-w-md ${center ? "" : "lg:justify-self-end"}`}>{sub}</p>}
     </Reveal>
   );
 }

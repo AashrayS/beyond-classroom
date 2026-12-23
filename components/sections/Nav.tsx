@@ -46,7 +46,7 @@ export function Nav() {
       <nav aria-label="Main" className="container-bc flex h-20 items-center justify-between gap-6">
         <Logo />
         <ul
-          className="hidden items-center rounded-full bg-ink/[0.05] p-1 xl:flex"
+          className="hidden items-center xl:flex"
           onMouseLeave={() => setHovered(null)}
         >
           {nav.map((n) => {
@@ -54,19 +54,19 @@ export function Nav() {
             const on = current === id;
             return (
               <li key={n.href} className="relative">
-                {/* Hover highlight glides between items; the dark pill marks the section you are reading. */}
+                {/* Hover highlight glides between items; The orange line marks the section you are reading. */}
                 {hovered === id && !on && (
-                  <motion.span layoutId="nav-hover" transition={spring} className="absolute inset-0 rounded-full bg-white shadow-[0_1px_3px_rgb(13_38_44/0.12)]" />
+                  <motion.span layoutId="nav-hover" transition={spring} className="absolute inset-x-3.5 bottom-0.5 h-[3px] bg-ink/15" />
                 )}
-                {on && <motion.span layoutId="nav-active" transition={spring} className="absolute inset-0 rounded-full bg-ink" />}
+                {on && <motion.span layoutId="nav-active" transition={spring} className="absolute inset-x-3.5 bottom-0.5 h-[3px] bg-orange" />}
                 <a
                   href={n.href}
                   aria-current={on ? "location" : undefined}
                   onMouseEnter={() => setHovered(id)}
                   onFocus={() => setHovered(id)}
                   onBlur={() => setHovered(null)}
-                  className={`relative block whitespace-nowrap rounded-full px-3.5 py-2 text-[0.9rem] font-semibold transition-colors duration-300 ${
-                    on ? "text-white" : "text-ink/65 hover:text-ink"
+                  className={`relative block whitespace-nowrap px-3.5 py-2 text-[0.9rem] font-semibold transition-colors duration-300 ${
+                    on ? "text-ink" : "text-ink/75 hover:text-ink"
                   }`}
                 >
                   {n.label}
@@ -83,7 +83,7 @@ export function Nav() {
           </span>
           <button
             type="button"
-            className="grid size-11 place-items-center rounded-xl border-2 border-ink/40 xl:hidden"
+            className="grid size-11 place-items-center rounded-full border-2 border-ink/40 xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}

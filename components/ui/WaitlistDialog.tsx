@@ -76,7 +76,7 @@ export function WaitlistDialog() {
               animate="animate"
               exit="exit"
               transition={reduce ? { duration: 0 } : spring}
-              className="relative w-full max-w-xl overflow-x-hidden rounded-[1.75rem] border-[3px] border-ink bg-white px-5 pb-7 pt-8 sm:px-9 sm:pb-9 sm:pt-10"
+              className="relative w-full max-w-xl overflow-x-hidden bg-white px-5 pb-7 pt-8 sm:px-9 sm:pb-9 sm:pt-10"
             >
               <button
                 type="button"
@@ -86,9 +86,9 @@ export function WaitlistDialog() {
               >
                 <X className="size-5" />
               </button>
-              <p className="font-bold text-green">{waitlist.eyebrow}</p>
-              <h2 id="wl-dialog-title" className="mt-1 pr-10 text-[clamp(2rem,6vw,2.6rem)] font-bold">
-                {waitlist.title} <span className="text-green">{waitlist.titleAccent}</span>
+              <p className="font-bold">{waitlist.eyebrow}</p>
+              <h2 id="wl-dialog-title" className="mt-1 pr-10 text-[clamp(2rem,6vw,2.6rem)] font-bold text-green">
+                {waitlist.title} {waitlist.titleAccent}
               </h2>
               <p id="wl-dialog-desc" className="mt-3 text-ink/70">
                 {waitlist.sub}

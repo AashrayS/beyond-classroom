@@ -9,10 +9,10 @@ export function Faq() {
         <Reveal>
           <FaqTabs
             heading={
-              <h2 id="faq-title" className="display-lg">
+              <h2 id="faq-title" className="display-lg text-green">
                 {faq.title}
                 <br />
-                <span className="text-green">{faq.titleAccent}</span>
+                {faq.titleAccent}
               </h2>
             }
           />

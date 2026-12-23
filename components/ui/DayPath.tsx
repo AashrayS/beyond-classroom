@@ -23,6 +23,9 @@ const card: Variants = {
   },
 };
 
+/** Flat blocks that step down and up; the last one is the pay-off. */
+const tones = ["bg-teal text-white", "bg-orange text-ink", "bg-teal text-white", "bg-orange text-ink", "bg-sun text-ink"];
+
 /** What the cursor says over each step: a countdown to the first sale. */
 const countdown = [
   "4 steps to the first sale",
@@ -89,32 +92,30 @@ export function DayPath() {
         initial={reduce ? false : "hidden"}
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="relative grid gap-10 [perspective:1400px] sm:gap-12 lg:grid-cols-5 lg:gap-8 xl:gap-10"
+        className="relative grid gap-4 [perspective:1400px] sm:grid-cols-2 lg:grid-cols-5 lg:pb-12"
       >
         {days.items.map((d, i) => {
-          const last = i === days.items.length - 1;
           return (
             <motion.li
               key={d.step}
               data-day={i}
               variants={card}
-              className="group relative"
+              className={`relative ${tones[i]} ${i % 2 ? "lg:top-12" : ""} ${i === 4 ? "sm:col-span-2 lg:col-span-1" : ""}`}
             >
-              <div className="flex h-full flex-col">
+              <div className="flex h-full flex-col p-7 lg:min-h-[25rem] lg:p-6">
                 <div className="flex items-center gap-4 lg:block">
-                  <span className={`font-display text-5xl font-bold leading-none lg:text-7xl ${last ? "rounded-xl bg-sun px-3 py-1 text-ink" : "text-green"}`}>
+                  <span className="font-display text-5xl font-extrabold leading-none lg:text-6xl">
                     {d.step}
                   </span>
-                  <h3 className="text-2xl font-semibold lg:mt-6">{d.title}</h3>
+                  <h3 className="text-2xl font-bold lg:mt-7">{d.title}</h3>
                 </div>
                 <p
-                  className={`mt-3 text-[0.98rem] leading-relaxed text-ink/70`}
+                  className="mt-3 leading-relaxed"
                 >
                   {d.body}
                 </p>
-                {/* Skills this step builds: always shown on touch, revealed on hover with a mouse */}
-                <p className="mt-6 text-sm font-semibold leading-snug transition-all duration-300 lg:mt-auto [@media(hover:hover)]:translate-y-1 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-hover:opacity-100">
-                  <span className={last ? "text-ink/60" : "text-ink/50"}>Builds </span>
+                <p className="mt-auto pt-6 text-sm font-bold leading-snug">
+                  <span className="sr-only">Builds </span>
                   {d.tags.join(" · ")}
                 </p>
               </div>

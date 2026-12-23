@@ -61,8 +61,8 @@ export function MorphPhoto({ src, alt, w, h, aspect = "aspect-[4/3]", objectPosi
         <motion.div
           layoutId={`${uid}-frame`}
           transition={t}
-          style={{ borderRadius: 16, rotate: tilt }}
-          className="relative overflow-hidden border-[3px] border-ink bg-white"
+          style={{ borderRadius: 0, rotate: tilt }}
+          className="relative overflow-hidden bg-white"
         >
           <motion.div layoutId={`${uid}-img`} transition={t} className={`relative ${aspect}`}>
             <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" style={{ objectPosition }} />
@@ -93,8 +93,8 @@ export function MorphPhoto({ src, alt, w, h, aspect = "aspect-[4/3]", objectPosi
               <motion.div
                 layoutId={`${uid}-frame`}
                 transition={t}
-                style={{ borderRadius: 24, rotate: 0 }}
-                className={`relative w-full overflow-hidden border-[3px] border-ink bg-white ${portrait ? "max-w-md" : "max-w-4xl"}`}
+                style={{ borderRadius: 0, rotate: 0 }}
+                className={`relative w-full overflow-hidden bg-white ${portrait ? "max-w-md" : "max-w-4xl"}`}
               >
                 <motion.div layoutId={`${uid}-img`} transition={t} className="relative" style={{ aspectRatio: `${w} / ${h}` }}>
                   <Image src={src} alt={alt} fill sizes={portrait ? "28rem" : "(min-width: 1024px) 56rem, 92vw"} className="object-cover" />

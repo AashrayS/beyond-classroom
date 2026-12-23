@@ -31,8 +31,8 @@ export const hero = {
   sub: "A business and entrepreneurship programme where kids set up a mini company, make a product by hand and sell it to real customers.",
   proof: "34 young founders made ₹22.2K in real sales in our first wave.",
   ribbon: ["Business fundamentals", "Pitching to a bank", "Budgeting", "Making", "Pricing", "Branding", "Marketing", "Selling"],
-  sideImage: "/images/fair-diyas.jpg",
-  sideImageAlt: "Kids at their stall at Polygnan’s Kids Business Fair",
+  sideImage: "/images/fair-engraving.jpg",
+  sideImageAlt: "Three boys arranging products on their engraving stall at the fair",
   image: "/images/fair-candles.jpg",
   imageAlt: "Three girls behind their scented-candle stall, Lighted Surroundings, at Polygnan’s Kids Business Fair",
 };
@@ -134,7 +134,7 @@ export const statement = {
   image: "/images/fair-candles.jpg",
 };
 
-/** Why kids should meet business early: one sourced number, then three before/after scenes. */
+/** Why kids should meet business early: three everyday habits and what changes here, plus one sourced number. */
 export const why = {
   eyebrow: "Why start early",
   title: "You learn business",
@@ -147,9 +147,9 @@ export const why = {
     href: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/shaping-students-financial-literacy_197a8f87/c3f3dc74-en.pdf",
   },
   items: [
-    { problem: "Screens are for scrolling.", fix: "They make something with their own hands that a stranger wants to buy." },
-    { problem: "Money is a number in an app.", fix: "They borrow it, budget it, earn it and hand back the right change." },
-    { problem: "AI has the answer.", fix: "AI helps them brainstorm. They make the decisions." },
+    { problem: "Screens are for scrolling.", fix: "They make something with their own hands that a stranger wants to buy.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
+    { problem: "Money is a number in an app.", fix: "They borrow it, budget it, earn it and hand back the right change.", image: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer", position: "40% 50%" },
+    { problem: "AI has the answer.", fix: "AI helps them brainstorm. They make the decisions.", image: "/images/report-workshop-table.jpg", alt: "Kids planning on paper around a table with a mentor", position: "50% 55%" },
   ],
 };
 

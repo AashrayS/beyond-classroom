@@ -82,7 +82,7 @@ export function FaqTabs({ heading }: { heading: ReactNode }) {
           {g.items.map((f) => (
             <details
               key={f.q}
-              className="group rounded-2xl transition-colors hover:bg-cream open:bg-cream"
+              className="group transition-colors hover:bg-cream open:bg-cream"
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 font-display text-lg font-semibold transition-colors hover:text-green sm:px-8 sm:text-xl [&::-webkit-details-marker]:hidden">
                 {f.q}
