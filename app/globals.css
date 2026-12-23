@@ -146,10 +146,9 @@
 }
 .ill-feed { animation: ill-feed 2.4s linear infinite; }
 .ill-float { animation: ill-float 2.6s ease-out infinite; transform-box: fill-box; }
-.ill-bob { animation: ill-bob 2.2s ease-in-out infinite; transform-box: fill-box; }
 .ill-glow { animation: ill-glow 1.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .ill-feed, .ill-float, .ill-bob, .ill-glow { animation: none !important; }
+  .ill-feed, .ill-float, .ill-glow { animation: none !important; }
 }
 @keyframes ill-snip-a { 50% { transform: rotate(-16deg); } }
 @keyframes ill-snip-b { 50% { transform: rotate(16deg); } }
