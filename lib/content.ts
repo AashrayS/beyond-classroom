@@ -54,36 +54,36 @@ export const about = {
 export const days = {
   title: "From company name",
   titleAccent: "to first sale.",
-  sub: "5 steps. Each one is something a real business does.",
+  sub: "It starts with a name and ends with real customers. In between, there’s a loan to repay.",
   items: [
     {
       step: 1,
       title: "Start a company",
-      body: "They see how businesses begin with something people need. Then they name a company, register it, get a certificate and choose a product to make.",
+      body: "Every business starts with something people need. So they choose a product people would buy, name their company, register it and get a certificate.",
       tags: ["Business fundamentals"],
     },
     {
       step: 2,
       title: "Pitch to the bank",
-      body: "They plan a budget, pitch to a mock bank and take a loan to buy raw materials. It has to be repaid with interest.",
+      body: "But raw materials cost money. So they plan a budget, pitch to a mock bank and take a loan. It has to be repaid with interest.",
       tags: ["Finance", "Pitching"],
     },
     {
       step: 3,
       title: "Make and price",
-      body: "They make the product by hand, add up what it cost and set a price people will pay.",
+      body: "Now the product has to earn back the loan. They make it by hand, add up what it cost and set a price people will pay.",
       tags: ["Making", "Pricing"],
     },
     {
       step: 4,
       title: "Brand and market",
-      body: "They design a logo and packaging, spread the word and practise the sales pitch.",
+      body: "But nobody has heard of the company yet. So they design a logo and packaging, spread the word and practise the sales pitch.",
       tags: ["Branding", "Marketing"],
     },
     {
       step: 5,
       title: "Sell and settle up",
-      body: "They sell to real customers at the fair, repay the loan and work out their profit or loss. Any profit is theirs.",
+      body: "At the fair, real customers decide. The kids sell, repay the loan and work out their profit or loss. Any profit is theirs.",
       tags: ["Selling", "Profit and loss"],
     },
   ],
@@ -158,7 +158,7 @@ export const impact = {
   eyebrow: "Our first wave",
   title: "They made it.",
   titleAccent: "People bought it.",
-  intro: "In April 2025, our first young founders opened their stalls at Polygnan’s Kids Business Fair.",
+  intro: "In April 2025, 9 mini companies had handmade products to sell and a loan to repay. Then Polygnan’s Kids Business Fair opened.",
   stats: [
     { n: "34", label: "young founders" },
     { n: "9", label: "mini companies, each with its own name and logo" },
