@@ -83,7 +83,7 @@ export const days = {
     {
       step: 5,
       title: "Sell and settle up",
-      body: "They sell to real customers at the fair, repay the loan and work out whether they made a profit.",
+      body: "They sell to real customers at the fair, repay the loan and work out their profit or loss. Any profit is theirs.",
       tags: ["Selling", "Profit and loss"],
     },
   ],
@@ -253,6 +253,10 @@ export const faq = {
         {
           q: "Who buys the products?",
           a: ["Visitors to the fair. That can include family, friends, neighbours and the wider public. Our first fair had more than 600 visitors."],
+        },
+        {
+          q: "Who keeps the profit?",
+          a: ["The kids do. Once the loan is repaid with interest, any profit belongs to the young founders who made it. We don’t promise a profit, because a real business can’t either."],
         },
         {
           q: "What if my child doesn’t sell much?",

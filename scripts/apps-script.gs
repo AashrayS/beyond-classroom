@@ -1,5 +1,5 @@
 /**
- * Founderlings waitlist → Google Sheet, plus an optional welcome email with the first wave report
+ * Founderlings waitlist → Google Sheet
  *
  * Setup:
  * 1. Create a Google Sheet. Extensions → Apps Script. Paste this file.
@@ -8,9 +8,8 @@
  * 4. Copy the web app URL into .env.local:
  *      GSHEET_WEBHOOK_URL=https://script.google.com/macros/s/XXXX/exec
  *      GSHEET_SECRET=the same random string
- * 5. Optional welcome email: add a script property REPORT_URL = the public link to the report PDF,
- *    then Deploy → Manage deployments → Edit → New version (and approve the email permission).
- *    It is sent from the account that deployed the script. Without REPORT_URL no email goes out.
+ *
+ * The form no longer asks for a city. The column stays, empty, so older rows still line up.
  */
 
 const HEADERS = ["Submitted at", "Parent name", "Email", "Phone", "Learner age", "City", "Heard from", "Consent"];
@@ -34,38 +33,10 @@ function doPost(e) {
       clean(data.source),
       data.consent ? "Yes" : "No",
     ]);
-    // The sign-up is already saved: an email problem must not turn it into an error.
-    try {
-      sendWelcome(data.email);
-    } catch (mailErr) {
-      console.error("Welcome email failed: " + mailErr);
-    }
     return json({ ok: true });
   } catch (err) {
     return json({ ok: false, error: String(err) });
   }
-}
-
-// Fixed text only (no form values), so the form can't be used to send someone else's message.
-function sendWelcome(email) {
-  const url = PropertiesService.getScriptProperties().getProperty("REPORT_URL");
-  if (!url || !email) return;
-  MailApp.sendEmail({
-    to: String(email),
-    name: "Founderlings by Polygnan",
-    subject: "You're on the Founderlings waitlist",
-    body: [
-      "Hi,",
-      "",
-      "Thanks for joining the Founderlings waitlist. We'll write to you when the next wave opens.",
-      "",
-      "Here is what our first young founders did: " + url,
-      "",
-      "Founderlings by Polygnan",
-      "",
-      "If you'd like us to remove your details, just reply to this email.",
-    ].join("\n"),
-  });
 }
 
 // Stops spreadsheet formula injection (values starting with = + - @)

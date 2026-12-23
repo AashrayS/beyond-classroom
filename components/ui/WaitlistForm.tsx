@@ -119,12 +119,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
         <input id={`${p}childAge`} type="text" inputMode="numeric" maxLength={2} autoComplete="off" placeholder="Age in years" className={field} {...a11y("childAge")} {...register("childAge")} />
         {err("childAge")}
       </div>
-      <div>
-        <label htmlFor={`${p}city`} className={label}>City</label>
-        <input id={`${p}city`} autoComplete="address-level2" placeholder="Your city" className={field} {...a11y("city")} {...register("city")} />
-        {err("city")}
-      </div>
-      <div>
+      <div className="sm:col-span-2">
         <label htmlFor={`${p}source`} className={label}>
           How did you hear? <span className="font-normal text-ink/60">(optional)</span>
         </label>
