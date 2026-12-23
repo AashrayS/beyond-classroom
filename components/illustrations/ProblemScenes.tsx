@@ -75,56 +75,7 @@ function Room() {
   );
 }
 
-/* 1. Copying answers  →  spotting a real problem outside */
-export function SceneProblems({ p }: { p: MotionValue<number> }) {
-  return (
-    <Scene
-      p={p}
-      label="A child stops copying sums off the board and goes outside to look closely at a leaking tap."
-      before={
-        <>
-          <Room />
-          <rect x={40} y={36} width={210} height={120} rx={6} fill={C.teal} {...Ink} />
-          <text x={145} y={108} textAnchor="middle" fontSize={34} fontWeight={700} fill="#fff" fontFamily="var(--font-display), sans-serif">
-            2 + 2 = 4
-          </text>
-          <Kid x={290} y={262} {...KID} pose="forward" mood="flat" />
-          <rect x={220} y={196} width={150} height={12} rx={3} fill={C.orange} {...Ink} />
-          <rect x={232} y={208} width={126} height={44} fill={C.orange} {...Ink} />
-          <rect x={262} y={186} width={52} height={10} fill="#fff" {...Ink} />
-          <path className="ill-scribble" d="M270 184 l8 -14" stroke={C.ink} strokeWidth={4} strokeLinecap="round" />
-        </>
-      }
-      after={
-        <>
-          <Outdoors />
-          {/* tree */}
-          <rect x={44} y={160} width={16} height={92} fill="#8b5a36" {...Ink} />
-          <circle cx={52} cy={140} r={40} fill={C.green} {...Ink} />
-          {/* wall tap */}
-          <rect x={110} y={110} width={14} height={140} fill={C.cream2} {...Ink} />
-          <path d="M124 136 H158 V150" fill="none" stroke={C.ink} strokeWidth={10} strokeLinecap="round" />
-          <path d="M124 136 H158 V150" fill="none" stroke="#9fb4b8" strokeWidth={4} strokeLinecap="round" />
-          <circle cx={140} cy={128} r={6} fill={C.orange} {...Ink} />
-          <g transform="translate(158 158)">
-            <ellipse className="ill-drip" rx={4} ry={6} fill="#5fb7d4" stroke={C.ink} strokeWidth={2} />
-            <ellipse className="ill-drip" style={{ animationDelay: "0.7s" }} rx={4} ry={6} fill="#5fb7d4" stroke={C.ink} strokeWidth={2} />
-          </g>
-          <ellipse cx={158} cy={248} rx={22} ry={5} fill="#5fb7d4" {...Ink} />
-          {/* kid with magnifier, scanning the leak */}
-          <Glow p={p} cx={200} cy={170} r={100} />
-          <Kid x={256} y={252} {...KID} pose="point" flip look={-4} mood="wow" />
-          <g className="ill-scan" style={{ transformOrigin: "238px 176px" }}>
-            <path d="M212 166 L232 174" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
-            <circle cx={198} cy={160} r={16} fill="#dff1f6" fillOpacity={0.75} {...Ink} />
-          </g>
-        </>
-      }
-    />
-  );
-}
-
-/* 2. Scrolling a feed  →  making something with their hands */
+/* 1. Scrolling a feed  →  making something with their hands */
 export function SceneMaking({ p }: { p: MotionValue<number> }) {
   const clip = useId().replace(/:/g, "");
   return (
@@ -190,7 +141,7 @@ export function SceneMaking({ p }: { p: MotionValue<number> }) {
   );
 }
 
-/* 3. Numbers in an app  →  real notes, real change */
+/* 2. Numbers in an app  →  real notes, real change */
 export function SceneMoney({ p }: { p: MotionValue<number> }) {
   return (
     <Scene
@@ -235,7 +186,7 @@ export function SceneMoney({ p }: { p: MotionValue<number> }) {
   );
 }
 
-/* 4. AI does the homework  →  AI helps, the kid decides */
+/* 3. AI does the homework  →  AI helps, the kid decides */
 export function SceneAI({ p }: { p: MotionValue<number> }) {
   const tick = useTransform(p, [0.6, 0.95], [0, 1]);
   return (

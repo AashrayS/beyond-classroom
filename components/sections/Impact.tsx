@@ -6,7 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 
 /**
  * Proof from the first wave, told in calm steps:
- * headline + report → the numbers → a sourced quote → press coverage.
+ * headline + report → the numbers → what the press wrote.
  */
 export function Impact() {
   return (
@@ -15,7 +15,7 @@ export function Impact() {
         {/* 1. Headline, with the report beside it */}
         <Reveal className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end lg:gap-16">
           <div>
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-green">{impact.eyebrow}</p>
+            <p className="mb-4 font-bold text-green">{impact.eyebrow}</p>
             <h2 id="impact-title" className="display-lg">
               {impact.title}
               <br />
@@ -33,18 +33,17 @@ export function Impact() {
               <FileText aria-hidden className="size-5" />
               {impact.report.label}
             </a>
-            <p className="mt-2 text-sm text-ink/55">{impact.report.note}</p>
           </div>
         </Reveal>
 
         {/* 2. The numbers, open and unboxed */}
         <Reveal delay={0.1}>
-          <dl className="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-x-10 md:mt-24 md:grid-cols-3 md:gap-x-16 md:gap-y-16">
+          <dl className="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-x-10 md:mt-24 lg:grid-cols-5 lg:gap-x-10">
             {impact.stats.map((s, i) => (
               <div key={s.n} className="flex flex-col-reverse justify-end gap-3">
                 <dt className="max-w-[17rem] text-[0.95rem] leading-snug text-ink/65 md:text-base">{s.label}</dt>
                 <dd
-                  className={`font-display text-[clamp(2.4rem,4.4vw,3.75rem)] font-extrabold leading-none tracking-[-0.03em] ${
+                  className={`font-display text-[clamp(2.4rem,4vw,3.4rem)] font-extrabold leading-none tracking-[-0.03em] ${
                     i === 4 ? "text-green" : ""
                   }`}
                 >
@@ -53,57 +52,33 @@ export function Impact() {
               </div>
             ))}
           </dl>
+          <p className="mt-8 text-sm text-ink/60">{impact.statsSource}</p>
         </Reveal>
 
-        {/* 3. One sourced quote, centred, with room around it */}
+        {/* 3. What the press wrote */}
         <Reveal delay={0.1}>
-          <figure className="mx-auto mt-20 max-w-3xl text-center md:mt-32">
-            <blockquote className="font-display text-[clamp(1.35rem,2.4vw,2rem)] font-semibold leading-snug">
-              “{impact.quote.replace(/[“”]/g, "")}”
-            </blockquote>
-            <figcaption className="mt-4 text-sm font-semibold text-ink/60">
-              <a
-                href={impact.quoteHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline decoration-sun decoration-2 underline-offset-4 hover:text-green"
-              >
-                {impact.quoteBy} ↗
-              </a>
-            </figcaption>
-          </figure>
-        </Reveal>
-
-        {/* 4. Press coverage */}
-        <Reveal delay={0.1}>
-          <div className="mx-auto mt-16 max-w-4xl md:mt-24">
-            <p className="mb-5 text-center text-sm font-bold uppercase tracking-[0.16em] text-ink/60">In the news</p>
-            <ul className="grid gap-4 sm:grid-cols-2 sm:gap-6">
-              {impact.press.map((p) => (
-                <li key={p.url}>
-                  <a
-                    href={p.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex h-full flex-col"
-                  >
-                    <span className="flex h-8 items-center">
-                      <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className="h-auto max-h-8 w-auto max-w-full" />
-                    </span>
-                    <span className="mt-5 font-display text-[1.05rem] font-semibold leading-snug">“{p.headline}”</span>
-                    <span className="mt-auto flex items-center justify-between gap-3 pt-6 text-sm font-bold">
-                      <span className="text-ink/55">{p.date}</span>
-                      <span className="flex items-center gap-1 text-green">
-                        Read
-                        <ArrowUpRight aria-hidden className="size-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                      </span>
-                    </span>
-                    <span className="sr-only">(opens in a new tab)</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className="mt-20 grid gap-14 md:mt-28 md:grid-cols-2 md:gap-20">
+            {impact.press.map((p) => (
+              <li key={p.outlet}>
+                <figure className="flex h-full flex-col">
+                  <span className="flex h-8 items-center">
+                    <Image src={p.logo.src} alt="" width={p.logo.w} height={p.logo.h} className="h-auto max-h-8 w-auto max-w-[15rem]" />
+                  </span>
+                  <blockquote className="mt-6 font-display text-[clamp(1.2rem,1.8vw,1.5rem)] font-semibold leading-snug">“{p.quote}”</blockquote>
+                  <figcaption className="mt-5 text-sm text-ink/65">
+                    {p.outlet}, {p.date}
+                    {p.url && (
+                      <a href={p.url} target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex items-center gap-1 font-bold text-green underline-offset-4 hover:underline">
+                        Read the article
+                        <ArrowUpRight aria-hidden className="size-4" />
+                        <span className="sr-only">(opens in a new tab)</span>
+                      </a>
+                    )}
+                  </figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
         </Reveal>
       </div>
     </section>

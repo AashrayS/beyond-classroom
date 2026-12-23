@@ -25,7 +25,7 @@ function StepText({ d, active }: { d: (typeof days.items)[number]; active: boole
       </motion.span>
       <h3 className="mt-5 font-display text-2xl font-bold text-ink md:text-3xl">{d.title}</h3>
       <p className="mt-3 max-w-md text-lg leading-relaxed">{d.body}</p>
-      <p className="mt-4 text-sm font-semibold uppercase tracking-wider text-teal">{d.tags.join(" · ")}</p>
+      <p className="mt-4 font-semibold text-teal">{d.tags.join(" · ")}</p>
     </div>
   );
 }

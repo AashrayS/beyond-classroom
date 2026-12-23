@@ -35,7 +35,7 @@ export function MobileCta() {
       }`}
     >
       <p className="text-xs font-semibold leading-tight text-ink/70">
-        Beyond Classroom
+        Founderlings
         <br />
         by Polygnan
       </p>

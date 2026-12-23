@@ -5,15 +5,14 @@ import "./globals.css";
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"] });
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
+const title = "Founderlings by Polygnan | Business and entrepreneurship for kids";
+const description =
+  "Kids set up a mini company, make a product by hand and sell it to real customers, learning branding, marketing and finances as they go. Join the waitlist.";
+
 export const metadata: Metadata = {
-  title: "Beyond Classroom by Polygnan | Learn by doing",
-  description:
-    "A hands-on programme where kids spot real problems, create, pitch and test ideas with real people, and grow the confidence school can't teach. Join the waitlist.",
-  openGraph: {
-    title: "Beyond Classroom by Polygnan | Learn by doing.",
-    description: "A hands-on programme where kids spot real problems, create, pitch and test ideas with real people, and grow the confidence school can't teach.",
-    type: "website",
-  },
+  title,
+  description,
+  openGraph: { title, description, type: "website" },
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff" };

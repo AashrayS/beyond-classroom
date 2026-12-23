@@ -4,7 +4,7 @@ import { BackToTop } from "@/components/ui/BackToTop";
 
 const campLinks = [
   { label: "Join the waitlist", href: "#waitlist" },
-  { label: "First wave report", href: "/report/first-fair-report.pdf" },
+  { label: "First wave report", href: "/report/founderlings-first-wave.pdf" },
   { label: "Privacy note", href: "/privacy" },
 ];
 
@@ -17,10 +17,10 @@ export function Footer() {
       <div className="container-bc flex flex-col gap-12 pt-16 md:flex-row md:items-start md:justify-between">
         <div className="max-w-md">
           <p className="font-display text-2xl font-semibold leading-snug">
-            Learn by doing.
+            Your child’s first business.
           </p>
           <p className="mt-3 leading-relaxed text-ink/60">
-            A hands-on programme for kids by Polygnan, where skills are earned, not just taught.
+            Founderlings is a business and entrepreneurship programme for kids, by Polygnan.
           </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-16 gap-y-4 sm:gap-x-24">

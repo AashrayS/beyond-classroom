@@ -12,6 +12,17 @@ function PhotoCard({ src, alt, className, sizes }: { src: string; alt: string; c
   );
 }
 
+/** Links to the article when we have a link that works for everyone; otherwise just the logo. */
+function PressLogo({ outlet, logo, url }: { outlet: string; logo: { src: string; w: number; h: number }; url: string }) {
+  const img = <Image src={logo.src} alt={outlet} width={logo.w} height={logo.h} className={logo.w / logo.h > 3 ? "h-5 w-auto" : "h-7 w-auto"} />;
+  if (!url) return img;
+  return (
+    <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`${outlet} (opens in a new tab)`} className="rounded-md opacity-85 transition-opacity hover:opacity-100">
+      {img}
+    </a>
+  );
+}
+
 /**
  * Poster-style hero: a white grid panel with a big centred headline, real
  * fair photos breaking out of both sides, and a ribbon of outcomes across it.
@@ -22,7 +33,7 @@ export function Hero() {
     <section id="top" className="relative min-h-svh overflow-x-clip pb-4 pt-20 sm:pb-6 md:h-svh md:min-h-[600px]">
       <div className="container-bc md:h-full">
         <div
-          className="relative flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center overflow-x-clip rounded-[2rem] border-[3px] border-ink px-5 pb-8 pt-8 text-center sm:rounded-[2.5rem] md:h-full md:min-h-0 md:overflow-x-visible md:pb-32"
+          className="relative flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center rounded-[2rem] border-[3px] border-ink px-5 pb-8 pt-8 text-center sm:rounded-[2.5rem] md:h-full md:min-h-0 md:pb-32"
           style={{
             backgroundImage:
               "linear-gradient(rgb(143 188 148 / 0.28) 1px, transparent 1px), linear-gradient(90deg, rgb(143 188 148 / 0.28) 1px, transparent 1px)",
@@ -46,9 +57,9 @@ export function Hero() {
             />
           </div>
 
-          <Reveal className="relative max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-green sm:text-sm">{hero.eyebrow}</p>
-            <h1 className="mt-4 text-[clamp(2.6rem,min(6.4vw,11vh),5.75rem)] font-extrabold uppercase leading-[0.92] tracking-[-0.02em]">
+          <Reveal className="relative max-w-4xl">
+            <p className="text-sm font-bold text-green sm:text-base">{hero.eyebrow}</p>
+            <h1 className="mt-4 text-[clamp(2.6rem,min(6.6vw,11vh),5.75rem)] font-extrabold leading-[0.95] tracking-[-0.03em]">
               {hero.titleTop}
               <br />
               <span className="text-green">{hero.titleEnd}</span>
@@ -62,28 +73,20 @@ export function Hero() {
                 How it works
               </a>
             </div>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-              <span className="text-xs font-bold uppercase tracking-[0.16em] text-ink/55">Featured in</span>
+            <p className="mt-6 text-sm font-semibold text-ink/70">{hero.proof}</p>
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              <span className="text-sm text-ink/60">Featured in</span>
               {impact.press.map((p) => (
-                <a
-                  key={p.url}
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${p.outlet} (opens in a new tab)`}
-                  className="rounded-md opacity-85 transition-opacity hover:opacity-100"
-                >
-                  <Image src={p.logo.src} alt={p.outlet} width={p.logo.w} height={p.logo.h} className={p.logo.w / p.logo.h > 3 ? "h-5 w-auto" : "h-7 w-auto"} />
-                </a>
+                <PressLogo key={p.outlet} {...p} />
               ))}
             </div>
           </Reveal>
 
           {/* Outcome ribbon crossing the panel */}
-          <div aria-hidden className="relative z-10 -mx-10 mt-10 w-[calc(100%+5rem)] -rotate-2 overflow-hidden border-y-[3px] border-ink bg-green py-3 md:absolute md:-inset-x-16 md:bottom-10 md:mx-0 md:mt-0 md:w-auto">
+          <div aria-hidden className="relative z-10 mt-10 w-[106vw] shrink-0 -rotate-2 overflow-hidden border-y-[3px] border-ink bg-green py-3 md:absolute md:bottom-10 md:left-1/2 md:mt-0 md:-translate-x-1/2">
             <div className="marquee flex w-max">
               {words.map((w, i) => (
-                <span key={i} className="flex items-center gap-6 pr-6 font-display text-base font-bold uppercase tracking-[0.08em] text-white sm:text-lg">
+                <span key={i} className="flex items-center gap-6 pr-6 font-display text-base font-bold text-white sm:text-lg">
                   {w}
                   <span className="size-2 rounded-full bg-sun" />
                 </span>

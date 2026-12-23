@@ -65,7 +65,7 @@ export function Nav() {
                   onMouseEnter={() => setHovered(id)}
                   onFocus={() => setHovered(id)}
                   onBlur={() => setHovered(null)}
-                  className={`relative block rounded-full px-4 py-2 text-[0.9rem] font-semibold transition-colors duration-300 ${
+                  className={`relative block whitespace-nowrap rounded-full px-3.5 py-2 text-[0.9rem] font-semibold transition-colors duration-300 ${
                     on ? "text-white" : "text-ink/65 hover:text-ink"
                   }`}
                 >
@@ -77,7 +77,7 @@ export function Nav() {
         </ul>
         <div className="flex items-center gap-3">
           <span className="hidden sm:block">
-            <a href="#waitlist" className={`${buttonClass("sun")} !py-2.5`}>
+            <a href="#waitlist" className={`${buttonClass("sun")} whitespace-nowrap !py-2.5`}>
               Join the waitlist
             </a>
           </span>

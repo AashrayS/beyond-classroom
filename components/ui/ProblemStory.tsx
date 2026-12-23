@@ -2,10 +2,10 @@
 
 import { useRef } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
-import { problems } from "@/lib/content";
-import { SceneAI, SceneMaking, SceneMoney, SceneProblems } from "@/components/illustrations/ProblemScenes";
+import { why } from "@/lib/content";
+import { SceneAI, SceneMaking, SceneMoney } from "@/components/illustrations/ProblemScenes";
 
-const SCENES = [SceneProblems, SceneMaking, SceneMoney, SceneAI];
+const SCENES = [SceneMaking, SceneMoney, SceneAI];
 
 function Row({ i, problem, fix }: { i: number; problem: string; fix: string }) {
   const ref = useRef<HTMLLIElement>(null);
@@ -47,7 +47,7 @@ function Row({ i, problem, fix }: { i: number; problem: string; fix: string }) {
             </motion.span>
           </p>
           <motion.p style={{ opacity: fixOpacity, y: fixY }} className="text-lg leading-relaxed md:text-xl">
-            <span className="font-bold text-green">With us: </span>
+            <span className="font-bold text-green">Here: </span>
             {fix}
           </motion.p>
         </div>
@@ -59,7 +59,7 @@ function Row({ i, problem, fix }: { i: number; problem: string; fix: string }) {
 export function ProblemStory() {
   return (
     <ol className="grid gap-20 md:gap-28">
-      {problems.items.map((p, i) => (
+      {why.items.map((p, i) => (
         <Row key={p.problem} i={i} problem={p.problem} fix={p.fix} />
       ))}
     </ol>

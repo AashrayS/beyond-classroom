@@ -130,11 +130,6 @@
 }
 
 /* Small looping motions used inside the illustrated scenes */
-@keyframes ill-drip {
-  0% { transform: translateY(0); opacity: 0; }
-  15% { opacity: 1; }
-  100% { transform: translateY(34px); opacity: 0; }
-}
 @keyframes ill-feed {
   to { transform: translateY(-48px); }
 }
@@ -149,24 +144,21 @@
 @keyframes ill-glow {
   50% { opacity: 0.35; }
 }
-.ill-drip { animation: ill-drip 1.4s ease-in infinite; transform-box: fill-box; }
 .ill-feed { animation: ill-feed 2.4s linear infinite; }
 .ill-float { animation: ill-float 2.6s ease-out infinite; transform-box: fill-box; }
 .ill-bob { animation: ill-bob 2.2s ease-in-out infinite; transform-box: fill-box; }
 .ill-glow { animation: ill-glow 1.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .ill-drip, .ill-feed, .ill-float, .ill-bob, .ill-glow { animation: none !important; }
+  .ill-feed, .ill-float, .ill-bob, .ill-glow { animation: none !important; }
 }
 @keyframes ill-snip-a { 50% { transform: rotate(-16deg); } }
 @keyframes ill-snip-b { 50% { transform: rotate(16deg); } }
 @keyframes ill-drop {0%{transform:translateY(-22px);opacity:0}20%{opacity:1}75%{transform:translateY(6px);opacity:1}100%{transform:translateY(10px);opacity:0}}
-@keyframes ill-scan { 0%,100% { transform: rotate(-7deg); } 50% { transform: rotate(6deg); } }
 @keyframes ill-scribble { 25% { transform: translate(4px,-2px); } 50% { transform: translate(8px,1px); } 75% { transform: translate(4px,-1px); } }
 @keyframes ill-fall {0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(6px,40px) rotate(70deg);opacity:0}}
 .ill-snip-a{animation:ill-snip-a .7s ease-in-out infinite}
 .ill-snip-b{animation:ill-snip-b .7s ease-in-out infinite}
 .ill-drop{animation:ill-drop 2s cubic-bezier(.5,0,.75,0) infinite;transform-box:fill-box}
-.ill-scan{animation:ill-scan 2.6s ease-in-out infinite}
 .ill-scribble{animation:ill-scribble .9s steps(4) infinite;transform-box:fill-box}
 .ill-fall{animation:ill-fall 2.1s ease-in infinite;transform-box:fill-box}
-@media (prefers-reduced-motion: reduce){.ill-snip-a,.ill-snip-b,.ill-drop,.ill-scan,.ill-scribble,.ill-fall{animation:none!important}}
+@media (prefers-reduced-motion: reduce){.ill-snip-a,.ill-snip-b,.ill-drop,.ill-scribble,.ill-fall{animation:none!important}}

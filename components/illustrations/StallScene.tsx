@@ -8,8 +8,8 @@ import { C, Kid, Grownup, Note, SKIN } from "./parts";
 const Ink = { stroke: C.ink, strokeWidth: 3, strokeLinejoin: "round" as const };
 const KID = { skin: SKIN[1], shirt: C.green, pants: C.teal } as const;
 const LABELS = [
-  "A child gets an idea, shown as a light bulb.",
-  "The child pitches the idea to a banker, who hands over a small loan.",
+  "A child holds up the certificate for their new company.",
+  "The child pitches to a banker, who hands over a loan.",
   "The child stands behind a table of handmade candles and cards with price tags.",
   "A striped awning, a shop sign and a poster turn the table into a stall.",
   "Customers buy from the stall, notes go into the cash box and a Sold flag goes up.",
@@ -149,15 +149,20 @@ export function StallScene({ step, animate = true }: { step: number; animate?: b
 
       {/* the kid */}
       <motion.g initial={false} animate={{ x: kidX - 260 }} transition={a ? { type: "spring", stiffness: 90, damping: 16 } : { duration: 0 }}>
-        <Kid x={260} y={340} s={1.15} {...KID} pose={step === 0 ? "raise" : step === 1 ? "point" : step >= 4 ? "point" : "forward"} mood={step === 0 ? "wow" : "smile"} />
+        <Kid x={260} y={340} s={1.15} {...KID} pose={step === 0 ? "raise" : step === 1 ? "point" : step >= 4 ? "point" : "forward"} mood="smile" />
       </motion.g>
 
-      {/* 1 · the idea */}
+      {/* 1 · the company certificate */}
       <Show on={step === 0} animate={a} dy={10}>
-        <g className="ill-bob">
-          <path d="M296 120 l-10 -10 M330 104 v-14 M364 120 l10 -10" stroke={C.orange} strokeWidth={4} strokeLinecap="round" className="ill-glow" />
-          <circle cx={330} cy={140} r={22} fill={C.sun} {...Ink} />
-          <rect x={320} y={160} width={20} height={14} rx={3} fill={C.cream2} {...Ink} strokeWidth={2.5} />
+        <g transform="translate(296 118) rotate(5)">
+          <rect width={104} height={76} rx={4} fill="#fff" {...Ink} />
+          <rect x={7} y={7} width={90} height={62} rx={2} fill="none" stroke={C.sage} strokeWidth={2} />
+          <text x={52} y={26} textAnchor="middle" fontSize={11} fontWeight={800} fill={C.teal} fontFamily="var(--font-display), sans-serif">
+            CERTIFICATE
+          </text>
+          <path d="M20 37 H84 M20 46 H62" stroke={C.ink} strokeWidth={3} strokeLinecap="round" />
+          <path d="M76 56 l-5 15 l8 -4 l6 6 l1 -16 z" fill={C.orange} {...Ink} strokeWidth={2} />
+          <circle cx={80} cy={53} r={9} fill={C.sun} {...Ink} strokeWidth={2.5} />
         </g>
       </Show>
 
