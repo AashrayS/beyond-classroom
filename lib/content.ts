@@ -47,7 +47,7 @@ export const about = {
     { k: "Who it’s for", v: "Kids who love making things, and kids who have never tried. No business idea needed." },
     { k: "What they do", v: "Register a mini company, pitch to a bank, make a DIY product and sell it at a fair." },
     { k: "How they learn", v: "By running each part themselves, with mentors beside them." },
-    { k: "What they leave with", v: "A product they have sold, a grasp of business fundamentals, branding, marketing and finances, and an eye for problems a business could solve." },
+    { k: "What they leave with", v: "A product they have sold, a grasp of business fundamentals, branding, marketing and finances, and the habit of spotting problems a business could solve." },
   ],
 };
 
@@ -92,7 +92,7 @@ export const days = {
 export const outcomes = {
   title: "What kids",
   titleAccent: "take away.",
-  sub: "Business acumen they can use long after the fair is over.",
+  sub: "The business fundamentals and acumen they practise while running a company.",
   items: [
     {
       word: "Understand",
@@ -105,14 +105,14 @@ export const outcomes = {
       word: "Build",
       line: "How an idea becomes a product.",
       skills: ["Making", "Testing", "Quality"],
-      takeaway: "A first try is a draft. They make the next one better on purpose.",
+      takeaway: "They make a sample, find what’s wrong with it and fix it before making the rest.",
       tone: "teal",
     },
     {
       word: "Manage",
       line: "The business fundamentals that keep a company running.",
       skills: ["Budgets", "Loans and interest", "Profit and loss"],
-      takeaway: "They ask what something costs to make, not just what it costs to buy.",
+      takeaway: "They can work out what a candle costs to make and what to sell it for.",
       tone: "sun",
     },
     {
@@ -134,12 +134,12 @@ export const statement = {
   image: "/images/fair-candles.jpg",
 };
 
-/** Why kids should meet business early: three everyday habits and what changes here, plus one sourced number. */
+/** Why kids should meet business early: three things they practise, plus one sourced number. */
 export const why = {
   eyebrow: "Why start early",
   title: "Why learn business",
   titleAccent: "this early?",
-  sub: "Budgeting, selling and making decisions are skills, and skills need practice. A mini company gives kids that hands-on experience while the stakes are small.",
+  sub: "Kids get better at budgeting and selling through hands-on practice. In a mini company, a wrong price costs them a few sales at one fair.",
   stat: {
     n: "18%",
     label: "of students across OECD countries don’t reach the baseline in financial literacy.",
@@ -147,9 +147,9 @@ export const why = {
     href: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/shaping-students-financial-literacy_197a8f87/c3f3dc74-en.pdf",
   },
   items: [
-    { problem: "Screens are for scrolling.", fix: "They make something with their own hands that a stranger wants to buy.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
-    { problem: "Money is a number in an app.", fix: "They borrow it, budget it, earn it and hand back the right change.", image: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer", position: "40% 50%" },
-    { problem: "AI has the answer.", fix: "AI helps them brainstorm. They make the decisions.", image: "/images/report-workshop-table.jpg", alt: "Kids planning on paper around a table with a mentor", position: "50% 55%" },
+    { title: "They make things people buy.", body: "Our first 34 young founders made 450 products by hand, including candles, coasters and resin art.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
+    { title: "They handle money.", body: "They budget a loan, set prices, take payments and give the right change.", image: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer", position: "40% 50%" },
+    { title: "They make the decisions.", body: "AI can help them brainstorm. The kids choose the product, the price and the pitch.", image: "/images/report-workshop-table.jpg", alt: "Kids planning on paper around a table with a mentor", position: "50% 55%" },
   ],
 };
 
@@ -240,7 +240,7 @@ export const faq = {
         },
         {
           q: "Is it only for kids who want to become entrepreneurs?",
-          a: ["Not at all. The aim isn’t to make every child a business owner. Kids practise taking initiative, solving problems, speaking up and handling money, which are useful in any career."],
+          a: ["No. Kids practise talking to strangers, handling money and finishing what they started. They can use those in any career."],
         },
         {
           q: "Who runs it?",
@@ -253,7 +253,7 @@ export const faq = {
       items: [
         {
           q: "What will my child learn about business?",
-          a: ["Business fundamentals: how a company starts, budgeting, loans and interest, pricing, branding, marketing, selling, and profit and loss. They use each idea in their own company instead of only hearing about it."],
+          a: ["Business fundamentals: how a company starts, budgeting, loans and interest, pricing, branding, marketing, selling, and profit and loss. They use each one in their own company."],
         },
         {
           q: "How does the bank work?",
@@ -269,7 +269,7 @@ export const faq = {
         },
         {
           q: "What if my child doesn’t sell much?",
-          a: ["That teaches just as much. Kids look at what customers said, what they would change and why. We don’t measure success by sales alone."],
+          a: ["It happens to real businesses too. Kids go over what customers said and decide what to change next time: the product, the price or the pitch. We don’t measure success by sales alone."],
         },
       ],
     },

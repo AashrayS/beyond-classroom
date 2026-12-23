@@ -5,7 +5,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const blocks = ["sun", "orange", "sage"] as const;
 
-/** Why kids should meet business early: three everyday habits, what changes here, and one sourced number. */
+/** Why kids should meet business early: three things they practise, and one sourced number. */
 export function Why() {
   return (
     <section id="why" aria-labelledby="why-title" className="section">
@@ -13,17 +13,11 @@ export function Why() {
         <SectionTitle id="why-title" title={why.title} accent={why.titleAccent} sub={why.sub} />
         <ul className="grid gap-x-14 gap-y-16 md:grid-cols-3">
           {why.items.map((w, i) => (
-            <li key={w.problem}>
+            <li key={w.title}>
               <Reveal delay={i * 0.08}>
                 <OffsetPhoto src={w.image} alt={w.alt} block={blocks[i]} objectPosition={w.position} sizes="(min-width: 768px) 24rem, 90vw" className="mr-3 md:mr-5" />
-                <p className="mt-12 text-ink/65">
-                  <span className="sr-only">Usually: </span>
-                  {w.problem}
-                </p>
-                <p className="mt-2 font-display text-xl font-bold leading-snug md:text-2xl">
-                  <span className="sr-only">Here: </span>
-                  {w.fix}
-                </p>
+                <h3 className="mt-12 text-2xl font-bold">{w.title}</h3>
+                <p className="mt-3 leading-relaxed text-ink/75">{w.body}</p>
               </Reveal>
             </li>
           ))}
