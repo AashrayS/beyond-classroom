@@ -66,6 +66,7 @@ export function MorphPhoto({ src, alt, w, h, aspect = "aspect-[4/3]", objectPosi
         >
           <motion.div layoutId={`${uid}-img`} transition={t} className={`relative ${aspect}`}>
             <Image src={src} alt={alt} fill sizes={sizes} className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" style={{ objectPosition }} />
+            <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-teal/50 via-teal/5 to-transparent mix-blend-multiply transition-opacity duration-300 group-hover:opacity-0" />
           </motion.div>
         </motion.div>
       </button>

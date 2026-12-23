@@ -20,6 +20,7 @@ export function Outcomes() {
                 <h3 className="mt-8 text-[1.75rem] font-bold">{o.word}</h3>
                 <p className="mt-3 font-semibold leading-snug">{o.line}</p>
                 <p className="mt-3 leading-relaxed text-ink/75">{o.takeaway}</p>
+                <p className="mt-4 text-[0.95rem] font-bold leading-snug text-green">{o.skills.join(" · ")}</p>
               </Reveal>
             </li>
           ))}

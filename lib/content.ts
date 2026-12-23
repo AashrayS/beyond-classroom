@@ -47,7 +47,7 @@ export const about = {
     { k: "Who it’s for", v: "Kids who love making things, and kids who have never tried. No business idea needed." },
     { k: "What they do", v: "Register a mini company, pitch to a bank, make a DIY product and sell it at a fair." },
     { k: "How they learn", v: "By running each part themselves, with mentors beside them." },
-    { k: "What they leave with", v: "A product they have sold, and a working grasp of branding, marketing and finances." },
+    { k: "What they leave with", v: "A product they have sold, a grasp of business fundamentals, branding, marketing and finances, and an eye for problems a business could solve." },
   ],
 };
 
@@ -98,7 +98,7 @@ export const outcomes = {
       word: "Understand",
       line: "How a business spots what people need.",
       skills: ["Customers", "Needs and wants", "Choosing a product"],
-      takeaway: "They look at a shop and ask who it is for and how it makes money.",
+      takeaway: "They start noticing real problems around them, and ask how a business could solve one.",
       tone: "sage",
     },
     {
@@ -110,13 +110,13 @@ export const outcomes = {
     },
     {
       word: "Manage",
-      line: "The fundamentals that keep a business running.",
+      line: "The business fundamentals that keep a company running.",
       skills: ["Budgets", "Loans and interest", "Profit and loss"],
       takeaway: "They ask what something costs to make, not just what it costs to buy.",
       tone: "sun",
     },
     {
-      word: "Sell",
+      word: "Sell and earn",
       line: "How to brand it, market it and earn from it.",
       skills: ["Branding", "Marketing", "Talking to customers"],
       takeaway: "They can explain a product to a stranger, and hear “no” without giving up.",
@@ -137,9 +137,9 @@ export const statement = {
 /** Why kids should meet business early: three everyday habits and what changes here, plus one sourced number. */
 export const why = {
   eyebrow: "Why start early",
-  title: "You learn business",
-  titleAccent: "by running one.",
-  sub: "Making, money and decisions are hard to teach from a page. A small company puts all three in a child’s hands.",
+  title: "Why learn business",
+  titleAccent: "this early?",
+  sub: "Budgeting, selling and making decisions are skills, and skills need practice. A mini company gives kids that hands-on experience while the stakes are small.",
   stat: {
     n: "18%",
     label: "of students across OECD countries don’t reach the baseline in financial literacy.",
@@ -168,7 +168,7 @@ export const impact = {
   ],
   report,
   statsSource: "Source: Polygnan’s first wave event report",
-  /** What the press wrote. Only The Hindu is linked: the TOI page blocks many visitors. */
+  /** What the press wrote. Note: the TOI site shows "Access Denied" to some visitors. */
   press: [
     {
       outlet: "The Hindu",
@@ -182,7 +182,7 @@ export const impact = {
       logo: { src: "/press/toi.png", w: 153, h: 85 },
       quote: "More than just business, the camp instilled confidence, communication skills, and financial awareness.",
       date: "28 April 2025",
-      url: "",
+      url: "https://timesofindia.indiatimes.com/city/mysuru/kids-business-fair-ignites-entrepreneurship-skills-in-children/articleshow/120704605.cms",
     },
   ],
 };
