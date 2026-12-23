@@ -125,6 +125,15 @@ export const outcomes = {
   ],
 };
 
+/** Big-type moment with the dotted circles and a waitlist button. */
+export const statement = {
+  kicker: "Real products.\nReal customers.",
+  line1: "Make it.",
+  line2: "Sell it!",
+  cta: "Join the waitlist",
+  image: "/images/fair-candles.jpg",
+};
+
 /** Why kids should meet business early: one sourced number, then three before/after scenes. */
 export const why = {
   eyebrow: "Why start early",

@@ -4,7 +4,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 
 export function Days() {
   return (
-    <section id="how-it-works" aria-labelledby="days-title" className="section overflow-clip">
+    <section id="how-it-works" aria-labelledby="days-title" className="section">
       <div className="container-bc">
         <SectionTitle id="days-title" title={days.title} accent={days.titleAccent} sub={days.sub} />
         <DayPath />

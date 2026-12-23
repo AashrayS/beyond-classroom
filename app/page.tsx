@@ -8,6 +8,7 @@ import { Footer } from "@/components/sections/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Nav } from "@/components/sections/Nav";
 import { Outcomes } from "@/components/sections/Outcomes";
+import { Statement } from "@/components/sections/Statement";
 import { Impact } from "@/components/sections/Impact";
 import { MobileCta } from "@/components/ui/MobileCta";
 import { WaitlistDialog } from "@/components/ui/WaitlistDialog";
@@ -25,6 +26,7 @@ export default function Home() {
         <About />
         <Days />
         <Outcomes />
+        <Statement />
         <Why />
         <Impact />
         <Gallery />

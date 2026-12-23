@@ -32,18 +32,6 @@ const countdown = [
   "First sale!",
 ];
 
-/** Dotted rings behind the steps. */
-function Rings({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 800 800" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="5 9">
-      {[140, 240, 330, 396].map((r) => (
-        <circle key={r} cx="400" cy="400" r={r} />
-      ))}
-      <ellipse cx="400" cy="400" rx="396" ry="210" />
-    </svg>
-  );
-}
-
 function Pointer() {
   return (
     <svg
@@ -96,7 +84,6 @@ export function DayPath() {
       onPointerLeave={() => setDay(null)}
       className={`relative ${fine ? "cursor-none" : ""}`}
     >
-      <Rings className="pointer-events-none absolute left-1/2 top-1/2 hidden w-[60rem] max-w-none -translate-x-1/2 -translate-y-1/2 text-ink/15 lg:block" />
       <motion.ol
         variants={group}
         initial={reduce ? false : "hidden"}
