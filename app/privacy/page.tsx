@@ -11,14 +11,14 @@ const sections = [
   {
     h: "What we collect",
     p: [
-      "When you join the waitlist we collect your name, email, phone or WhatsApp number, your child’s age if you share it and, if you choose to tell us, how you heard about us.",
+      "When you join the waitlist we collect your name, email, phone or WhatsApp number, your city, your child’s age if you share it and, if you choose to tell us, how you heard about us.",
       "We do not ask for a child’s name or photo through this form.",
     ],
   },
   {
     h: "Why we collect it",
     p: [
-      "Only to contact you about Founderlings: when places open and what you need to know before joining. Age helps us plan.",
+      "Only to contact you about Founderlings: when places open and what you need to know before joining. City and age help us plan.",
     ],
   },
   {

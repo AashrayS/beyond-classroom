@@ -253,8 +253,8 @@ export const founders = {
     "So they left their tech careers, came back to India and started Polygnan.",
   ],
   people: [
-    { name: "Chandana Shivanand", role: "CEO and founder", bio: "Previously at Meta and Microsoft." },
-    { name: "Prajwal R Prasad", role: "CTO and founder", bio: "Previously at Oracle." },
+    { name: "Chandana Shivanand", role: "CEO and founder", bio: "Previously at Meta and Microsoft, USA." },
+    { name: "Prajwal R Prasad", role: "CTO and founder", bio: "Previously at Oracle, USA." },
   ],
 };
 

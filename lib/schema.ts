@@ -7,6 +7,7 @@ export const waitlistSchema = z.object({
     .string()
     .trim()
     .regex(/^[+]?[\d\s-]{8,16}$/, "Please enter a valid phone / WhatsApp number"),
+  city: z.string().trim().min(2, "Please enter your city").max(80, "Please enter just the city"),
   childAge: z.union([z.literal(""), z.string().trim().regex(/^([1-9]|[1-9]\d)$/, "Please enter an age in years")]).optional(),
   source: z.string().optional(),
   consent: z.literal(true, { error: "Please tick this so we can contact you" }),

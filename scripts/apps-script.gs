@@ -8,8 +8,6 @@
  * 4. Copy the web app URL into .env.local:
  *      GSHEET_WEBHOOK_URL=https://script.google.com/macros/s/XXXX/exec
  *      GSHEET_SECRET=the same random string
- *
- * The form no longer asks for a city. The column stays, empty, so older rows still line up.
  */
 
 const HEADERS = ["Submitted at", "Parent name", "Email", "Phone", "Learner age", "City", "Heard from", "Consent"];
