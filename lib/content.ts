@@ -198,7 +198,7 @@ export const impact = {
 };
 
 /**
- * Parent and kid quotes. The section stays hidden until there is at least one.
+ * Parent and kid quotes. Until there is at least one, the section shows "coming soon" cards.
  * Add only real quotes with consent: first name plus role, e.g.
  * { quote: "…", name: "Asha", role: "Parent, first wave" }
  */
@@ -207,14 +207,18 @@ export const testimonials = {
   titleAccent: "own words.",
   items: [] as { quote: string; name: string; role: string }[],
   /**
-   * Layout samples, NOT real quotes. They only show on a computer that sets SHOW_SAMPLE_TESTIMONIALS=1
-   * in .env.local, never on Vercel, and they disappear once `items` has a real quote.
+   * Shown until `items` has a real quote. These say what is coming. They are not quotes:
+   * never write them as if a parent or child had said them.
    */
-  samples: [
-    { quote: "Sample text. A parent says what changed at home after the programme, in two or three sentences.", name: "Parent’s first name", role: "Parent, first wave" },
-    { quote: "Sample text. A young founder says what they made, what went wrong and what they sold.", name: "Kid’s first name", role: "Young founder, first wave" },
-    { quote: "Sample text. A parent says what surprised them when they saw their child selling at the fair.", name: "Parent’s first name", role: "Parent, first wave" },
-  ],
+  comingSoon: {
+    sub: "Stories from the families in our first wave are coming soon.",
+    label: "Coming soon",
+    items: [
+      "A parent on what changed at home after the programme.",
+      "A young founder on what they made, what went wrong and what they sold.",
+      "A parent on watching their child sell at the fair.",
+    ],
+  },
 };
 
 /** Photo gallery from the first wave: workshop, products, fair. */
