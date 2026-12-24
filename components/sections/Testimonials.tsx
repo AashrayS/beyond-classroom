@@ -2,22 +2,34 @@ import { testimonials } from "@/lib/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
-/** Named quotes from parents and kids. Renders nothing until lib/content.ts has some. */
+const tones = ["bg-teal text-white", "bg-sun text-ink", "bg-sage text-ink"];
+
+/** Samples are for judging the layout on a developer's computer. They must never reach the live site. */
+const showSamples = process.env.SHOW_SAMPLE_TESTIMONIALS === "1" && !process.env.VERCEL;
+
+/** Named quotes from parents and kids. Renders nothing on the live site until lib/content.ts has real ones. */
 export function Testimonials() {
-  if (testimonials.items.length === 0) return null;
+  const real = testimonials.items.length > 0;
+  if (!real && !showSamples) return null;
+  const items = real ? testimonials.items : testimonials.samples;
   return (
     <section id="testimonials" aria-labelledby="testimonials-title" className="section">
       <div className="container-bc">
-        <SectionTitle id="testimonials-title" title={testimonials.title} accent={testimonials.titleAccent} />
+        <SectionTitle
+          id="testimonials-title"
+          title={testimonials.title}
+          accent={testimonials.titleAccent}
+          sub={real ? undefined : "Sample layout. Not shown on the live site."}
+        />
         <Reveal>
-          <ul className="grid gap-12 md:grid-cols-2 lg:grid-cols-3 lg:gap-16">
-            {testimonials.items.map((t) => (
-              <li key={t.quote}>
-                <figure>
-                  <blockquote className="font-display text-xl font-semibold leading-snug">“{t.quote}”</blockquote>
-                  <figcaption className="mt-4">
+          <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+            {items.map((t, i) => (
+              <li key={t.quote} className={`${tones[i % tones.length]} ${i % 3 === 1 ? "lg:translate-y-10" : ""}`}>
+                <figure className="flex h-full flex-col p-8 md:p-10">
+                  <blockquote className="font-display text-xl font-semibold leading-snug md:text-2xl">“{t.quote}”</blockquote>
+                  <figcaption className="mt-auto pt-10">
                     <span className="font-bold">{t.name}</span>
-                    <span className="block text-sm text-ink/65">{t.role}</span>
+                    <span className="block text-sm">{t.role}</span>
                   </figcaption>
                 </figure>
               </li>

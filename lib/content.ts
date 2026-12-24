@@ -206,6 +206,15 @@ export const testimonials = {
   title: "In their",
   titleAccent: "own words.",
   items: [] as { quote: string; name: string; role: string }[],
+  /**
+   * Layout samples, NOT real quotes. They only show on a computer that sets SHOW_SAMPLE_TESTIMONIALS=1
+   * in .env.local, never on Vercel, and they disappear once `items` has a real quote.
+   */
+  samples: [
+    { quote: "Sample text. A parent says what changed at home after the programme, in two or three sentences.", name: "Parent’s first name", role: "Parent, first wave" },
+    { quote: "Sample text. A young founder says what they made, what went wrong and what they sold.", name: "Kid’s first name", role: "Young founder, first wave" },
+    { quote: "Sample text. A parent says what surprised them when they saw their child selling at the fair.", name: "Parent’s first name", role: "Parent, first wave" },
+  ],
 };
 
 /** Photo gallery from the first wave: workshop, products, fair. */
