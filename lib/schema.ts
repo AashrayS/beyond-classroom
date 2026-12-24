@@ -10,8 +10,9 @@ export const waitlistSchema = z.object({
   childAge: z.union([z.literal(""), z.string().trim().regex(/^([1-9]|[1-9]\d)$/, "Please enter an age in years")]).optional(),
   source: z.string().optional(),
   consent: z.literal(true, { error: "Please tick this so we can contact you" }),
-  // Honeypot: real people never see or fill this
-  company: z.string().max(0).optional(),
+  // Spam trap: people never see it. The name must not look like a real field, or browser autofill
+  // fills it in and a genuine sign-up is lost (it was "company" once). The server does the check.
+  trap: z.string().optional(),
 });
 
 export type WaitlistInput = z.infer<typeof waitlistSchema>;

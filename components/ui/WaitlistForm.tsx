@@ -133,8 +133,8 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
 
       {/* Honeypot */}
       <div aria-hidden className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor={`${p}company`}>Company</label>
-        <input id={`${p}company`} tabIndex={-1} autoComplete="off" {...register("company")} />
+        <label htmlFor={`${p}trap`}>Leave this empty</label>
+        <input id={`${p}trap`} tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" data-bwignore {...register("trap")} />
       </div>
 
       <div className="sm:col-span-2">

@@ -12,8 +12,9 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: "Invalid JSON" }, { status: 400 });
   }
 
-  // Honeypot filled in: pretend it worked, store nothing.
-  if (body && typeof body === "object" && "company" in body && (body as { company?: string }).company) {
+  // Spam trap filled in: pretend it worked, store nothing, but leave a line in the logs.
+  if (body && typeof body === "object" && "trap" in body && (body as { trap?: string }).trap) {
+    console.warn("Waitlist: entry dropped by the spam trap");
     return Response.json({ ok: true });
   }
 
@@ -28,8 +29,8 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: "Not configured" }, { status: 503 });
   }
 
-  const { company: _honeypot, ...row } = parsed.data;
-  void _honeypot;
+  const { trap: _trap, ...row } = parsed.data;
+  void _trap;
 
   try {
     const res = await fetch(url, {
