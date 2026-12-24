@@ -177,7 +177,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
               {" · "}
             </>
           )}
-          We only write about Founderlings.{" "}
+          We’ll only contact you about this programme.{" "}
           <a href="/privacy" target="_blank" rel="noopener" className="font-semibold text-ink/80 underline decoration-ink/30 underline-offset-2 hover:text-green">
             Privacy note
           </a>
