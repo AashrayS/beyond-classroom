@@ -322,9 +322,9 @@ export const faq = {
 
 export const waitlist = {
   eyebrow: "The next wave",
-  title: "What will their",
-  titleAccent: "company be called?",
-  sub: "Join the waitlist and we’ll tell you when the next wave of Founderlings opens.",
+  title: "Join the",
+  titleAccent: "waitlist.",
+  sub: "Leave your details and we’ll contact you when the next wave of Founderlings opens.",
   /** Only list what we really deliver: both of these work today. */
   perks: ["You hear first when places open", "You get the first wave report as soon as you sign up"],
   report,
