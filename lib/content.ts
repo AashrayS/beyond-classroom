@@ -228,6 +228,22 @@ export const gallery = {
   ],
 };
 
+/** Who runs it. Facts and photo from polygnan.org/about-us. */
+export const founders = {
+  title: "Meet the",
+  titleAccent: "founders.",
+  image: "/images/founders.jpg",
+  imageAlt: "Prajwal and Chandana smiling in Polygnan T-shirts",
+  story: [
+    "Chandana and Prajwal worked in tech in the US. They also volunteered with students, there and in India, and saw a gap: kids abroad were encouraged to explore and experiment, but many talented kids back home didn’t get the exposure or the guidance.",
+    "So they left their tech careers, came back to India and started Polygnan.",
+  ],
+  people: [
+    { name: "Chandana Shivanand", role: "CEO and founder", bio: "Worked at Meta and Microsoft in the US. Studied at USC and PESCE Mandya." },
+    { name: "Prajwal R Prasad", role: "CTO and founder", bio: "Worked at Oracle in the US. Studied at Georgia Tech and NITK." },
+  ],
+};
+
 export const faq = {
   title: "Questions,",
   titleAccent: "answered.",
@@ -257,7 +273,7 @@ export const faq = {
         },
         {
           q: "Who runs it?",
-          a: ["Polygnan, a non-profit founded by Chandana Shivanand and Prajwal Rajendra Prasad. Polygnan mentors guide the kids at every step."],
+          a: ["Polygnan, a non-profit founded by Chandana Shivanand and Prajwal R Prasad. Polygnan mentors guide the kids at every step."],
         },
       ],
     },

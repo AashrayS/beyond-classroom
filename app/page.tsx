@@ -5,6 +5,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { Why } from "@/components/sections/Why";
 import { Faq } from "@/components/sections/Faq";
 import { Footer } from "@/components/sections/Footer";
+import { Founders } from "@/components/sections/Founders";
 import { Hero } from "@/components/sections/Hero";
 import { Learn } from "@/components/sections/Learn";
 import { Nav } from "@/components/sections/Nav";
@@ -33,6 +34,7 @@ export default function Home() {
         <Impact />
         <Gallery />
         <Testimonials />
+        <Founders />
         <Faq />
         <Waitlist />
       </main>
