@@ -48,10 +48,10 @@ export function Hero() {
           <LoopArrow className="pointer-events-none absolute -bottom-9 right-0 hidden w-24 text-sun-deep xl:block" />
         </Reveal>
 
-        {/* Two real photos inside a thin, speckle-capped frame */}
+        {/* Two real photos with a strip of green speckle above. No dark outline: the user asked for none. */}
         <Reveal delay={0.1} className="relative mx-auto w-full max-w-[24rem] lg:mr-6 lg:max-w-[min(27rem,56svh)]">
-          <span aria-hidden className="absolute -left-4 -top-10 bottom-10 right-6 border border-ink lg:-left-8">
-            <Speckle className="border-b border-ink" />
+          <span aria-hidden className="absolute -top-10 left-0 right-6 text-green">
+            <Speckle />
           </span>
           <OffsetPhoto src={hero.image} alt={hero.imageAlt} block="orange" aspect="aspect-[4/5]" objectPosition="50% 60%" sizes="(min-width: 1024px) 27rem, 24rem" priority />
           <OffsetPhoto
