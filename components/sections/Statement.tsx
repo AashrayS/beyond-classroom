@@ -31,7 +31,7 @@ export function Statement() {
           <div aria-hidden className="mt-6 font-display text-[clamp(3.5rem,14vw,11rem)] font-extrabold uppercase leading-[0.84] tracking-[-0.055em]">
             <div className="flex items-center gap-[0.12em]">
               <span>{statement.line1}</span>
-              <span className="relative inline-block aspect-square h-[0.86em] shrink-0 -rotate-6 overflow-hidden rounded-full border-[0.035em] border-ink">
+              <span className="relative inline-block aspect-square h-[0.86em] shrink-0 -rotate-6 overflow-hidden rounded-full border-[0.035em] border-sun">
                 <Image src={statement.image} alt="" fill sizes="10rem" className="object-cover" style={{ objectPosition: "50% 35%" }} />
               </span>
             </div>

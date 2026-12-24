@@ -24,7 +24,7 @@ export function Why() {
         </ul>
         <Reveal>
           <figure className="relative ml-3 mt-20 md:ml-5 md:mt-28">
-            <span aria-hidden className="absolute inset-0 -translate-x-3 translate-y-3 border-2 border-teal md:-translate-x-5 md:translate-y-5" />
+            <span aria-hidden className="absolute inset-0 -translate-x-3 translate-y-3 bg-sun md:-translate-x-5 md:translate-y-5" />
             <div className="relative flex flex-col gap-x-12 gap-y-4 bg-teal p-8 text-white sm:flex-row sm:items-center md:p-14">
               <p className="shrink-0 whitespace-nowrap font-display text-[clamp(4rem,8vw,7rem)] font-extrabold leading-none tracking-[-0.04em] text-sun">{why.stat.n}</p>
               <div>

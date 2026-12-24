@@ -47,7 +47,7 @@ export function Impact() {
               <li key={p.outlet} className="relative ml-3 md:ml-5">
                 <span
                   aria-hidden
-                  className={`absolute inset-0 -translate-x-3 translate-y-3 border-2 md:-translate-x-5 md:translate-y-5 ${i === 0 ? "border-orange" : "border-ink/30"}`}
+                  className={`absolute inset-0 -translate-x-3 translate-y-3 md:-translate-x-5 md:translate-y-5 ${i === 0 ? "bg-sun" : "bg-sage"}`}
                 />
                 <figure className={`relative flex h-full flex-col p-7 md:p-11 ${i === 0 ? "bg-orange" : "bg-cream"}`}>
                   <span className="flex h-8 items-center">

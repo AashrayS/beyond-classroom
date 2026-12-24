@@ -28,7 +28,7 @@ export const hero = {
   eyebrow: "Founderlings by Polygnan",
   titleTop: "Your child’s",
   titleEnd: "first business.",
-  sub: "A business and entrepreneurship programme where kids set up a mini company, make a product by hand and sell it to real customers.",
+  sub: "A business and entrepreneurship programme where kids set up a mini company, make their own DIY product and sell it to real customers.",
   proof: "34 young founders made ₹22.2K in real sales in our first wave.",
   ribbon: ["Business fundamentals", "Pitching to a bank", "Budgeting", "Making", "Pricing", "Branding", "Marketing", "Selling"],
   sideImage: "/images/fair-engraving.jpg",
@@ -45,7 +45,7 @@ export const about = {
   imageAlt: "The 34 young founders of the first wave with Polygnan mentors, together on the steps",
   facts: [
     { k: "Who it’s for", v: "Kids who love making things, and kids who have never tried. No business idea needed." },
-    { k: "What they do", v: "Register a mini company, pitch to a bank, make a DIY product and sell it at a fair." },
+    { k: "What they do", v: "Register a mini company, pitch to a mock bank, make their own DIY product and sell it at a fair." },
     { k: "How they learn", v: "By running each part themselves, with mentors beside them." },
     { k: "What they leave with", v: "A product they have sold, a grasp of business fundamentals, branding, marketing and finances, and the habit of spotting problems a business could solve." },
   ],
@@ -59,7 +59,7 @@ export const days = {
     {
       step: 1,
       title: "Start a company",
-      body: "They team up around something people need, then give the company a name and logo. A virtual CA helps them register it, and they get a mock PAN card.",
+      body: "They form a team, pick something people would buy, and give the company a name and logo. A virtual CA helps them register it, and they get a mock PAN card.",
       tags: ["Business fundamentals"],
     },
     {
@@ -71,7 +71,7 @@ export const days = {
     {
       step: 3,
       title: "Make and price",
-      body: "Now the product has to earn back the loan. They make it by hand, add up the cost, study the market and set a price.",
+      body: "Now the product has to earn back the loan. They make their DIY product, add up the cost, study the market and set a price.",
       tags: ["Making", "Pricing"],
     },
     {
@@ -121,7 +121,7 @@ export const outcomes = {
     },
     {
       word: "Manage",
-      line: "The business fundamentals that keep a company running.",
+      line: "How to budget, borrow and price.",
       takeaway: "They can work out what a candle costs to make and what to sell it for.",
       tone: "sun",
     },
@@ -157,7 +157,7 @@ export const why = {
     href: "https://www.econstor.eu/bitstream/10419/58654/1/715986090.pdf",
   },
   items: [
-    { title: "They make things people buy.", body: "Our first 34 young founders made 450 products by hand, including candles, coasters and resin art.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
+    { title: "They make things people buy.", body: "Our first 34 young founders made 450 DIY products, including candles, coasters and resin art.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
     { title: "They handle money.", body: "They budget a loan, set prices, take payments and give the right change.", image: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer", position: "40% 50%" },
     { title: "They make the decisions.", body: "AI can help them brainstorm. The kids choose the product, the price and the pitch.", image: "/images/report-workshop-table.jpg", alt: "Kids planning on paper around a table with a mentor", position: "50% 55%" },
   ],
@@ -168,11 +168,11 @@ export const impact = {
   eyebrow: "Our first wave",
   title: "They made it.",
   titleAccent: "People bought it.",
-  intro: "In April 2025, 9 mini companies had handmade products to sell and a loan to repay. Then Polygnan’s Kids Business Fair opened.",
+  intro: "In April 2025, 9 mini companies had DIY products to sell and a loan to repay. Then Polygnan’s Kids Business Fair opened.",
   stats: [
     { n: "34", label: "young founders" },
     { n: "9", label: "mini companies, each with its own name and logo" },
-    { n: "450", label: "handmade products" },
+    { n: "450", label: "DIY products made by the kids" },
     { n: "600+", label: "visitors at the fair" },
     { n: "₹22.2K", label: "in real sales" },
   ],
@@ -254,11 +254,11 @@ export const faq = {
       items: [
         {
           q: "What is Founderlings?",
-          a: ["Founderlings is Polygnan’s business and entrepreneurship programme for kids. They set up a mini company, make a product by hand and sell it to real customers, and learn how a business works along the way."],
+          a: ["Founderlings is Polygnan’s business and entrepreneurship programme for kids. They set up a mini company, make their own DIY product and sell it to real customers."],
         },
         {
           q: "What do kids make?",
-          a: ["DIY products they can finish by hand and sell at a stall. Our first young founders made candles, coasters, greeting cards, resin art, bookmarks, keychains, scrunchies and more."],
+          a: ["DIY products. The kids make them themselves and sell them at a stall. Our first young founders made candles, coasters, greeting cards, resin art, bookmarks, keychains, scrunchies and more."],
         },
         {
           q: "Does my child need a business idea before joining?",
@@ -313,7 +313,7 @@ export const faq = {
         },
         {
           q: "When and where is the next one?",
-          a: ["We’ll share the dates, the place and all the practical details with families on the waitlist first."],
+          a: ["We’ll send the dates and the place to families on the waitlist first."],
         },
       ],
     },

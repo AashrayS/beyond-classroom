@@ -58,9 +58,9 @@ export default function PrivacyPage() {
           A short, plain-language note on what happens to the details you share when you join our waitlist.
         </p>
 
-        <div className="mt-12 border-t-[3px] border-ink">
+        <div className="mt-12 grid gap-12">
           {sections.map((s) => (
-            <section key={s.h} className="grid gap-3 border-b border-ink/15 py-8 sm:grid-cols-[12rem_1fr] sm:gap-10">
+            <section key={s.h} className="grid gap-3 sm:grid-cols-[12rem_1fr] sm:gap-10">
               <h2 className="font-display text-xl font-semibold">{s.h}</h2>
               <div className="grid gap-3">
                 {s.p.map((t) => (

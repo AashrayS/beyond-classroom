@@ -3,6 +3,9 @@ import { OutcomeArt } from "@/components/ui/OutcomeArt";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
+/** Flat colour behind each panel, like the photos. No dark outlines: the user asked for none. */
+const blocks = ["bg-orange", "bg-sun", "bg-sage", "bg-teal"];
+
 /** Four things kids take away, each under a flat graphic panel. */
 export function Outcomes() {
   return (
@@ -14,7 +17,7 @@ export function Outcomes() {
             <li key={o.word}>
               <Reveal delay={i * 0.08}>
                 <div className="relative mr-3 mt-3">
-                  <span aria-hidden className="absolute inset-0 -translate-y-3 translate-x-3 border border-ink" />
+                  <span aria-hidden className={`absolute inset-0 -translate-y-3 translate-x-3 ${blocks[i]}`} />
                   <OutcomeArt i={i} />
                 </div>
                 <h3 className="mt-8 text-[1.75rem] font-bold">{o.word}</h3>
