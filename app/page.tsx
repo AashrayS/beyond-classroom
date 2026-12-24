@@ -6,6 +6,7 @@ import { Why } from "@/components/sections/Why";
 import { Faq } from "@/components/sections/Faq";
 import { Footer } from "@/components/sections/Footer";
 import { Hero } from "@/components/sections/Hero";
+import { Learn } from "@/components/sections/Learn";
 import { Nav } from "@/components/sections/Nav";
 import { Outcomes } from "@/components/sections/Outcomes";
 import { Statement } from "@/components/sections/Statement";
@@ -25,6 +26,7 @@ export default function Home() {
         <Hero />
         <About />
         <Days />
+        <Learn />
         <Outcomes />
         <Statement />
         <Why />

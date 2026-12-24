@@ -18,7 +18,7 @@ const report = { href: "/report/founderlings-first-wave.pdf", label: "See the fi
 export const nav = [
   { label: "What it is", href: "#about" },
   { label: "How it works", href: "#how-it-works" },
-  { label: "Skills", href: "#outcomes" },
+  { label: "Skills", href: "#learn" },
   { label: "Why early", href: "#why" },
   { label: "First wave", href: "#impact" },
   { label: "FAQ", href: "#faq" },
@@ -59,7 +59,7 @@ export const days = {
     {
       step: 1,
       title: "Start a company",
-      body: "Every business starts with something people need. So they choose a product people would buy, name their company, register it and get a certificate.",
+      body: "They team up around something people need, then give the company a name and logo. A virtual CA helps them register it, and they get a mock PAN card.",
       tags: ["Business fundamentals"],
     },
     {
@@ -71,13 +71,13 @@ export const days = {
     {
       step: 3,
       title: "Make and price",
-      body: "Now the product has to earn back the loan. They make it by hand, add up what it cost and set a price people will pay.",
+      body: "Now the product has to earn back the loan. They make it by hand, add up the cost, study the market and set a price.",
       tags: ["Making", "Pricing"],
     },
     {
       step: 4,
       title: "Brand and market",
-      body: "But nobody has heard of the company yet. So they design a logo and packaging, spread the word and practise the sales pitch.",
+      body: "But nobody has heard of the company yet. So they design flyers and packaging, decorate their stall and practise the sales pitch.",
       tags: ["Branding", "Marketing"],
     },
     {
@@ -89,36 +89,45 @@ export const days = {
   ],
 };
 
-export const outcomes = {
+/** The curriculum, grouped by subject. */
+export const learn = {
   title: "What kids",
+  titleAccent: "will learn.",
+  sub: "They use each of these in their own mini company.",
+  groups: [
+    { name: "Business", topics: ["What entrepreneurship is", "Company registration", "Logo design", "Marketing"] },
+    { name: "Financial literacy", topics: ["Banking", "Loans", "Budgeting", "Money management"] },
+    { name: "Maths", topics: ["Profit and loss", "Cost price and selling price", "Interest calculation"] },
+    { name: "Social and emotional skills", topics: ["Communication and pitching", "Confidence", "Creativity", "Handling rejection", "Teamwork and collaboration"] },
+  ],
+};
+
+export const outcomes = {
+  title: "What they",
   titleAccent: "take away.",
   sub: "The business fundamentals and acumen they practise while running a company.",
   items: [
     {
       word: "Understand",
       line: "How a business spots what people need.",
-      skills: ["Customers", "Needs and wants", "Choosing a product"],
       takeaway: "They start noticing real problems around them, and ask how a business could solve one.",
       tone: "sage",
     },
     {
       word: "Build",
       line: "How an idea becomes a product.",
-      skills: ["Making", "Testing", "Quality"],
       takeaway: "They make a sample, find what’s wrong with it and fix it before making the rest.",
       tone: "teal",
     },
     {
       word: "Manage",
       line: "The business fundamentals that keep a company running.",
-      skills: ["Budgets", "Loans and interest", "Profit and loss"],
       takeaway: "They can work out what a candle costs to make and what to sell it for.",
       tone: "sun",
     },
     {
       word: "Sell and earn",
       line: "How to brand it, market it and earn from it.",
-      skills: ["Branding", "Marketing", "Talking to customers"],
       takeaway: "They can explain a product to a stranger, and hear “no” without giving up.",
       tone: "orange",
     },
@@ -237,6 +246,10 @@ export const faq = {
         {
           q: "Does my child need a business idea before joining?",
           a: ["No. We help kids look at what people need, explore what they enjoy making and choose a product. If your child already has an idea, they can develop it further."],
+        },
+        {
+          q: "Do kids work alone or in teams?",
+          a: ["In teams. Each team runs its own mini company and shares the work. In our first wave, 34 kids ran 9 companies."],
         },
         {
           q: "Is it only for kids who want to become entrepreneurs?",
