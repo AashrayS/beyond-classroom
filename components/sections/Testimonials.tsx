@@ -24,7 +24,7 @@ export function Testimonials() {
         <Reveal>
           <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {items.map((t, i) => (
-              <li key={t.quote} className={`${tones[i % tones.length]} ${i % 3 === 1 ? "lg:translate-y-10" : ""}`}>
+              <li key={t.quote} className={`${tones[i % tones.length]} ${i % 3 === 1 ? "lg:translate-y-10" : ""} ${items.length % 2 && i === items.length - 1 ? "md:col-span-2 lg:col-span-1" : ""}`}>
                 <figure className="flex h-full flex-col p-8 md:p-10">
                   <blockquote className="font-display text-xl font-semibold leading-snug md:text-2xl">“{t.quote}”</blockquote>
                   <figcaption className="mt-auto pt-10">
