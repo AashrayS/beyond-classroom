@@ -89,16 +89,16 @@ export const days = {
   ],
 };
 
-/** The curriculum, grouped by subject. */
+/** What kids learn, in broad everyday words, so it still fits as the programme grows for older kids. */
 export const learn = {
   title: "What kids",
   titleAccent: "will learn.",
-  sub: "They use each of these in their own mini company.",
+  sub: "The basics of business, learned by running a mini company.",
   groups: [
-    { name: "Business", topics: ["What entrepreneurship is", "Company registration", "Logo design", "Marketing"] },
-    { name: "Financial literacy", topics: ["Banking", "Loans", "Budgeting", "Money management"] },
-    { name: "Maths", topics: ["Profit and loss", "Cost price and selling price", "Interest calculation"] },
-    { name: "Social and emotional skills", topics: ["Communication and pitching", "Confidence", "Creativity", "Handling rejection", "Teamwork and collaboration"] },
+    { name: "Business", topics: ["How a business starts", "Making a product", "Branding", "Marketing and selling"] },
+    { name: "Money", topics: ["How a bank works", "Borrowing and paying back", "Planning a budget", "Looking after money"] },
+    { name: "Everyday maths", topics: ["Adding up costs", "Setting a price", "Profit and loss"] },
+    { name: "People skills", topics: ["Speaking with confidence", "Working as a team", "Being creative", "Hearing “no” and trying again"] },
   ],
 };
 
@@ -150,10 +150,11 @@ export const why = {
   titleAccent: "this early?",
   sub: "Kids get better at budgeting and selling through hands-on practice. In a mini company, a wrong price costs them a few sales at one fair.",
   stat: {
-    n: "18%",
-    label: "of students across OECD countries don’t reach the baseline in financial literacy.",
-    source: "OECD, PISA 2022",
-    href: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/shaping-students-financial-literacy_197a8f87/c3f3dc74-en.pdf",
+    // Rosendahl Huber, Sloof & van Praag (2012): 9 self-reported skills tested, 7 rose significantly more than in the control group.
+    n: "7 of 9",
+    label: "skills grew more in kids who ran a mini company than in kids who didn’t, including persistence, creativity and self-belief.",
+    source: "University of Amsterdam study of 2,751 primary school pupils and a similar programme, 2012",
+    href: "https://www.econstor.eu/bitstream/10419/58654/1/715986090.pdf",
   },
   items: [
     { title: "They make things people buy.", body: "Our first 34 young founders made 450 products by hand, including candles, coasters and resin art.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
@@ -239,8 +240,8 @@ export const founders = {
     "So they left their tech careers, came back to India and started Polygnan.",
   ],
   people: [
-    { name: "Chandana Shivanand", role: "CEO and founder", bio: "Worked at Meta and Microsoft in the US. Studied at USC and PESCE Mandya." },
-    { name: "Prajwal R Prasad", role: "CTO and founder", bio: "Worked at Oracle in the US. Studied at Georgia Tech and NITK." },
+    { name: "Chandana Shivanand", role: "CEO and founder", bio: "Previously at Meta and Microsoft." },
+    { name: "Prajwal R Prasad", role: "CTO and founder", bio: "Previously at Oracle." },
   ],
 };
 
