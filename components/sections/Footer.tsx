@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { Burst } from "@/components/ui/Decor";
 
 const campLinks = [
-  { label: "First wave report", href: "/report/founderlings-first-wave.pdf" },
+  { label: "First wave report", href: "/report/first-fair-report.pdf" },
   { label: "Privacy note", href: "/privacy" },
 ];
 

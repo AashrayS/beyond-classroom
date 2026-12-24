@@ -13,7 +13,7 @@ export const camp = {
   whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
 };
 
-const report = { href: "/report/founderlings-first-wave.pdf", label: "See the first wave report" };
+const report = { href: "/report/first-fair-report.pdf", label: "See the first wave report" };
 
 export const nav = [
   { label: "What it is", href: "#about" },
