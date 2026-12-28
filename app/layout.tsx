@@ -5,7 +5,7 @@ import "./globals.css";
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"] });
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"] });
 
-const title = "Founderlings by Polygnan | Business and entrepreneurship for kids";
+const title = "BizJuniors by Polygnan | Business and entrepreneurship for kids";
 const description =
   "Kids set up a mini company, make their own DIY product and sell it to real customers. They learn branding, marketing and finances as they go. Join the waitlist.";
 

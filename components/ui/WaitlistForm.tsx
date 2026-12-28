@@ -145,7 +145,7 @@ export function WaitlistForm({ idPrefix = "" }: { idPrefix?: string }) {
       <div className="sm:col-span-2">
         <label className="flex cursor-pointer items-start gap-3 text-[0.95rem] leading-snug text-ink/85">
           <input type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[#ffc93c]" {...a11y("consent")} {...register("consent")} />
-          It’s OK to contact me about Founderlings by email or WhatsApp.
+          It’s OK to contact me about BizJuniors by email or WhatsApp.
         </label>
         {err("consent")}
       </div>

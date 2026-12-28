@@ -8,7 +8,7 @@
  */
 
 export const camp = {
-  name: "Founderlings",
+  name: "BizJuniors",
   org: "Polygnan",
   whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
 };
@@ -25,7 +25,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "Founderlings by Polygnan",
+  eyebrow: "BizJuniors by Polygnan",
   titleTop: "Your child’s",
   titleEnd: "first business.",
   sub: "A business and entrepreneurship programme where kids set up a mini company, make their own DIY product and sell it to real customers.",
@@ -266,8 +266,8 @@ export const faq = {
       label: "Programme",
       items: [
         {
-          q: "What is Founderlings?",
-          a: ["Founderlings is Polygnan’s business and entrepreneurship programme for kids. They set up a mini company, make their own DIY product and sell it to real customers."],
+          q: "What is BizJuniors?",
+          a: ["BizJuniors is Polygnan’s business and entrepreneurship programme for kids. They set up a mini company, make their own DIY product and sell it to real customers."],
         },
         {
           q: "What do kids make?",
@@ -337,7 +337,7 @@ export const waitlist = {
   eyebrow: "The next wave",
   title: "Join the",
   titleAccent: "waitlist.",
-  sub: "Leave your details and we’ll contact you when the next wave of Founderlings opens.",
+  sub: "Leave your details and we’ll contact you when the next wave of BizJuniors opens.",
   /** Only list what we really deliver: both of these work today. */
   perks: ["You hear first when places open", "You get the first wave report as soon as you sign up"],
   report,

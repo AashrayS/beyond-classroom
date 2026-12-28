@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Privacy note | Founderlings by Polygnan",
-  description: "What we collect when you join the Founderlings waitlist, why, and how to change or delete it.",
+  title: "Privacy note | BizJuniors by Polygnan",
+  description: "What we collect when you join the BizJuniors waitlist, why, and how to change or delete it.",
 };
 
 const sections = [
@@ -18,7 +18,7 @@ const sections = [
   {
     h: "Why we collect it",
     p: [
-      "Only to contact you about Founderlings: when places open and what you need to know before joining. City and age help us plan.",
+      "Only to contact you about BizJuniors: when places open and what you need to know before joining. City and age help us plan.",
     ],
   },
   {
@@ -48,11 +48,11 @@ export default function PrivacyPage() {
   return (
     <main className="container-bc max-w-3xl py-12 sm:py-20">
       <Link href="/" className="inline-flex items-center gap-2 text-sm font-bold text-ink/70 transition-colors hover:text-green">
-        <ArrowLeft aria-hidden className="size-4" /> Back to Founderlings
+        <ArrowLeft aria-hidden className="size-4" /> Back to BizJuniors
       </Link>
 
       <article className="mt-10">
-        <p className="font-bold text-green">Founderlings by Polygnan</p>
+        <p className="font-bold text-green">BizJuniors by Polygnan</p>
         <h1 className="display-lg mt-4">Privacy note</h1>
         <p className="lead mt-6">
           A short, plain-language note on what happens to the details you share when you join our waitlist.

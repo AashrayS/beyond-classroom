@@ -1,5 +1,5 @@
 /**
- * Founderlings waitlist → Google Sheet
+ * BizJuniors waitlist → Google Sheet
  *
  * Setup:
  * 1. Create a Google Sheet. Extensions → Apps Script. Paste this file.
