@@ -18,7 +18,7 @@ export function Footer() {
       <div className="container-bc grid gap-14 pb-28 pt-16 md:grid-cols-[1fr_1.4fr_1fr] md:pb-20 md:pt-24">
         <div>
           <a href="#top" aria-label="BizJuniors by Polygnan, back to top" className="inline-block">
-            <Image src="/brand/bizjuniors-reversed.svg" alt="" width={5516} height={1100} className="h-9 w-auto" />
+            <Image src="/brand/bizjuniors-reversed.svg" alt="" width={997} height={244} className="h-12 w-auto" />
           </a>
           <p className="mt-4 max-w-[16rem] leading-relaxed text-white/85">A business and entrepreneurship programme for kids, by Polygnan.</p>
         </div>
