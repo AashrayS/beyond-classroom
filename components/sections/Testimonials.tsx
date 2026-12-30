@@ -1,12 +1,12 @@
-import { testimonials } from "@/lib/content";
+import { camp, testimonials } from "@/lib/content";
 import { InfiniteSlider } from "@/components/ui/InfiniteSlider";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const tones = ["bg-teal text-white", "bg-sun text-ink", "bg-sage text-ink"];
 
-/** Quotes from parents and kids in a sliding row. Hidden until lib/content.ts has a real one. */
+/** Quotes from parents and kids in a sliding row. Before launch it shows samples; after that, only real ones. */
 export function Testimonials() {
-  const showMock = !testimonials.items.length && process.env.SHOW_MOCK_TESTIMONIALS === "1";
+  const showMock = !testimonials.items.length && camp.url.endsWith(".vercel.app");
   const items = showMock ? testimonials.mock : testimonials.items;
   if (!items.length) return null;
   return (

@@ -152,10 +152,10 @@ export const impact = {
   eyebrow: "Our first wave",
   title: "They made it.",
   titleAccent: "People bought it.",
-  intro: "In April 2025, 34 kids worked in 9 teams to make their own DIY products. Then they sold them at Polygnan’s Kids Business Fair.",
+  intro: "In April 2025, 34 kids formed 9 practice companies, made their own DIY products and sold them at Polygnan’s Kids Business Fair.",
   stats: [
     { n: "34", label: "young founders" },
-    { n: "9", label: "teams, each with its own name and logo" },
+    { n: "9", label: "practice companies, each with its own name and logo" },
     { n: "450", label: "DIY products made by the kids" },
     { n: "600+", label: "visitors at the fair" },
     { n: "₹22.2K", label: "in real sales" },
@@ -190,7 +190,10 @@ export const testimonials = {
   title: "In their",
   titleAccent: "own words.",
   items: [] as { quote: string; name: string; role: string }[],
-  /** Made-up samples to preview the design. Shown only where SHOW_MOCK_TESTIMONIALS=1 (.env.local); never set it on the live site. */
+  /**
+   * Made-up samples for the pre-launch site, with placeholder names so nobody takes them for real.
+   * They disappear once there is a real quote or camp.url is the site's own domain.
+   */
   mock: [
     { quote: "She explained her pricing to me at dinner. I had to ask her to slow down.", name: "Parent’s name", role: "Parent" },
     { quote: "A lady said no, so I showed her how we made it. Then she bought two.", name: "Child’s name", role: "Young founder" },
@@ -258,7 +261,7 @@ export const faq = {
         },
         {
           q: "Do kids work alone or in teams?",
-          a: ["In teams. Each team runs its own mini company and shares the work. In our first wave, 34 kids worked in 9 teams."],
+          a: ["In teams. Each team runs its own mini company and shares the work. In our first wave, 34 kids ran 9 practice companies."],
         },
         {
           q: "Is it only for kids who want to become entrepreneurs?",
