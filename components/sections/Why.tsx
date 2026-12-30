@@ -5,7 +5,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 
 const blocks = ["sun", "orange", "sage"] as const;
 
-/** Why kids should meet business early: three things they practise, and one sourced number. */
+/** Why kids should meet business early: three things they practise. */
 export function Why() {
   return (
     <section id="why" aria-labelledby="why-title" className="section">
@@ -22,23 +22,6 @@ export function Why() {
             </li>
           ))}
         </ul>
-        <Reveal>
-          <figure className="relative ml-3 mt-20 md:ml-5 md:mt-28">
-            <span aria-hidden className="absolute inset-0 -translate-x-3 translate-y-3 bg-sun md:-translate-x-5 md:translate-y-5" />
-            <div className="relative flex flex-col gap-x-12 gap-y-4 bg-teal p-8 text-white sm:flex-row sm:items-center md:p-14">
-              <p className="shrink-0 whitespace-nowrap font-display text-[clamp(4rem,8vw,7rem)] font-extrabold leading-none tracking-[-0.04em] text-sun">{why.stat.n}</p>
-              <div>
-                <blockquote className="max-w-xl font-display text-xl font-semibold leading-snug md:text-[1.7rem]">{why.stat.label}</blockquote>
-                <figcaption className="mt-4 text-sm text-white/85">
-                  Source:{" "}
-                  <a href={why.stat.href} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2">
-                    {why.stat.source}
-                  </a>
-                </figcaption>
-              </div>
-            </div>
-          </figure>
-        </Reveal>
       </div>
     </section>
   );

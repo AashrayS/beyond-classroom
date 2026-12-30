@@ -49,7 +49,7 @@ export const about = {
   imageAlt: "The 34 young founders of the first wave with Polygnan mentors, together on the steps",
   facts: [
     { k: "Who it’s for", v: "Kids who love making things, and kids who have never tried. No business idea needed." },
-    { k: "What they do", v: "Register a mini company, pitch to a mock bank, make their own DIY product and sell it at a fair." },
+    { k: "What they do", v: "Set up a mock company, pitch to a mock bank, make their own DIY product and sell it at a fair." },
     { k: "How they learn", v: "By running each part themselves, with mentors beside them." },
     { k: "What they leave with", v: "A product they have sold, a grasp of business fundamentals, branding, marketing and finances, and the habit of spotting problems a business could solve." },
   ],
@@ -62,8 +62,8 @@ export const days = {
   items: [
     {
       step: 1,
-      title: "Start a company",
-      body: "They form a team, pick something people would buy, and give the company a name and logo. A virtual CA helps them register it, and they get a mock PAN card.",
+      title: "Start a mini company",
+      body: "They form a team, pick something people would buy, and give their mini company a name and logo. A virtual CA walks them through a mock registration, and they get a mock PAN card.",
       tags: ["Business fundamentals"],
     },
     {
@@ -134,19 +134,12 @@ export const statement = {
   image: "/images/fair-candles.jpg",
 };
 
-/** Why kids should meet business early: three things they practise, plus one sourced number. */
+/** Why kids should meet business early: three things they practise. */
 export const why = {
   eyebrow: "Why start early",
   title: "Why learn business",
   titleAccent: "this early?",
   sub: "Kids get better at budgeting and selling through hands-on practice. In a mini company, a wrong price costs them a few sales at one fair.",
-  stat: {
-    // Rosendahl Huber, Sloof & van Praag (2012): 9 self-reported skills tested, 7 rose significantly more than in the control group.
-    n: "7 of 9",
-    label: "self-reported skills grew more in kids who ran a mini company than in kids who didn’t, including persistence, creativity and self-belief.",
-    source: "University of Amsterdam study of 2,751 primary school pupils and a similar programme, 2012",
-    href: "https://www.econstor.eu/bitstream/10419/58654/1/715986090.pdf",
-  },
   items: [
     { title: "They make things people buy.", body: "Our first 34 young founders made 450 DIY products, including candles, coasters and resin art.", image: "/images/report-coasters.jpg", alt: "Hand-painted coasters made by the kids", position: "40% 50%" },
     { title: "They handle money.", body: "They budget a loan, set prices, take payments and give the right change.", image: "/images/report-stall-sale.jpg", alt: "Girls at their stall handing a product to a customer", position: "40% 50%" },
@@ -159,10 +152,10 @@ export const impact = {
   eyebrow: "Our first wave",
   title: "They made it.",
   titleAccent: "People bought it.",
-  intro: "In April 2025, 9 mini companies had DIY products to sell and a loan to repay. Then Polygnan’s Kids Business Fair opened.",
+  intro: "In April 2025, 34 kids worked in 9 teams to make their own DIY products. Then they sold them at Polygnan’s Kids Business Fair.",
   stats: [
     { n: "34", label: "young founders" },
-    { n: "9", label: "mini companies, each with its own name and logo" },
+    { n: "9", label: "teams, each with its own name and logo" },
     { n: "450", label: "DIY products made by the kids" },
     { n: "600+", label: "visitors at the fair" },
     { n: "₹22.2K", label: "in real sales" },
@@ -265,7 +258,7 @@ export const faq = {
         },
         {
           q: "Do kids work alone or in teams?",
-          a: ["In teams. Each team runs its own mini company and shares the work. In our first wave, 34 kids ran 9 companies."],
+          a: ["In teams. Each team runs its own mini company and shares the work. In our first wave, 34 kids worked in 9 teams."],
         },
         {
           q: "Is it only for kids who want to become entrepreneurs?",
@@ -283,6 +276,10 @@ export const faq = {
         {
           q: "What will my child learn about business?",
           a: ["Business fundamentals: how a company starts, budgeting, loans and interest, pricing, branding, marketing, selling, and profit and loss. They use each one in their own company."],
+        },
+        {
+          q: "Is it a real company?",
+          a: ["No. It’s a practice company, so nothing is legally registered. The registration, PAN card and bank are all mock versions. The products and the customers at the fair are real."],
         },
         {
           q: "How does the bank work?",
