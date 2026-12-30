@@ -197,6 +197,14 @@ export const testimonials = {
   title: "In their",
   titleAccent: "own words.",
   items: [] as { quote: string; name: string; role: string }[],
+  /** Made-up samples to preview the design. Shown only where SHOW_MOCK_TESTIMONIALS=1 (.env.local); never set it on the live site. */
+  mock: [
+    { quote: "She explained her pricing to me at dinner. I had to ask her to slow down.", name: "Parent’s name", role: "Parent" },
+    { quote: "A lady said no, so I showed her how we made it. Then she bought two.", name: "Child’s name", role: "Young founder" },
+    { quote: "He used to hide behind me at shops. At the fair he was calling people over.", name: "Parent’s name", role: "Parent" },
+    { quote: "We sold out by four. Next time I am making double.", name: "Child’s name", role: "Young founder" },
+    { quote: "Now she asks what things cost to make before she asks me to buy them.", name: "Parent’s name", role: "Parent" },
+  ],
 };
 
 /** Photo gallery from the first wave: workshop, products, fair. */
