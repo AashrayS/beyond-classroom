@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { waitlist } from "@/lib/content";
+import { Contact } from "@/components/ui/Contact";
 import { Reveal } from "@/components/ui/Reveal";
 import { WaitlistForm } from "@/components/ui/WaitlistForm";
 
@@ -24,6 +25,7 @@ export function Waitlist() {
               </li>
             ))}
           </ul>
+          <Contact before="Questions first? Write to us: " className="mt-8 max-w-md text-ink/75" linkClass="font-semibold text-ink underline decoration-ink/30 underline-offset-4 hover:text-green" />
         </Reveal>
 
         <Reveal>

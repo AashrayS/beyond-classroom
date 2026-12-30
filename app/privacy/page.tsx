@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { Contact } from "@/components/ui/Contact";
 
 export const metadata: Metadata = {
   title: "Privacy note | BizJuniors by Polygnan",
@@ -68,6 +69,9 @@ export default function PrivacyPage() {
                     {t}
                   </p>
                 ))}
+                {s.h === "Your choices" && (
+                  <Contact before="You can also write to us: " className="leading-relaxed text-ink/75" linkClass="font-semibold text-ink underline underline-offset-4 hover:text-green" />
+                )}
               </div>
             </section>
           ))}

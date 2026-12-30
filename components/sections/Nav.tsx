@@ -2,7 +2,7 @@
 
 import { Menu, X } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { nav } from "@/lib/content";
 import { Logo } from "@/components/ui/Logo";
 import { buttonClass } from "@/components/ui/Button";
@@ -10,6 +10,7 @@ import { buttonClass } from "@/components/ui/Button";
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const [current, setCurrent] = useState("");
   const [hovered, setHovered] = useState<string | null>(null);
   const reduce = useReducedMotion();
@@ -36,6 +37,18 @@ export function Nav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Esc closes the mobile menu and puts focus back on its button.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      menuButton.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
   return (
     <header
@@ -82,6 +95,7 @@ export function Nav() {
             </a>
           </span>
           <button
+            ref={menuButton}
             type="button"
             className="grid size-11 place-items-center rounded-full border-2 border-ink/40 xl:hidden"
             aria-expanded={open}

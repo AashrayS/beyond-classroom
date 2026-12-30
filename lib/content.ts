@@ -10,7 +10,11 @@
 export const camp = {
   name: "BizJuniors",
   org: "Polygnan",
-  whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX (shown after sign-up when set)
+  /** Change this when the site gets its own web address. */
+  url: "https://beyond-classroom-rho.vercel.app",
+  /** Shown in the footer, under the form and in the privacy note. Empty = hidden. */
+  email: "contact@polygnan.org", // public on polygnan.org/contact
+  whatsappUrl: "", // e.g. https://wa.me/91XXXXXXXXXX
 };
 
 const report = { href: "/report/first-wave-report.pdf", label: "See the first wave report" };
@@ -89,47 +93,34 @@ export const days = {
   ],
 };
 
-/** What kids learn, in broad everyday words, so it still fits as the programme grows for older kids. */
+/**
+ * What kids learn and take away, in broad everyday words, so it still fits as the programme
+ * grows for older kids. One section: it used to be two that repeated each other.
+ */
 export const learn = {
   title: "What kids",
   titleAccent: "will learn.",
-  sub: "The basics of business, learned by running a mini company.",
-  groups: [
-    { name: "Business", topics: ["How a business starts", "Making a product", "Branding", "Marketing and selling"] },
-    { name: "Money", topics: ["How a bank works", "Borrowing and paying back", "Planning a budget", "Looking after money"] },
-    { name: "Everyday maths", topics: ["Adding up costs", "Setting a price", "Profit and loss"] },
-    { name: "People skills", topics: ["Speaking with confidence", "Working as a team", "Being creative", "Hearing “no” and trying again"] },
-  ],
-};
-
-export const outcomes = {
-  title: "What they",
-  titleAccent: "take away.",
-  sub: "The business fundamentals and acumen they practise while running a company.",
+  sub: "The basics of business, learned by running a mini company. They keep using them after the fair.",
   items: [
     {
       word: "Understand",
-      line: "How a business spots what people need.",
+      topics: ["How a business starts", "What customers need", "Working as a team"],
       takeaway: "They start noticing real problems around them, and ask how a business could solve one.",
-      tone: "sage",
     },
     {
       word: "Build",
-      line: "How an idea becomes a product.",
+      topics: ["Making a product", "Being creative", "Testing and fixing it"],
       takeaway: "They make a sample, find what’s wrong with it and fix it before making the rest.",
-      tone: "teal",
     },
     {
       word: "Manage",
-      line: "How to budget, borrow and price.",
+      topics: ["How a bank works", "Planning a budget", "Costs and prices"],
       takeaway: "They can work out what a candle costs to make and what to sell it for.",
-      tone: "sun",
     },
     {
       word: "Sell and earn",
-      line: "How to brand it, market it and earn from it.",
+      topics: ["Branding and marketing", "Speaking with confidence", "Profit and loss"],
       takeaway: "They can explain a product to a stranger, and hear “no” without giving up.",
-      tone: "orange",
     },
   ],
 };
@@ -152,7 +143,7 @@ export const why = {
   stat: {
     // Rosendahl Huber, Sloof & van Praag (2012): 9 self-reported skills tested, 7 rose significantly more than in the control group.
     n: "7 of 9",
-    label: "skills grew more in kids who ran a mini company than in kids who didn’t, including persistence, creativity and self-belief.",
+    label: "self-reported skills grew more in kids who ran a mini company than in kids who didn’t, including persistence, creativity and self-belief.",
     source: "University of Amsterdam study of 2,751 primary school pupils and a similar programme, 2012",
     href: "https://www.econstor.eu/bitstream/10419/58654/1/715986090.pdf",
   },
@@ -198,7 +189,7 @@ export const impact = {
 };
 
 /**
- * Parent and kid quotes. Until there is at least one, the section shows "coming soon" cards.
+ * Parent and kid quotes. The section stays hidden until there is at least one.
  * Add only real quotes with consent: first name plus role, e.g.
  * { quote: "…", name: "Asha", role: "Parent, first wave" }
  */
@@ -206,19 +197,6 @@ export const testimonials = {
   title: "In their",
   titleAccent: "own words.",
   items: [] as { quote: string; name: string; role: string }[],
-  /**
-   * Shown until `items` has a real quote. These say what is coming. They are not quotes:
-   * never write them as if a parent or child had said them.
-   */
-  comingSoon: {
-    sub: "Stories from the families in our first wave are coming soon.",
-    label: "Coming soon",
-    items: [
-      "A parent on what changed at home after the programme.",
-      "A young founder on what they made, what went wrong and what they sold.",
-      "A parent on watching their child sell at the fair.",
-    ],
-  },
 };
 
 /** Photo gallery from the first wave: workshop, products, fair. */
@@ -338,8 +316,8 @@ export const waitlist = {
   title: "Join the",
   titleAccent: "waitlist.",
   sub: "Leave your details and we’ll contact you when the next wave of BizJuniors opens.",
-  /** Only list what we really deliver: both of these work today. */
-  perks: ["You hear first when places open", "You get the first wave report as soon as you sign up"],
+  /** Only list what we really deliver. The report is public, so it is not a perk. */
+  perks: ["You get the dates and the place before anyone else"],
   report,
   sources: ["Instagram", "WhatsApp", "School", "A friend", "Google", "Other"],
 };

@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { camp, nav } from "@/lib/content";
+import { nav } from "@/lib/content";
 import { BackToTop } from "@/components/ui/BackToTop";
 import { Button } from "@/components/ui/Button";
+import { Contact } from "@/components/ui/Contact";
 import { Burst } from "@/components/ui/Decor";
 
 const campLinks = [
@@ -21,6 +22,7 @@ export function Footer() {
             <Image src="/brand/bizjuniors-reversed.svg" alt="" width={997} height={244} className="h-12 w-auto" />
           </a>
           <p className="mt-4 max-w-[16rem] leading-relaxed text-white/85">A business and entrepreneurship programme for kids, by Polygnan.</p>
+          <Contact className="mt-5 text-white/85" linkClass={linkClass} />
         </div>
 
         <div className="order-first text-center md:order-none md:self-center">
@@ -50,13 +52,6 @@ export function Footer() {
                 </a>
               </li>
             ))}
-            {camp.whatsappUrl && (
-              <li>
-                <a href={camp.whatsappUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                  WhatsApp
-                </a>
-              </li>
-            )}
           </ul>
         </nav>
         <p className="text-sm text-white/75 md:col-span-3">© Polygnan. All rights reserved.</p>
